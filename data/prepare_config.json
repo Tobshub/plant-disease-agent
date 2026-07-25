@@ -1,0 +1,11 @@
+{
+  "dataset_name": "cqin/unified_plant_disease",
+  "selected_classes_file": "data/selected_classes.json",
+  "minimum_images_per_class": 500,
+  "maximum_images_per_class": 2500,
+  "train_ratio": 0.7,
+  "validation_ratio": 0.15,
+  "test_ratio": 0.15,
+  "random_seed": 42,
+  "image_size": 224
+}

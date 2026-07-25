@@ -1,0 +1,23 @@
+{
+  "selected_plants": [
+    "cassava",
+    "corn",
+    "pepper",
+    "tomato"
+  ],
+  "selected_classes": [
+    "cassava___healthy",
+    "cassava___mosaic_virus",
+    "cassava___green_mottle",
+    "cassava___brown_streak",
+    "cassava___bacterial_blight",
+    "corn___healthy",
+    "corn___rust",
+    "corn___northern_leaf_blight",
+    "corn___gray_leaf_spot",
+    "pepper___healthy",
+    "pepper___bacterial_spot",
+    "tomato___healthy",
+    "tomato___late_blight"
+  ]
+}
