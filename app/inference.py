@@ -48,12 +48,14 @@ class PlantDiseaseClassifier:
         image_size: int = 224,
         thresholds: Thresholds | None = None,
         intra_op_threads: int | None = None,
+        knowledge_base_path: str | Path | None = None,
     ) -> None:
         self.model_path = Path(model_path)
         self.labels_path = Path(labels_path)
         self.image_size = int(image_size)
         self.thresholds = thresholds or Thresholds()
         self.thresholds.validate()
+        self.knowledge_base = None
 
         if not self.model_path.exists():
             raise FileNotFoundError(f"ONNX model not found: {self.model_path}")
@@ -82,6 +84,13 @@ class PlantDiseaseClassifier:
         )
         self.input_name = self.session.get_inputs()[0].name
         self.output_name = self.session.get_outputs()[0].name
+
+        if knowledge_base_path is not None:
+            from app.knowledge_base import KnowledgeBase
+
+            self.knowledge_base = KnowledgeBase(
+                knowledge_base_path, expected_labels=self.classes
+            )
 
         output_shape = self.session.get_outputs()[0].shape
         if output_shape[-1] not in (None, len(self.classes)):
@@ -126,7 +135,7 @@ class PlantDiseaseClassifier:
         else:
             status = "accepted"
 
-        return {
+        result = {
             "status": status,
             "plant": top["plant"],
             "condition": top["condition"],
@@ -136,6 +145,9 @@ class PlantDiseaseClassifier:
             "inference_ms": float(inference_ms),
             "model": self.model_path.name,
         }
+        if self.knowledge_base is not None:
+            result["guidance"] = self.knowledge_base.get(top["label"])
+        return result
 
 
 def parse_args() -> argparse.Namespace:
@@ -154,6 +166,12 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--minimum-confidence", type=float, default=0.65)
     parser.add_argument("--minimum-margin", type=float, default=0.15)
     parser.add_argument("--threads", type=int, default=None)
+    parser.add_argument(
+        "--knowledge-base",
+        type=Path,
+        default=Path("data/disease_info.json"),
+        help="Offline guidance JSON. Pass a missing path only if guidance is not required.",
+    )
     return parser.parse_args()
 
 
@@ -164,6 +182,7 @@ def main() -> None:
         args.labels,
         thresholds=Thresholds(args.minimum_confidence, args.minimum_margin),
         intra_op_threads=args.threads,
+        knowledge_base_path=args.knowledge_base,
     )
     print(json.dumps(classifier.predict(args.image), indent=2))
 
