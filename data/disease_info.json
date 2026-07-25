@@ -1,0 +1,145 @@
+{
+  "cassava___healthy": {
+    "plant": "Cassava",
+    "condition": "Healthy",
+    "summary": "No supported cassava disease pattern was strongly detected in the image.",
+    "common_signs": ["Mostly even green leaf colour", "No strong mosaic pattern or large necrotic lesions", "Leaf shape is not severely distorted"],
+    "recommended_actions": ["Continue routine field monitoring", "Use clean planting material for future propagation", "Retake the image if visible symptoms were missed"],
+    "photo_advice": ["Photograph one mature leaf in natural light", "Include both the upper and lower leaf surfaces", "Avoid shadows and motion blur"],
+    "disclaimer": "A healthy prediction does not rule out pests, nutrient problems, root disease, or conditions outside the model's supported classes.",
+    "severity": "none",
+    "is_healthy": true
+  },
+  "cassava___mosaic_virus": {
+    "plant": "Cassava",
+    "condition": "Cassava Mosaic Disease",
+    "summary": "A viral disease commonly associated with irregular pale and dark-green mosaic patterns, leaf distortion, and reduced plant growth.",
+    "common_signs": ["Patchy yellow-green mosaic patterns", "Distorted, narrowed, or twisted leaves", "Reduced leaf size and plant stunting"],
+    "recommended_actions": ["Mark and separate affected plants where practical", "Do not use affected plants as a source of cuttings", "Use verified disease-free or resistant planting material", "Seek local extension advice before removing large areas of crop"],
+    "photo_advice": ["Photograph several leaves from the same plant", "Include young leaves where symptoms may be clearer", "Capture the whole plant as well as a close-up"],
+    "disclaimer": "Image-based identification may be incorrect. Similar symptoms can result from other viruses, herbicide injury, or nutrient stress.",
+    "severity": "high",
+    "is_healthy": false
+  },
+  "cassava___green_mottle": {
+    "plant": "Cassava",
+    "condition": "Cassava Green Mottle",
+    "summary": "A viral condition that can cause mottling, pale spotting, and distortion, especially on younger cassava leaves.",
+    "common_signs": ["Irregular light and dark-green mottling", "Leaf puckering or distortion", "Symptoms may be strongest on young shoots and later become less obvious"],
+    "recommended_actions": ["Avoid propagating from visibly affected plants", "Use clean planting material", "Remove heavily affected young plants when advised locally", "Disinfect tools between plants"],
+    "photo_advice": ["Photograph the youngest symptomatic leaves", "Include a healthy leaf from the same field for comparison", "Use diffuse daylight to preserve colour"],
+    "disclaimer": "Visual symptoms overlap with cassava mosaic disease and nutrient disorders; laboratory or field confirmation may be needed.",
+    "severity": "moderate",
+    "is_healthy": false
+  },
+  "cassava___brown_streak": {
+    "plant": "Cassava",
+    "condition": "Cassava Brown Streak Disease",
+    "summary": "A serious viral disease that may cause yellow leaf patterns, brown streaks on stems, and damaging brown necrosis inside storage roots.",
+    "common_signs": ["Yellow or chlorotic patterns along leaf veins", "Brown streaks on green stems", "Brown corky damage inside roots, sometimes with few leaf symptoms"],
+    "recommended_actions": ["Do not distribute cuttings from suspected plants", "Inspect roots as leaf symptoms alone may be subtle", "Use certified disease-free planting material", "Report suspected outbreaks to local agricultural advisers"],
+    "photo_advice": ["Photograph leaves, stems, and a cut root if available", "Include the entire plant", "Capture symptoms in bright natural light"],
+    "disclaimer": "Leaf-only identification is particularly uncertain for brown streak disease; root and field inspection are important.",
+    "severity": "high",
+    "is_healthy": false
+  },
+  "cassava___bacterial_blight": {
+    "plant": "Cassava",
+    "condition": "Cassava Bacterial Blight",
+    "summary": "A bacterial disease associated with angular water-soaked leaf spots, blighting, wilting, and sometimes stem dieback.",
+    "common_signs": ["Angular water-soaked spots that turn brown", "Leaf blight and wilting", "Gum-like exudate or stem dieback in severe cases"],
+    "recommended_actions": ["Avoid handling wet plants", "Disinfect cutting tools", "Remove heavily affected material according to local guidance", "Use clean cuttings and avoid moving suspect material between fields"],
+    "photo_advice": ["Photograph both sides of affected leaves", "Include stems if wilting or dieback is present", "Take close-ups of lesion edges"],
+    "disclaimer": "Several cassava diseases can look similar in photographs. Confirm serious or spreading cases with a crop specialist.",
+    "severity": "high",
+    "is_healthy": false
+  },
+  "corn___healthy": {
+    "plant": "Corn",
+    "condition": "Healthy",
+    "summary": "No supported corn leaf disease pattern was strongly detected.",
+    "common_signs": ["Mostly uniform green leaf tissue", "No prominent pustules or long necrotic lesions", "Normal leaf structure"],
+    "recommended_actions": ["Continue scouting throughout the season", "Maintain balanced crop nutrition and drainage", "Retake the image if symptoms are visible elsewhere on the plant"],
+    "photo_advice": ["Photograph the full lesion-bearing leaf if symptoms appear", "Include several leaves from different heights", "Avoid glare on waxy leaf surfaces"],
+    "disclaimer": "A healthy prediction does not rule out stalk, ear, root, insect, or nutrient problems.",
+    "severity": "none",
+    "is_healthy": true
+  },
+  "corn___rust": {
+    "plant": "Corn",
+    "condition": "Common Rust",
+    "summary": "A fungal leaf disease that forms raised cinnamon-brown or orange pustules that may release powdery spores.",
+    "common_signs": ["Raised rusty-orange or brown pustules", "Pustules on both leaf surfaces", "Powdery spores that may rub off"],
+    "recommended_actions": ["Monitor how quickly symptoms spread", "Avoid unnecessary leaf wetness", "Use resistant hybrids in future seasons", "Consult local advice before considering fungicide treatment"],
+    "photo_advice": ["Take a close-up showing whether spots are raised", "Photograph both leaf surfaces", "Include a wider image showing disease distribution"],
+    "disclaimer": "Rust severity and treatment value depend on crop stage, weather, variety, and local disease pressure.",
+    "severity": "moderate",
+    "is_healthy": false
+  },
+  "corn___northern_leaf_blight": {
+    "plant": "Corn",
+    "condition": "Northern Corn Leaf Blight",
+    "summary": "A fungal disease known for long, grey-green to tan, cigar-shaped lesions on corn leaves.",
+    "common_signs": ["Long cigar-shaped lesions", "Grey-green lesions that become tan", "Lesions may merge and kill large leaf areas"],
+    "recommended_actions": ["Track disease movement toward upper leaves", "Use resistant hybrids", "Rotate crops and manage infected residue where appropriate", "Seek local advice on whether fungicide use is justified"],
+    "photo_advice": ["Capture the entire elongated lesion", "Include the leaf tip and midrib for scale", "Photograph several leaves at different canopy levels"],
+    "disclaimer": "Other corn blights can produce similar lesions; field context and lesion shape matter.",
+    "severity": "moderate",
+    "is_healthy": false
+  },
+  "corn___gray_leaf_spot": {
+    "plant": "Corn",
+    "condition": "Gray Leaf Spot",
+    "summary": "A fungal disease that commonly produces narrow, rectangular grey or tan lesions limited by leaf veins.",
+    "common_signs": ["Rectangular lesions with straight parallel sides", "Grey to tan spots between leaf veins", "Lesions may merge under humid conditions"],
+    "recommended_actions": ["Monitor susceptible crops during humid weather", "Use resistant hybrids", "Consider crop rotation and residue management", "Ask a local adviser whether treatment is economically justified"],
+    "photo_advice": ["Photograph lesions straight-on", "Include visible leaf veins", "Capture both early small lesions and older rectangular lesions"],
+    "disclaimer": "Gray leaf spot can be confused with bacterial leaf streak and other blights; fungicides will not control bacterial diseases.",
+    "severity": "moderate",
+    "is_healthy": false
+  },
+  "pepper___healthy": {
+    "plant": "Pepper",
+    "condition": "Healthy",
+    "summary": "No supported pepper disease pattern was strongly detected.",
+    "common_signs": ["Even green colour", "No widespread dark spots or yellow halos", "No major leaf collapse"],
+    "recommended_actions": ["Continue routine monitoring", "Water near the soil rather than over leaves", "Retake the image if symptoms are visible on other leaves or fruit"],
+    "photo_advice": ["Photograph upper and lower leaf surfaces", "Include fruit and stems when they show symptoms", "Use natural light without flash glare"],
+    "disclaimer": "A healthy prediction does not exclude pests, nutrient deficiencies, root disease, or unsupported conditions.",
+    "severity": "none",
+    "is_healthy": true
+  },
+  "pepper___bacterial_spot": {
+    "plant": "Pepper",
+    "condition": "Bacterial Spot",
+    "summary": "A bacterial disease that causes small water-soaked or brown leaf spots, often with dark margins, and may also scar fruit.",
+    "common_signs": ["Small brown or black leaf spots", "Dark margins or yellowing around lesions", "Raised corky spots on fruit in some cases"],
+    "recommended_actions": ["Avoid overhead watering and handling wet plants", "Remove severely affected leaves or plants when practical", "Disinfect tools and avoid moving contaminated material", "Seek local guidance because infected plants cannot be cured"],
+    "photo_advice": ["Photograph the underside of leaves", "Include fruit lesions if present", "Take both close-up and whole-plant images"],
+    "disclaimer": "Bacterial spot can resemble fungal leaf spots. Chemical recommendations vary by location and should follow local labels and expert advice.",
+    "severity": "moderate",
+    "is_healthy": false
+  },
+  "tomato___healthy": {
+    "plant": "Tomato",
+    "condition": "Healthy",
+    "summary": "No supported tomato disease pattern was strongly detected.",
+    "common_signs": ["Mostly uniform green leaf colour", "No rapidly expanding water-soaked lesions", "No widespread dark leaf collapse"],
+    "recommended_actions": ["Continue checking lower and inner leaves", "Water at the base and maintain airflow", "Retake the image if symptoms are visible elsewhere"],
+    "photo_advice": ["Photograph both sides of a symptomatic leaf", "Include stems and fruit when affected", "Use natural light and keep the image sharp"],
+    "disclaimer": "A healthy prediction does not rule out other tomato diseases, pests, nutrient issues, or very early infection.",
+    "severity": "none",
+    "is_healthy": true
+  },
+  "tomato___late_blight": {
+    "plant": "Tomato",
+    "condition": "Late Blight",
+    "summary": "A fast-spreading disease caused by Phytophthora infestans, often producing irregular water-soaked lesions that turn brown or black in cool, damp weather.",
+    "common_signs": ["Irregular dark water-soaked leaf lesions", "Pale green margins around expanding lesions", "White fuzzy growth on the underside in humid conditions", "Dark stem lesions and firm brown fruit spots may occur"],
+    "recommended_actions": ["Separate or remove severely affected plants where practical", "Avoid overhead watering and working among wet plants", "Do not compost heavily infected material unless local guidance says it is safe", "Contact local agricultural advisers promptly because late blight can spread rapidly"],
+    "photo_advice": ["Photograph the lesion edge and leaf underside", "Include stems and fruit if affected", "Take images soon after symptoms appear"],
+    "disclaimer": "Late blight can be confused with other tomato leaf diseases. Confirm serious cases before applying treatments.",
+    "severity": "high",
+    "is_healthy": false
+  }
+}
