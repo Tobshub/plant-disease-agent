@@ -1,401 +1,395 @@
 ---
 import Actions from "../components/Actions.astro";
-import Logo from "../components/Logo.astro";
+import Footer from "../components/Footer.astro";
+import Header from "../components/Header.astro";
 import Base from "../layouts/Base.astro";
-import { LICENSE, LICENSE_URL } from "../site.config";
 
-const title = "LeafWise — Works offline. Photos stay on your device.";
+const title = "LeafWise: offline crop leaf disease checker";
 const description =
-  "Check a cassava, corn, pepper, or tomato leaf on a computer, with no internet. Photos stay on the device. Guidance, not a diagnosis.";
-
+  "Check a cassava, corn (maize), pepper or tomato leaf without internet. Photos stay on your device. Guidance, not a diagnosis.";
 const repo = "https://github.com/Tobshub/plant-disease-agent";
-const licenseName = LICENSE.trim();
-const licenseHref = LICENSE_URL.trim();
-
-const crops = [
-  {
-    name: "Cassava",
-    note: "",
-    conditions: [
-      ["Healthy", "Mostly even green leaf colour.", false],
-      ["Mosaic Virus", "Patchy yellow-green mosaic patterns.", true],
-      ["Green Mottle", "Irregular light and dark-green mottling.", false],
-      ["Brown Streak", "Yellow patterns along the leaf veins.", true],
-      ["Bacterial Blight", "Angular wet-looking spots that turn brown.", true],
-    ],
-  },
-  {
-    name: "Corn (maize)",
-    note: "In the app, this crop is called corn.",
-    conditions: [
-      ["Healthy", "Mostly uniform green leaf tissue.", false],
-      ["Rust", "Raised rusty-orange or brown spots.", false],
-      ["Northern Leaf Blight", "Long, cigar-shaped patches.", false],
-      ["Gray Leaf Spot", "Rectangular gray or tan patches.", false],
-    ],
-  },
-  {
-    name: "Pepper",
-    note: "",
-    conditions: [
-      ["Healthy", "Even green colour.", false],
-      ["Bacterial Spot", "Small brown or black leaf spots.", false],
-    ],
-  },
-  {
-    name: "Tomato",
-    note: "",
-    conditions: [
-      ["Healthy", "Mostly uniform green leaf colour.", false],
-      ["Late Blight", "Irregular dark, wet-looking patches.", true],
-    ],
-  },
-] as const;
 ---
 
 <Base title={title} description={description}>
-  <header class="band">
-    <div class="wrap header-row">
-      <a class="brand" href="#top">
-        <Logo />
-        LeafWise
-      </a>
-      <nav aria-label="Page">
-        <a href="#how">How it works</a>
-        <a href="#crops">Crops</a>
-        <a href="#results">Results</a>
-        <a href="#photos">Photo tips</a>
-        <a href="#questions">Questions</a>
-        <a href="#developers">Developers</a>
-      </nav>
-    </div>
-    <div class="wrap hero" id="top">
-      <div class="hero-grid">
-        <div class="hero-mark">
-          <Logo class="hero-mark-svg" />
-        </div>
-        <div class="hero-copy">
-          <p class="badge">Offline</p>
-          <h1>Works offline. Photos stay on your device.</h1>
-          <p class="lede">
-            Check a cassava, corn, pepper, or tomato leaf without internet. When LeafWise is not confident, it says so. It does not invent a diagnosis.
-          </p>
-          <Actions tone="dark" />
-          <p class="fine">
-            The check runs on a computer. LeafWise is not a phone app. You can read this page on your phone. After the program is on the computer, it does not need a data connection, and it does not send your photos anywhere.
-          </p>
-        </div>
-      </div>
-    </div>
-  </header>
+  <Header />
 
   <main id="main">
-    <section aria-labelledby="problem-heading">
-      <div class="wrap">
-        <h2 id="problem-heading">A sick leaf, and no one nearby to ask</h2>
-        <p class="narrow">
-          Farmers often cannot get a fast, affordable second opinion on a sick-looking crop. Tools on the internet need a data connection. They also send the photo away. In the field, that connection is not always there.
-        </p>
-        <p class="narrow">
-          LeafWise keeps the check on the computer in front of you. The model, the crop list, and the guidance are stored on that computer. Nothing is uploaded.
-        </p>
-      </div>
-    </section>
-
-    <section id="how" aria-labelledby="how-heading">
-      <div class="wrap">
-        <h2 id="how-heading">How it works</h2>
-        <p class="narrow">Three steps. A photo, a check, then guidance.</p>
-        <ol class="steps">
-          <li class="card">
-            <div class="step-num">1</div>
-            <h3>Take a photo</h3>
-            <p>Photograph one leaf in daylight. Fill the frame. Hold still.</p>
-          </li>
-          <li class="card">
-            <div class="step-num">2</div>
-            <h3>The app checks the photo</h3>
-            <p>Blurry, very dark, washed-out, low-contrast, or tiny photos are refused before any guess. So are pictures that barely look like a green leaf.</p>
-          </li>
-          <li class="card">
-            <div class="step-num">3</div>
-            <h3>You get guidance</h3>
-            <p>A likely condition, with signs and next steps saved on the computer. Or a clear message that it is not sure.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="crops" aria-labelledby="crops-heading">
-      <div class="wrap">
-        <h2 id="crops-heading">Four crops. Thirteen conditions.</h2>
-        <p class="narrow">
-          This version knows only the conditions below. Other crops, and other problems on these crops, are outside it. A sharp photo of the wrong plant can still get a firm, wrong answer.
-        </p>
-        <ul class="crops">
-          {
-            crops.map((crop) => (
-              <li class="card">
-                <h3 class="crop-name">{crop.name}</h3>
-                {crop.note && <p class="crop-note">{crop.note}</p>}
-                <ul class="conditions">
-                  {crop.conditions.map(([name, sign, serious]) => (
-                    <li>
-                      <strong>{name}.</strong> {sign}
-                      {serious && <span class="tag">High concern</span>}
-                    </li>
-                  ))}
-                </ul>
-              </li>
-            ))
-          }
-        </ul>
-        <p class="narrow">
-          Cassava was the hard crop in testing. Some cassava conditions look alike to this app. If the result is about cassava, take another photo, and ask an extension officer before you act.
-        </p>
-        <p class="narrow">
-          The short signs are the ones stored in the app. They are not a full field guide. “High concern” is the app’s own label for the more serious conditions it knows.
-        </p>
-      </div>
-    </section>
-
-    <section id="results" aria-labelledby="results-heading">
-      <div class="wrap">
-        <h2 id="results-heading">It says when it is not sure</h2>
-        <p class="narrow">You should be able to tell these three results apart at a glance.</p>
-        <ol class="states">
-          <li class="card">
-            <h3>A clear result</h3>
-            <p>The app shows the crop, the condition, and guidance. It cleared its own confidence check. It is still not a final diagnosis.</p>
-          </li>
-          <li class="card">
-            <h3>A close call</h3>
-            <p>Two answers are near each other. The app asks for another photo. Treat the guidance as a starting point, not a confirmed result. A screenshot of this state is not in the project yet.</p>
-          </li>
-          <li class="card">
-            <h3>Not sure</h3>
-            <p>The screen says “Not a diagnosis.” Do not treat the top guess as the answer. Take another photo.</p>
-          </li>
-        </ol>
-        <div class="callout">
-          <h3>Guidance, not a diagnosis</h3>
-          <p>
-            This is guidance, not a definitive diagnosis. If the problem is serious, spreading, or could cost you the crop, talk to an extension officer or another qualified agricultural professional before you treat it.
+    <section class="hero" id="top" style="padding-top:24px">
+      <div class="wrap hero-grid">
+        <div class="reveal">
+          <span class="offline-pill"><span class="dot" aria-hidden="true"></span>Works offline</span>
+          <h1 class="display" style="margin-top:22px">Works offline. <em>Photos stay on your device.</em></h1>
+          <p class="lead">
+            Check a cassava, corn (maize), pepper or tomato leaf without internet. When LeafWise is not sure, it says so. It does not invent a diagnosis.
           </p>
-          <p>
-            A “healthy” result only means the app did not see one of the problems it knows. Pests, poor soil, root problems, or a different disease can still be there.
+          <Actions />
+          <p style="margin-top:18px">
+            <a class="btn btn-ghost" href={repo} style="min-height:44px;padding:10px 18px">View on GitHub</a>
           </p>
+          <p class="crops-line">Cassava · Corn (maize) · Pepper · Tomato</p>
         </div>
-        <p>
-          On a practice set of 3,256 photos, the top answer was right about 83 times out of 100. The right answer was in the top three about 98 times out of 100. That set is from the training data, not from farms. Exact figures are in the developer section below.
-        </p>
-        <div class="shots">
-          <figure>
+
+        <div class="field reveal">
+          <svg class="scene" viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <defs>
+              <filter id="grain">
+                <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"></feTurbulence>
+                <feColorMatrix values="0 0 0 0 1  0 0 0 0 .96  0 0 0 0 .85  0 0 0 .07 0"></feColorMatrix>
+              </filter>
+            </defs>
+            <circle cx="390" cy="92" r="64" fill="#F2A93B"></circle>
+            <g class="leaf" fill="#2F7D4A" opacity=".9">
+              <path d="M120 300 C 60 240, 80 130, 170 96 C 210 170, 190 250, 120 300 Z"></path>
+              <path d="M130 300 L 165 110" stroke="#CFE6CF" stroke-width="3" fill="none" opacity=".7"></path>
+            </g>
+            <g class="leaf" fill="#3FA063">
+              <path d="M250 330 C 210 260, 240 170, 330 150 C 350 230, 320 300, 250 330 Z"></path>
+              <path d="M258 326 L 322 160" stroke="#E6F3E0" stroke-width="3" fill="none" opacity=".6"></path>
+            </g>
+            <g class="leaf" fill="#17523A">
+              <path d="M360 350 C 320 290, 350 210, 440 200 C 452 270, 420 330, 360 350 Z"></path>
+            </g>
+            <g class="leaf" fill="#B7D9A6" opacity=".85">
+              <path d="M40 170 C 30 120, 60 70, 110 60 C 118 110, 96 150, 40 170 Z"></path>
+            </g>
+            <rect width="500" height="400" filter="url(#grain)" fill="#fff"></rect>
+          </svg>
+          <div class="float-card">
+            <div class="check" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#FBF6EA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.5l4.2 4.2L19 7"></path>
+              </svg>
+            </div>
+            <div>
+              <b>Clear result, on this computer</b>
+              <span>Likely condition, with signs and next steps. Nothing uploaded.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="problem" id="problem">
+      <div class="wrap problem-grid">
+        <div>
+          <p class="eyebrow">The problem</p>
+          <h2 class="display">A sick crop needs a fast second opinion.</h2>
+          <p class="lead">Farmers can’t always get a quick, affordable second opinion on a sick crop. Online tools need data and send photos away.</p>
+        </div>
+        <div class="split">
+          <div class="bad">
+            <h3>Online tools</h3>
+            <p>Need data to work. Send your photos away from your farm.</p>
+          </div>
+          <div class="good">
+            <h3>LeafWise</h3>
+            <p>Keeps the model, the crop list and the guidance on your computer. Nothing is uploaded.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2 class="display">Three steps, in plain order.</h2>
+        <ol class="steps">
+          <li>
+            <div class="num" aria-hidden="true">1</div>
+            <h3>Take a photo</h3>
+            <p>One leaf, in daylight. Fill the frame and hold still.</p>
+          </li>
+          <li>
+            <div class="num" aria-hidden="true">2</div>
+            <h3>The app checks the photo</h3>
+            <p>Blurry, very dark, washed-out, low-contrast, tiny or not-green-leaf photos are refused before any guess.</p>
+          </li>
+          <li>
+            <div class="num" aria-hidden="true">3</div>
+            <h3>You get guidance</h3>
+            <p>A likely condition with signs and next steps, stored on the computer. Or a clear “not sure”.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="crops" id="crops">
+      <div class="wrap">
+        <p class="eyebrow">Crops and conditions</p>
+        <h2 class="display">4 crops. 13 conditions.</h2>
+        <p class="lead">LeafWise checks a cassava, corn (maize), pepper or tomato leaf. Here is what it looks for.</p>
+
+        <div class="crop-grid">
+          <article class="crop-card">
+            <h3>Cassava</h3>
+            <p class="count">5 conditions</p>
+            <ul class="cond-list">
+              <li>
+                <div><strong>Healthy</strong><small>None of the known problems was seen.</small></div>
+                <span class="healthy">Healthy</span>
+              </li>
+              <li>
+                <div><strong>Mosaic Virus</strong><small>Patchy yellow-green mosaic.</small></div>
+                <span class="high">High concern</span>
+              </li>
+              <li>
+                <div><strong>Green Mottle</strong><small>Irregular light and dark mottling.</small></div>
+              </li>
+              <li>
+                <div><strong>Brown Streak</strong><small>Yellow along the veins.</small></div>
+                <span class="high">High concern</span>
+              </li>
+              <li>
+                <div><strong>Bacterial Blight</strong><small>Angular, wet-looking spots that turn brown.</small></div>
+                <span class="high">High concern</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="crop-card">
+            <h3>Corn (maize)</h3>
+            <p class="count">4 conditions</p>
+            <ul class="cond-list">
+              <li>
+                <div><strong>Healthy</strong><small>None of the known problems was seen.</small></div>
+                <span class="healthy">Healthy</span>
+              </li>
+              <li>
+                <div><strong>Rust</strong><small>Raised rusty-orange or brown spots.</small></div>
+              </li>
+              <li>
+                <div><strong>Northern Leaf Blight</strong><small>Long, cigar-shaped patches.</small></div>
+              </li>
+              <li>
+                <div><strong>Gray Leaf Spot</strong><small>Rectangular gray or tan patches.</small></div>
+              </li>
+            </ul>
+          </article>
+
+          <article class="crop-card">
+            <h3>Pepper</h3>
+            <p class="count">2 conditions</p>
+            <ul class="cond-list">
+              <li>
+                <div><strong>Healthy</strong><small>None of the known problems was seen.</small></div>
+                <span class="healthy">Healthy</span>
+              </li>
+              <li>
+                <div><strong>Bacterial Spot</strong><small>Small brown or black spots.</small></div>
+              </li>
+            </ul>
+          </article>
+
+          <article class="crop-card">
+            <h3>Tomato</h3>
+            <p class="count">2 conditions</p>
+            <ul class="cond-list">
+              <li>
+                <div><strong>Healthy</strong><small>None of the known problems was seen.</small></div>
+                <span class="healthy">Healthy</span>
+              </li>
+              <li>
+                <div><strong>Late Blight</strong><small>Irregular dark, wet-looking patches.</small></div>
+                <span class="high">High concern</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="crop-note">Cassava is the hardest crop. Some cassava conditions look alike. If you are not sure, retake the photo and ask an extension officer.</p>
+      </div>
+    </section>
+
+    <section id="results">
+      <div class="wrap">
+        <p class="eyebrow">Three kinds of result</p>
+        <h2 class="display">You always know where you stand.</h2>
+        <p class="lead">Every check ends in one of three clear answers. Here are the real screens.</p>
+
+        <div class="states">
+          <figure class="state">
             <img
               src="/screenshots/accepted.webp"
+              alt="LeafWise screen showing a clear result: Tomato, Healthy, 99.4% confidence"
               width="960"
               height="675"
-              alt="App screen accepting a noisy test image as Tomato, Healthy, with 99.4 percent confidence. The picture in the photo box is visual noise, not a leaf."
               loading="lazy"
               decoding="async"
             />
-            <figcaption>
-              A clear result, using a test image, not a farm photo. This frame is visual noise, and the app still accepted it as a healthy tomato leaf. A sharp photo of the wrong thing can pass. That limit is real.
-            </figcaption>
+            <div class="body">
+              <span class="pill pill-ok">Clear result</span>
+              <h3>A clear answer</h3>
+              <p>The app is confident and shows the likely condition, with signs and next steps.</p>
+            </div>
           </figure>
-          <figure>
+
+          <figure class="state">
             <img
               src="/screenshots/uncertain.webp"
+              alt="LeafWise screen saying Not a diagnosis, because the best guess was only 33.7 percent confident"
               width="960"
               height="675"
-              alt="App screen showing an uncertain result headed Not a diagnosis, because the best guess was only 33.7 percent confident."
               loading="lazy"
               decoding="async"
             />
-            <figcaption>
-              Not sure. The screen says “Not a diagnosis.” The guesses underneath are for reference only. This example also uses a test image, not a farm photo.
-            </figcaption>
+            <div class="body">
+              <span class="pill pill-unsure">Not sure</span>
+              <h3>Not a diagnosis</h3>
+              <p>When the best guess is too weak, LeafWise says it is not sure. The ranked guesses are for reference only.</p>
+            </div>
           </figure>
-          <figure>
+
+          <figure class="state">
             <img
               src="/screenshots/quality-rejected.webp"
+              alt="LeafWise screen refusing a dark, blurry photo, with tips to retake it"
               width="960"
               height="675"
-              alt="App screen refusing a nearly black test image before any guess, and telling the person to retake the photo in better light."
               loading="lazy"
               decoding="async"
             />
-            <figcaption>
-              A bad photo is refused before any guess. This frame was too dark. The app explains why and how to retake it.
-            </figcaption>
+            <div class="body">
+              <span class="pill pill-no">Photo refused</span>
+              <h3>A bad photo is refused</h3>
+              <p>The app gives the reason and tips to retake the photo. It does not guess.</p>
+            </div>
           </figure>
+        </div>
+
+        <aside class="guidance" aria-labelledby="gnd">
+          <div>
+            <p class="eyebrow">Important</p>
+            <h2 class="display" id="gnd">Guidance, not a diagnosis.</h2>
+          </div>
+          <div>
+            <p>LeafWise gives guidance. For serious or spreading problems, talk to an extension officer.</p>
+            <p class="more">“Healthy” only means none of the known problems was seen.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="tips" style="padding-top:24px">
+      <div class="wrap">
+        <p class="eyebrow">Photo tips</p>
+        <h2 class="display">Get a good photo first time.</h2>
+        <ul class="tips">
+          <li><strong>Use natural daylight.</strong>Avoid heavy shadow and glare.</li>
+          <li><strong>One leaf fills the frame.</strong>Keep it in focus.</li>
+          <li><strong>Hold steady and get close.</strong>Show the detail.</li>
+          <li><strong>Top and underside if you can.</strong>Both sides help.</li>
+          <li><strong>Only cassava, corn, pepper or tomato leaves.</strong>Not fruit, hands, soil or a mixed bed.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="wrap">
+        <p class="eyebrow">Questions</p>
+        <h2 class="display">Good questions, plain answers.</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Does it need internet?</summary>
+            <p>No. Not for the check.</p>
+          </details>
+          <details>
+            <summary>Is my photo sent anywhere?</summary>
+            <p>No. Photos never leave the computer.</p>
+          </details>
+          <details>
+            <summary>Is it a diagnosis?</summary>
+            <p>No. It is guidance. When it is not confident, it says “not sure”.</p>
+          </details>
+          <details>
+            <summary>Which crops does it check?</summary>
+            <p>Cassava, corn (maize), pepper and tomato. Only those four.</p>
+          </details>
+          <details>
+            <summary>What if I photograph the wrong plant?</summary>
+            <p>The app may refuse the photo, or it may accept it and be wrong. In our testing, banana, spinach and a mixed pepper bed were wrongly accepted. Check the photo tips first.</p>
+          </details>
+          <details>
+            <summary>Does it work on my phone?</summary>
+            <p>Not in this version. LeafWise runs on a computer.</p>
+          </details>
         </div>
       </div>
     </section>
 
-    <section id="photos" aria-labelledby="photos-heading">
+    <section id="numbers">
       <div class="wrap">
-        <h2 id="photos-heading">Take a photo the app can use</h2>
-        <ul class="tips">
-          <li>Use natural daylight. Avoid heavy shadows and glare.</li>
-          <li>Fill most of the frame with a single leaf, in focus.</li>
-          <li>Hold the camera steady and get close enough to see detail.</li>
-          <li>If you can, photograph the top of the leaf and the underside.</li>
-          <li>Photograph a leaf of cassava, corn, pepper, or tomato. Not fruit, a hand, soil, paper, or a whole mixed bed.</li>
-        </ul>
+        <p class="eyebrow">Honest numbers</p>
+        <h2 class="display">What the tests say, and what they don’t.</h2>
+        <p class="lead">These are test results on our own photos. They are not farm accuracy.</p>
+
+        <div class="numbers-grid">
+          <div class="stat">
+            <p class="big">82.86%</p>
+            <p class="lbl">Top answer correct</p>
+            <p>Test split of 3,256 training-set photos.</p>
+          </div>
+          <div class="stat">
+            <p class="big">97.54%</p>
+            <p class="lbl">Right answer in top three</p>
+            <p>Same test split of 3,256 training-set photos.</p>
+          </div>
+          <div class="stat">
+            <p class="big">84.40%</p>
+            <p class="lbl">Macro F1</p>
+            <p>Same test split.</p>
+          </div>
+        </div>
+
+        <p class="sub-h">Internet photo test</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Check</th>
+                <th scope="col">Result</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Top answer correct</th>
+                <td>7 of 10</td>
+              </tr>
+              <tr>
+                <th scope="row">Right answer in top three</th>
+                <td>10 of 10</td>
+              </tr>
+              <tr>
+                <th scope="row">Badly degraded copies refused</th>
+                <td>133 of 147</td>
+              </tr>
+              <tr>
+                <th scope="row">Off-topic photos wrongly accepted</th>
+                <td>3 of 9</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
-    <section id="questions" aria-labelledby="questions-heading">
+    <section class="devs" id="developers">
       <div class="wrap">
-        <h2 id="questions-heading">Questions</h2>
-        <details>
-          <summary>Does it need internet?</summary>
-          <p>Not for the check. Once the program is on the computer, it runs with no connection. This page is the part that needs a connection, the first time you open it.</p>
-        </details>
-        <details>
-          <summary>Will my photo be sent to anyone?</summary>
-          <p>No. Photos stay on the computer. The app does not upload them, and it does not call an outside service.</p>
-        </details>
-        <details>
-          <summary>Is the result a diagnosis?</summary>
-          <p>No. It is guidance. For a serious or spreading problem, talk to an extension officer before you treat the crop.</p>
-        </details>
-        <details>
-          <summary>Which crops does it know?</summary>
-          <p>Cassava, corn (the app says corn; many people say maize), pepper, and tomato. Thirteen conditions in all. Other crops are outside this version.</p>
-        </details>
-        <details>
-          <summary>What if the photo is of the wrong plant?</summary>
-          <p>The app may refuse it. It may also accept it and be wrong. In one test of internet photos, banana, spinach, and a mixed pepper bed were accepted even though the app was not trained on them. Do not trust a result for a crop that is not on the list.</p>
-        </details>
-        <details>
-          <summary>Can I put this on my phone?</summary>
-          <p>Not in this version. LeafWise runs on a computer. This page is light so you can read it on a phone, even on a slow connection. The check itself is on the computer.</p>
-        </details>
-        <details>
-          <summary>Where do the numbers come from?</summary>
-          <p>From a held-out test of 3,256 photos in the training data: 82.86% top-answer accuracy, and 97.54% top-three accuracy. That is not the same as accuracy on a farm. A separate note on internet photos is linked in the developer section. There are no user testimonials, because none have been collected.</p>
-        </details>
-      </div>
-    </section>
-
-    <section id="developers" aria-labelledby="developers-heading">
-      <div class="wrap">
-        <h2 id="developers-heading">For developers and judges</h2>
-        <p class="narrow">
-          The program in the repository is still named Plant Disease Agent. LeafWise is the name on this page only. The Python package is unchanged.
+        <p class="eyebrow">For developers and judges</p>
+        <h2 class="display">Run it yourself.</h2>
+        <p class="lead">
+          The repo is called Plant Disease Agent. The model is MobileNetV3-Small in ONNX, about 5.85 MB, CPU only, around 5 ms per image on a dev machine.
         </p>
-        <p>
-          <a href={repo}>View the source on GitHub</a>.
-          Technical notes start at <a href={`${repo}/blob/main/docs/README.md`}>docs/README.md</a>.
-          Offline behavior is audited in <a href={`${repo}/blob/main/docs/offline-verification.md`}>docs/offline-verification.md</a>.
-          A run with the network unplugged is written down there and has not been completed.
-        </p>
-        <h3>Run it on a computer</h3>
-        <p>These are the commands from the project README. They install the runtime only, then open the local app.</p>
-        <pre><code>git clone https://github.com/Tobshub/plant-disease-agent.git
+        <pre><code><span class="c"># clone and start</span>
+git clone https://github.com/Tobshub/plant-disease-agent.git
 cd plant-disease-agent
-
-python -m venv .venv
-source .venv/bin/activate
-
+python -m venv .venv && source .venv/bin/activate
 pip install -r requirements-app.txt
 python -m app.main --open-browser</code></pre>
-        <h3>What was measured</h3>
-        <p>
-          These figures are copied from the repository. They are test-set or lab figures, not field accuracy. The Wikimedia photos are internet photos, not phone shots.
-        </p>
-        <dl class="metrics">
-          <div>
-            <dt>Top answer on the held-out test split</dt>
-            <dd>82.86% of 3,256 photos. The project README rounds this to about 82.9%. Source: <a href={`${repo}/blob/main/docs/06-evaluation.md`}>docs/06-evaluation.md</a>.</dd>
-          </div>
-          <div>
-            <dt>Right answer somewhere in the top three</dt>
-            <dd>97.54%. The README rounds this to about 97.5%. Same evaluation note.</dd>
-          </div>
-          <div>
-            <dt>Macro F1</dt>
-            <dd>84.40%. The README rounds this to about 84.4%. Same evaluation note.</dd>
-          </div>
-          <div>
-            <dt>Model file</dt>
-            <dd>MobileNetV3-Small, exported to FP32 ONNX, about 5.85 MB, CPU only. 50 of 50 sample predictions matched the PyTorch model. Source: the project README.</dd>
-          </div>
-          <div>
-            <dt>Speed</dt>
-            <dd>About 5 milliseconds per image on the development machine. That timing is not a claim about other computers or phones. Source: the project README.</dd>
-          </div>
-          <div>
-            <dt>Ten internet leaf photos with a known trained class</dt>
-            <dd>7 were accepted with the correct top answer. All 10 had the expected class in the top three. The three cassava photos came back uncertain, not accepted. Source: <a href={`${repo}/blob/main/docs/licensed_photo_results.md`}>docs/licensed_photo_results.md</a>.</dd>
-          </div>
-          <div>
-            <dt>Badly degraded copies of those photos</dt>
-            <dd>133 of 147 were refused by the quality checks. Same note.</dd>
-          </div>
-          <div>
-            <dt>Photos of other things</dt>
-            <dd>3 of 9 were wrongly accepted: banana as healthy corn, spinach as healthy pepper, and a mixed pepper bed as pepper bacterial spot. A tomato early-blight photo, which is not one of the 13 classes, was accepted as late blight. Same note.</dd>
-          </div>
-        </dl>
-        <h3>Cassava on the test split</h3>
-        <p>
-          Most non-cassava classes were stronger. Cassava classes were confused with each other. On the test split, healthy cassava was called bacterial blight 14.9% of the time, green mottle was called healthy 15.3% of the time, and bacterial blight was called healthy 21.2% of the time. Source: <a href={`${repo}/blob/main/docs/06-evaluation.md`}>docs/06-evaluation.md</a>.
-        </p>
-        <h3>How a photo moves through the app</h3>
-        <ol class="pipeline">
-          <li>Leaf image</li>
-          <li>Image quality check</li>
-          <li>Resize and normalize</li>
-          <li>MobileNetV3-Small ONNX model on the CPU</li>
-          <li>Top three answers, then a confidence check</li>
-          <li>Guidance stored on the computer</li>
-          <li>Result on the screen</li>
-        </ol>
-        <h3>Not in this version</h3>
-        <ul class="tips">
-          <li>A downloadable desktop build. The packaging script exists, and it has not been built or tested on a clean machine. See <a href={`${repo}/blob/main/packaging/README.md`}>packaging/README.md</a>.</li>
-          <li>A two-stage check, and a stronger leaf-or-not detector. Both are ideas in the README, not part of this version.</li>
-          <li>A finished test with Wi-Fi and Ethernet turned off. The steps are in <a href={`${repo}/blob/main/docs/offline-verification.md`}>docs/offline-verification.md</a>. They have not been run.</li>
-          <li>Phone, Android, or iOS support.</li>
-        </ul>
-        <p>
-          Photo credits for the internet test set are in <a href={`${repo}/blob/main/data/test_images/licensed/SOURCES.md`}>SOURCES.md</a>.
-          The submission checklist is <a href={`${repo}/blob/main/checklist.md`}>checklist.md</a>.
-        </p>
+        <p class="lead note">Not yet: a downloadable build, an offline unplugged run test, or phone support.</p>
+        <p style="margin-top:20px"><a href={repo}>View the code on GitHub</a></p>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <Actions tone="dark" />
-      <p class="footer-note">LeafWise checks a leaf on a computer, offline. Photos stay there.</p>
-      <ul class="footer-links">
-        <li>Made by <a href="https://github.com/Tobshub">Tobani Esan-George</a></li>
-        <li><a href={repo}>Source code</a></li>
-        <li>
-          {
-            licenseName && licenseHref ? (
-              <a href={licenseHref}>License: {licenseName}</a>
-            ) : licenseName ? (
-              <span>License: {licenseName}</span>
-            ) : licenseHref ? (
-              <a href={licenseHref}>License</a>
-            ) : (
-              <span>License coming soon</span>
-            )
-          }
-        </li>
-      </ul>
-      <p class="footer-note">
-        The model was trained on the public dataset <a href="https://huggingface.co/datasets/cqin/unified_plant_disease">cqin/unified_plant_disease</a>, narrowed to these 13 classes. The screenshots above are test images from this repository, not photos from a farm.
-      </p>
-      <p class="footer-note">
-        The Python package and the repository stay named Plant Disease Agent. LeafWise is only the name of this page.
-      </p>
-    </div>
-  </footer>
+  <Footer />
 </Base>

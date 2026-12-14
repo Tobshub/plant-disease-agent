@@ -1,0 +1,45 @@
+---
+import Logo from "./Logo.astro";
+import { DEMO_VIDEO_URL, DOWNLOAD_URL, LICENSE, LICENSE_URL } from "../site.config";
+
+const download = DOWNLOAD_URL.trim();
+const demo = DEMO_VIDEO_URL.trim();
+const licenseName = LICENSE.trim();
+const licenseHref = LICENSE_URL.trim();
+const launch =
+  download && demo
+    ? "Download and demo are available"
+    : download
+      ? "Demo: coming soon"
+      : demo
+        ? "Download: coming soon"
+        : "Download and demo: coming soon";
+---
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="/#top">
+        <Logo size={28} />
+        LeafWise
+      </a>
+      <p class="tagline">Offline crop leaf disease checker. Guidance, not a diagnosis.</p>
+    </div>
+    <p>
+      <a href="https://github.com/Tobshub/plant-disease-agent">GitHub</a>
+      · {launch}
+      ·
+      {
+        licenseName && licenseHref ? (
+          <a href={licenseHref}>License: {licenseName}</a>
+        ) : licenseName ? (
+          <span>License: {licenseName}</span>
+        ) : licenseHref ? (
+          <a href={licenseHref}>License</a>
+        ) : (
+          <span>License coming soon</span>
+        )
+      }
+    </p>
+  </div>
+</footer>

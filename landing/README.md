@@ -1,8 +1,8 @@
 # LeafWise landing page
 
-Static page for the offline plant-leaf check. The name **LeafWise** is used only here. The Python package and the repository stay **Plant Disease Agent**.
+Static page for the offline plant-leaf check. **LeafWise** is the name on this page. The Python package and the repository stay **Plant Disease Agent**.
 
-The page is for farmers and extension workers on a phone, including a slow connection. A short section at the bottom is for developers and judges. It ships as HTML and CSS, with no client-side JavaScript.
+The layout follows the Claude Design export: Fraunces and Inter, forest / cream / mango, and the leaf illustration in the hero. It is hand-written Astro and CSS. The export’s React runtime is not shipped.
 
 ## Build
 
@@ -24,9 +24,7 @@ npm run preview
 
 ## Cloudflare Pages
 
-Do not deploy until you mean to. The project is ready to connect.
-
-In the Cloudflare Pages dashboard, set:
+Do not deploy until you mean to.
 
 | Setting | Value |
 | --- | --- |
@@ -34,42 +32,31 @@ In the Cloudflare Pages dashboard, set:
 | Build command | `npm run build` |
 | Build output directory | `dist` |
 
-From this folder, the same build is what `wrangler.toml` points at (`pages_build_output_dir = "./dist"`):
-
-```bash
-npm run build
-npx wrangler pages deploy dist
-```
-
-`public/_headers` is copied into `dist/_headers`. It sets a content security policy with no scripts, and long-lived caching for the screenshots and icons.
+`wrangler.toml` sets `pages_build_output_dir = "./dist"`. `public/_headers` is copied into `dist/_headers`. It allows self-hosted fonts and inlined CSS, and blocks scripts.
 
 When the public URL is known, set `SITE_ORIGIN` in `src/site.config.ts` (no trailing slash) so the Open Graph image link is absolute.
 
 ## Placeholders
 
-Download, demo video, and license are not in the repository yet. Edit one file:
-
-`landing/src/site.config.ts`
+Download, demo video, and license are not in the repository yet. Edit `src/site.config.ts`.
 
 | Name | Empty value | When you fill it in |
 | --- | --- | --- |
-| `DOWNLOAD_URL` | Button says “Download coming soon” | Full `https` link. The button says “Download for computer” |
-| `DEMO_VIDEO_URL` | Button says “Demo video coming soon” | Full `https` link. The button says “Watch the demo” |
+| `DOWNLOAD_URL` | “Download for computer” with a Coming soon tag | The button becomes a link |
+| `DEMO_VIDEO_URL` | “Watch demo” with a Coming soon tag | The button becomes a link |
 | `LICENSE` | Footer says “License coming soon” | License name, for example `MIT` |
 | `LICENSE_URL` | Optional | Link used with `LICENSE` |
 
-Leave a value as `""` until it exists. Do not point the download at a build that has not been made. The packaging script has not been built or tested on a clean machine.
+Leave a value as `""` until it exists. Do not point the download at a build that has not been made.
 
-## Brand images
+## Fonts and brand images
 
-`src/assets/logo.svg` is the one-color mark (leaf, scan bar, check). Favicon, Apple touch icon, and `public/og.png` are generated from it:
+Latin subsets of Fraunces and Inter (variable, woff2) live in `public/fonts/`. Licenses are in `public/fonts/LICENSES.txt` (SIL Open Font License).
+
+`public/favicon.svg` is the one-color leaf mark. Regenerate the PNG icons, Open Graph image, and WebP screenshots with:
 
 ```bash
 npm run render-brand
 ```
 
-That command also rebuilds the WebP screenshots from `docs/images/`. Those screenshots use test images, not farm photos, and the page says so.
-
-## What the page will not claim
-
-Copy follows the landing-page plan. It does not invent accuracy, testimonials, phone-app support, or a finished desktop download. Figures on the page are the ones already in the README and in `docs/06-evaluation.md` and `docs/licensed_photo_results.md`.
+The result screenshots are compressed copies of `docs/images/`. They are test images, not farm photos.

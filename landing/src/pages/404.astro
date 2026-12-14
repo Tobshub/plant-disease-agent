@@ -1,25 +1,20 @@
 ---
-import Logo from "../components/Logo.astro";
+import Footer from "../components/Footer.astro";
+import Header from "../components/Header.astro";
 import Base from "../layouts/Base.astro";
 ---
 
-<Base
-  title="Page not found — LeafWise"
-  description="This LeafWise page does not exist."
->
-  <header class="band">
-    <div class="wrap header-row">
-      <a class="brand" href="/">
-        <Logo />
-        LeafWise
-      </a>
-    </div>
-    <div class="wrap hero">
-      <h1>This page is not here</h1>
-      <p class="lede">The check itself still lives on your computer, not on this website.</p>
-      <div class="actions tone-dark">
-        <a class="button button-primary" href="/">Back to LeafWise</a>
+<Base title="Page not found — LeafWise" description="This LeafWise page does not exist.">
+  <Header />
+  <main id="main">
+    <section class="hero" style="padding-top:24px">
+      <div class="wrap">
+        <p class="eyebrow">LeafWise</p>
+        <h1 class="display">This page is not here.</h1>
+        <p class="lead">The check still runs on a computer. This website is only the introduction.</p>
+        <p style="margin-top:28px"><a class="btn btn-primary" href="/">Back to LeafWise</a></p>
       </div>
-    </div>
-  </header>
+    </section>
+  </main>
+  <Footer />
 </Base>
