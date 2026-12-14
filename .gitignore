@@ -13,6 +13,8 @@ checkpoints/
 artifacts/inspection/*
 !artifacts/inspection/.gitkeep
 artifacts/local_benchmark.json
+artifacts/prepared_dataset/
+artifacts/training/
 
 data/runtime/
 

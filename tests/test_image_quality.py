@@ -79,6 +79,36 @@ def test_metrics_contains_expected_keys() -> None:
     assert expected_keys.issubset(result.metrics.keys())
 
 
+def test_bundled_synthetic_fixtures_match_their_quality_names() -> None:
+    from app.paths import test_images_dir
+
+    root = test_images_dir()
+    assert assess_image_quality(load_image(root / "clear.png")).accepted
+    for name in ("blurry.png", "dark.png", "bright.png", "tiny.png"):
+        result = assess_image_quality(load_image(root / name))
+        assert not result.accepted, name
+
+
 def test_corrupt_image_bytes_raise_via_preprocessing_loader() -> None:
-    with pytest.raises(ValueError):
+    with pytest.raises(ValueError, match="not a readable image"):
         load_image(b"not an image")
+
+
+@pytest.mark.parametrize("format_name", ["PNG", "JPEG", "WEBP"])
+def test_common_image_formats_load(format_name: str) -> None:
+    from io import BytesIO
+
+    image = Image.new("RGB", (80, 80), (30, 90, 40))
+    buffer = BytesIO()
+    image.save(buffer, format=format_name)
+    loaded = load_image(buffer.getvalue())
+    assert loaded.size == (80, 80)
+    assert loaded.mode == "RGB"
+
+
+def test_large_image_preprocesses_to_model_input() -> None:
+    from app.preprocessing import preprocess_image
+
+    image = Image.new("RGB", (1600, 1200), (40, 120, 30))
+    tensor = preprocess_image(image, 224)
+    assert tensor.shape == (1, 3, 224, 224)

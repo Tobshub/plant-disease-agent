@@ -44,6 +44,18 @@ This list is derived from `models/labels.json` at runtime — the app's
 hand-maintained copy. Any other crop or condition is outside this
 prototype's scope and may produce unreliable results.
 
+## What a result looks like
+
+These screenshots use the synthetic fixtures in `data/test_images/`, not field photos.
+
+![Accepted result for a synthetic in-focus frame](docs/images/accepted-result.png)
+
+![Uncertain result, shown as not a diagnosis](docs/images/uncertain-result.png)
+
+![Dark frame rejected before the model runs](docs/images/quality-rejected.png)
+
+The noise frame above is accepted as tomato healthy. That is a real limitation of this prototype: a sharp picture of something other than a supported leaf can still clear the confidence check. Low-confidence results are labeled "Not a diagnosis," and dark, bright, blurry, tiny, or low-contrast frames are rejected first.
+
 ## Architecture
 
 **Runtime (inference) pipeline:**
@@ -95,8 +107,8 @@ flowchart TD
 ## Installation & quick start
 
 ```bash
-git clone <repo>
-cd plant-disease-agent-milestone-1
+git clone https://github.com/Tobshub/plant-disease-agent.git
+cd plant-disease-agent
 
 python -m venv .venv
 source .venv/bin/activate
@@ -106,7 +118,20 @@ python -m app.main --open-browser
 ```
 
 This installs only the runtime dependencies (`onnxruntime`, `numpy`,
-`Pillow`, `gradio`) — no PyTorch, no training stack required.
+`Pillow`, `gradio`). PyTorch, torchvision, datasets, scikit-learn, and
+matplotlib are training-only and live in `requirements-training.txt`.
+
+Paths to the model, labels, and knowledge base are resolved from the
+repository location, so the app does not depend on the current working
+directory. It binds to `127.0.0.1`, disables Gradio sharing and analytics,
+and uses system fonts so the interface does not request a font CDN.
+
+Useful flags:
+
+```bash
+python -m app.main --threads 2
+python -m app.main --no-logging
+```
 
 Or, with the included `Makefile`:
 
@@ -127,11 +152,19 @@ Run the pre-demo smoke test:
 make smoke-test
 ```
 
-Benchmark inference latency against a directory of images:
+Benchmark inference latency against a directory of images. Compare thread
+counts with `--compare-threads 1,2,4` (the report is written to
+`artifacts/local_benchmark.json`, which Git ignores):
 
 ```bash
 make benchmark
+python -m app.benchmark data/test_images --compare-threads 1,2,4
 ```
+
+`data/test_images/` holds synthetic fixtures used by the smoke test and
+benchmark (a clear frame plus blurry, dark, bright, and tiny frames). They
+are generated images, not real crop photos. See
+[`data/test_images/README.md`](data/test_images/README.md).
 
 ## Offline verification
 
@@ -187,8 +220,10 @@ an explicit decision to do so.
 - A dedicated leaf/non-leaf detector ahead of the disease classifier —
   deferred; the current image-quality checks and confidence/ambiguity
   thresholds are considered sufficient for this prototype.
-- Packaging as a standalone desktop build (PyInstaller) — deferred until the
-  Python application has been stable in the field for a while.
+- Packaging as a standalone desktop build (PyInstaller) — a directory-mode
+  spec is in `packaging/`, and path resolution is ready for a frozen build.
+  It has not been verified on a clean machine. The supported demo path is
+  still `pip install -r requirements-app.txt` and `python -m app.main`.
 
 ## License
 

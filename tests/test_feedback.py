@@ -21,6 +21,17 @@ def _sample_result() -> dict:
     }
 
 
+def test_record_feedback_does_not_store_an_image(tmp_path) -> None:
+    path = tmp_path / "feedback.jsonl"
+    record = record_feedback(
+        _sample_result(), "incorrect", correct_label="tomato___healthy", path=path
+    )
+    assert "image" not in record
+    assert "image_bytes" not in record
+    saved = json.loads(path.read_text(encoding="utf-8"))
+    assert "image" not in saved
+
+
 def test_record_feedback_writes_expected_fields(tmp_path) -> None:
     path = tmp_path / "feedback.jsonl"
     record = record_feedback(_sample_result(), "correct", path=path)
@@ -43,14 +54,18 @@ def test_record_feedback_rejects_invalid_value(tmp_path) -> None:
 
 def test_record_feedback_stores_correct_label_on_incorrect(tmp_path) -> None:
     path = tmp_path / "feedback.jsonl"
-    record = record_feedback(_sample_result(), "incorrect", correct_label="tomato___healthy", path=path)
+    record = record_feedback(
+        _sample_result(), "incorrect", correct_label="tomato___healthy", path=path
+    )
     assert record["correct_label"] == "tomato___healthy"
 
 
 def test_export_feedback_csv_round_trip(tmp_path) -> None:
     jsonl_path = tmp_path / "feedback.jsonl"
     record_feedback(_sample_result(), "correct", path=jsonl_path)
-    record_feedback(_sample_result(), "incorrect", correct_label="tomato___healthy", path=jsonl_path)
+    record_feedback(
+        _sample_result(), "incorrect", correct_label="tomato___healthy", path=jsonl_path
+    )
 
     csv_path = export_feedback_csv(jsonl_path, tmp_path / "feedback.csv")
     with csv_path.open(newline="", encoding="utf-8") as file:
@@ -63,13 +78,18 @@ def test_export_feedback_csv_round_trip(tmp_path) -> None:
 
 def test_log_prediction_writes_record(tmp_path) -> None:
     path = tmp_path / "predictions.jsonl"
-    log_prediction(_sample_result(), quality_metrics={"blur_variance": 100.0}, path=path)
+    log_prediction(
+        _sample_result(), quality_metrics={"blur_variance": 100.0}, path=path
+    )
 
     lines = path.read_text(encoding="utf-8").splitlines()
     assert len(lines) == 1
     record = json.loads(lines[0])
     assert record["predicted_label"] == "tomato___late_blight"
     assert record["image_quality_metrics"]["blur_variance"] == 100.0
+    assert record["app_version"] == "0.1.0"
+    assert record["model_version"] == "prototype-fp32-v1"
+    assert "image" not in record
 
 
 def test_log_prediction_disabled_is_noop(tmp_path) -> None:

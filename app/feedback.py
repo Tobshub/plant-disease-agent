@@ -6,7 +6,10 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-DEFAULT_FEEDBACK_PATH = Path("data/runtime/feedback.jsonl")
+from app.paths import feedback_csv_path, feedback_path
+
+DEFAULT_FEEDBACK_PATH = feedback_path()
+DEFAULT_FEEDBACK_CSV_PATH = feedback_csv_path()
 VALID_FEEDBACK_VALUES = {"correct", "incorrect", "not_sure"}
 
 
@@ -40,7 +43,7 @@ def record_feedback(
 
 def export_feedback_csv(
     jsonl_path: str | Path = DEFAULT_FEEDBACK_PATH,
-    csv_path: str | Path = "data/runtime/feedback.csv",
+    csv_path: str | Path = DEFAULT_FEEDBACK_CSV_PATH,
 ) -> Path:
     source = Path(jsonl_path)
     target = Path(csv_path)
@@ -53,7 +56,15 @@ def export_feedback_csv(
             if line:
                 records.append(json.loads(line))
 
-    fieldnames = ["timestamp", "prediction", "confidence", "top_three", "status", "feedback", "correct_label"]
+    fieldnames = [
+        "timestamp",
+        "prediction",
+        "confidence",
+        "top_three",
+        "status",
+        "feedback",
+        "correct_label",
+    ]
     with target.open("w", encoding="utf-8", newline="") as file:
         writer = csv.DictWriter(file, fieldnames=fieldnames)
         writer.writeheader()

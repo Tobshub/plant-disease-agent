@@ -38,6 +38,10 @@ demo.launch(
 )
 ```
 
+Construct the app with `analytics_enabled=False` and set
+`GRADIO_ANALYTICS_ENABLED=False` before Gradio is imported. Use system fonts
+rather than a Google font stylesheet.
+
 Do not use public sharing, remote assets, analytics, API keys, or runtime downloads.
 
 ## Input-quality checks

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 import time
 from dataclasses import dataclass
 from pathlib import Path
@@ -9,6 +10,8 @@ from typing import Any
 
 import numpy as np
 
+from app.image_quality import ImageQualityResult, screen_image
+from app.paths import knowledge_base_path, labels_path, model_path
 from app.preprocessing import ImageInput, preprocess_image
 
 
@@ -56,6 +59,7 @@ class PlantDiseaseClassifier:
         self.image_size = int(image_size)
         self.thresholds = thresholds or Thresholds()
         self.thresholds.validate()
+        self.intra_op_threads = intra_op_threads
         self.knowledge_base = None
 
         if not self.model_path.exists():
@@ -85,7 +89,9 @@ class PlantDiseaseClassifier:
                 providers=["CPUExecutionProvider"],
             )
         except Exception as exc:
-            raise RuntimeError(f"Failed to initialize ONNX Runtime session: {exc}") from exc
+            raise RuntimeError(
+                f"Failed to initialize ONNX Runtime session: {exc}"
+            ) from exc
         self.input_name = self.session.get_inputs()[0].name
         self.output_name = self.session.get_outputs()[0].name
 
@@ -137,7 +143,9 @@ class PlantDiseaseClassifier:
             )
 
         top = predictions[0]
-        second_confidence = predictions[1]["confidence"] if len(predictions) > 1 else 0.0
+        second_confidence = (
+            predictions[1]["confidence"] if len(predictions) > 1 else 0.0
+        )
         margin = top["confidence"] - second_confidence
 
         if top["confidence"] < self.thresholds.minimum_confidence:
@@ -162,41 +170,75 @@ class PlantDiseaseClassifier:
         return result
 
 
+def quality_rejection_payload(
+    quality: ImageQualityResult,
+    *,
+    model_name: str | None = None,
+) -> dict[str, Any]:
+    return {
+        "status": "quality_rejected",
+        "reasons": list(quality.reasons),
+        "quality_metrics": dict(quality.metrics),
+        "predictions": [],
+        "confidence": None,
+        "plant": None,
+        "condition": None,
+        "top_two_margin": None,
+        "inference_ms": None,
+        "model": model_name,
+    }
+
+
+def run_if_quality_ok(
+    classifier: PlantDiseaseClassifier,
+    image: ImageInput,
+    *,
+    top_k: int = 3,
+) -> dict[str, Any]:
+    """Assess image quality and run inference only when the image is accepted."""
+    loaded, quality = screen_image(image)
+    if not quality.accepted:
+        return quality_rejection_payload(quality, model_name=classifier.model_path.name)
+    result = classifier.predict(loaded, top_k=top_k)
+    result["quality_metrics"] = dict(quality.metrics)
+    result["reasons"] = []
+    return result
+
+
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Run offline ONNX plant-disease inference.")
+    parser = argparse.ArgumentParser(
+        description="Run offline ONNX plant-disease inference."
+    )
     parser.add_argument("image", type=Path)
-    parser.add_argument(
-        "--model",
-        type=Path,
-        default=Path("models/plant_disease_fp32.onnx"),
-    )
-    parser.add_argument(
-        "--labels",
-        type=Path,
-        default=Path("models/labels.json"),
-    )
+    parser.add_argument("--model", type=Path, default=model_path())
+    parser.add_argument("--labels", type=Path, default=labels_path())
     parser.add_argument("--minimum-confidence", type=float, default=0.65)
     parser.add_argument("--minimum-margin", type=float, default=0.15)
     parser.add_argument("--threads", type=int, default=None)
     parser.add_argument(
         "--knowledge-base",
         type=Path,
-        default=Path("data/disease_info.json"),
-        help="Offline guidance JSON. Pass a missing path only if guidance is not required.",
+        default=knowledge_base_path(),
+        help="Offline guidance JSON.",
     )
     return parser.parse_args()
 
 
 def main() -> None:
     args = parse_args()
-    classifier = PlantDiseaseClassifier(
-        args.model,
-        args.labels,
-        thresholds=Thresholds(args.minimum_confidence, args.minimum_margin),
-        intra_op_threads=args.threads,
-        knowledge_base_path=args.knowledge_base,
-    )
-    print(json.dumps(classifier.predict(args.image), indent=2))
+    try:
+        classifier = PlantDiseaseClassifier(
+            args.model,
+            args.labels,
+            thresholds=Thresholds(args.minimum_confidence, args.minimum_margin),
+            intra_op_threads=args.threads,
+            knowledge_base_path=args.knowledge_base,
+        )
+        payload = run_if_quality_ok(classifier, args.image)
+    except (FileNotFoundError, ValueError, RuntimeError, TypeError, OSError) as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        raise SystemExit(1) from exc
+    print(json.dumps(payload, indent=2))
 
 
 if __name__ == "__main__":

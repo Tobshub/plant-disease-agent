@@ -1,9 +1,13 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import TYPE_CHECKING
 
 import numpy as np
 from PIL import Image
+
+if TYPE_CHECKING:
+    from app.preprocessing import ImageInput
 
 MIN_WIDTH = 64
 MIN_HEIGHT = 64
@@ -78,15 +82,34 @@ def assess_image_quality(
         )
 
     if mean_brightness <= dark_mean_max or dark_pixel_ratio >= dark_pixel_ratio_max:
-        reasons.append("Image is almost completely dark. Retake the photo in better light.")
+        reasons.append(
+            "Image is almost completely dark. Retake the photo in better light."
+        )
 
-    if mean_brightness >= bright_mean_min or bright_pixel_ratio >= bright_pixel_ratio_max:
-        reasons.append("Image is almost completely bright/washed out. Reduce glare or exposure.")
+    if (
+        mean_brightness >= bright_mean_min
+        or bright_pixel_ratio >= bright_pixel_ratio_max
+    ):
+        reasons.append(
+            "Image is almost completely bright/washed out. Reduce glare or exposure."
+        )
 
     if std_brightness < contrast_std_min:
-        reasons.append("Image has very low contrast. Retake with clearer lighting on the leaf.")
+        reasons.append(
+            "Image has very low contrast. Retake with clearer lighting on the leaf."
+        )
 
     if blur_variance < blur_variance_min:
-        reasons.append("Image appears too blurry. Hold the camera steady and focus on the leaf.")
+        reasons.append(
+            "Image appears too blurry. Hold the camera steady and focus on the leaf."
+        )
 
     return ImageQualityResult(accepted=not reasons, reasons=reasons, metrics=metrics)
+
+
+def screen_image(image: ImageInput) -> tuple[Image.Image, ImageQualityResult]:
+    """Load an image and assess quality before any model inference."""
+    from app.preprocessing import load_image
+
+    loaded = load_image(image)
+    return loaded, assess_image_quality(loaded)

@@ -38,12 +38,12 @@ Implement pre-inference checks so obviously poor images are rejected before mode
 
 ### Required checks
 
-- [ ] Reject unreadable/corrupt images
-- [ ] Reject extremely small images
-- [ ] Detect excessive blur
-- [ ] Detect images that are almost completely dark
-- [ ] Detect images that are almost completely bright
-- [ ] Detect extremely low-contrast images
+- [x] Reject unreadable/corrupt images
+- [x] Reject extremely small images
+- [x] Detect excessive blur
+- [x] Detect images that are almost completely dark
+- [x] Detect images that are almost completely bright
+- [x] Detect extremely low-contrast images
 
 ### Suggested implementation
 
@@ -83,14 +83,15 @@ Use OpenCV only if necessary. Prefer NumPy + Pillow where practical to keep runt
 ### Acceptance criteria
 
 - [ ] Clear phone photos pass
-- [ ] Very blurry photos fail
-- [ ] Nearly black images fail
-- [ ] Nearly white images fail
-- [ ] Tiny images fail
-- [ ] Failure reason is human-readable
-- [ ] Quality checks run before ONNX inference
-- [ ] Quality failures are shown clearly in the Gradio UI
-- [ ] Unit tests cover every rejection condition
+  - Open: needs a real phone photo and a person. Synthetic in-focus frames pass in `tests/test_image_quality.py`.
+- [x] Very blurry photos fail
+- [x] Nearly black images fail
+- [x] Nearly white images fail
+- [x] Tiny images fail
+- [x] Failure reason is human-readable
+- [x] Quality checks run before ONNX inference
+- [x] Quality failures are shown clearly in the Gradio UI
+- [x] Unit tests cover every rejection condition
 
 ---
 
@@ -102,12 +103,12 @@ Implement safer handling for inputs outside the supported domain.
 
 ### Required work
 
-- [ ] Add explicit unsupported-image messaging to the UI
-- [ ] Treat low-confidence predictions as `uncertain`
-- [ ] Treat close top-2 predictions as `ambiguous`
-- [ ] Ensure uncertain results do not present disease guidance as definitive
-- [ ] Add a visible supported-crops list
-- [ ] Add a clear message that unsupported crops may produce unreliable results
+- [x] Add explicit unsupported-image messaging to the UI
+- [x] Treat low-confidence predictions as `uncertain`
+- [x] Treat close top-2 predictions as `ambiguous`
+- [x] Ensure uncertain results do not present disease guidance as definitive
+- [x] Add a visible supported-crops list
+- [x] Add a clear message that unsupported crops may produce unreliable results
 
 ### Test cases
 
@@ -122,11 +123,14 @@ Add a manual test set containing:
 - [ ] Unsupported plant
 - [ ] Multiple mixed plant leaves
 
+Open: these need real photos with confirmed usage rights and a human tester. They are not in the repo. `data/test_images/uncertain_split.png` is only a synthetic non-leaf that the committed model currently marks uncertain.
+
 ### Acceptance criteria
 
 - [ ] App never claims certainty for obviously unsupported inputs
-- [ ] UI explains model limitations
-- [ ] Application never crashes on unusual images
+  - Open: low confidence and a close top-two become uncertain or ambiguous, and those states are not shown as a diagnosis. A sharp non-leaf can still be accepted. The noise fixture in `data/test_images/clear.png` is currently accepted as tomato healthy. `experimental/non_leaf.py` is a scaffold only and is not on the runtime path.
+- [x] UI explains model limitations
+- [x] Application never crashes on unusual images
 
 ---
 
@@ -144,29 +148,29 @@ uncertain
 
 ### Accepted
 
-- [ ] Show plant and condition prominently
-- [ ] Show confidence
-- [ ] Show top-3 predictions
-- [ ] Show full knowledge-base guidance
+- [x] Show plant and condition prominently
+- [x] Show confidence
+- [x] Show top-3 predictions
+- [x] Show full knowledge-base guidance
 
 ### Ambiguous
 
-- [ ] Clearly state that multiple conditions are plausible
-- [ ] Show top-3 predictions prominently
-- [ ] Recommend taking another photo
-- [ ] Avoid overly strong wording in guidance
+- [x] Clearly state that multiple conditions are plausible
+- [x] Show top-3 predictions prominently
+- [x] Recommend taking another photo
+- [x] Avoid overly strong wording in guidance
 
 ### Uncertain
 
-- [ ] Do not present the top class as a diagnosis
-- [ ] Show why the result was rejected
-- [ ] Provide photo-retake instructions
-- [ ] Still allow the user to inspect top-3 predictions if useful
+- [x] Do not present the top class as a diagnosis
+- [x] Show why the result was rejected
+- [x] Provide photo-retake instructions
+- [x] Still allow the user to inspect top-3 predictions if useful
 
 ### Acceptance criteria
 
-- [ ] Users can visually distinguish all three states immediately
-- [ ] Uncertain outputs never look like successful diagnoses
+- [x] Users can visually distinguish all three states immediately
+- [x] Uncertain outputs never look like successful diagnoses
 
 ---
 
@@ -201,10 +205,10 @@ The app currently supports:
 
 ### Required work
 
-- [ ] Add a collapsible or compact supported-crops section
-- [ ] Derive the list from `models/labels.json`, not duplicated hard-coded UI data
-- [ ] Format label names into readable text
-- [ ] Mention that unsupported crops are outside the prototype scope
+- [x] Add a collapsible or compact supported-crops section
+- [x] Derive the list from `models/labels.json`, not duplicated hard-coded UI data
+- [x] Format label names into readable text
+- [x] Mention that unsupported crops are outside the prototype scope
 
 ---
 
@@ -214,15 +218,16 @@ Audit the full runtime path.
 
 ### Required checks
 
-- [ ] No Hugging Face runtime calls
-- [ ] No remote model downloads
-- [ ] No OpenAI or other AI APIs
-- [ ] No external database
-- [ ] No CDN assets
-- [ ] No external fonts
-- [ ] Gradio public sharing disabled
-- [ ] Server bound to `127.0.0.1`
+- [x] No Hugging Face runtime calls
+- [x] No remote model downloads
+- [x] No OpenAI or other AI APIs
+- [x] No external database
+- [x] No CDN assets
+- [x] No external fonts
+- [x] Gradio public sharing disabled
+- [x] Server bound to `127.0.0.1`
 - [ ] Application still starts with networking disabled
+  - Open: `unshare -n` is not permitted in this environment, so a fully disconnected process start was not run. Code audit, analytics disabled, and loopback-only launch are recorded in `docs/offline-verification.md`.
 
 ### Acceptance test
 
@@ -240,6 +245,8 @@ Then:
 - [ ] Guidance loads
 - [ ] No network errors appear
 
+Open: this is a human test with Wi-Fi and Ethernet disabled. It was not run here.
+
 Document this test in:
 
 ```text
@@ -254,23 +261,23 @@ Review all runtime-facing code.
 
 ### Required cases
 
-- [ ] Missing ONNX model
-- [ ] Missing `labels.json`
-- [ ] Missing `disease_info.json`
-- [ ] Malformed labels JSON
-- [ ] Missing knowledge-base entry
-- [ ] Unsupported image type
-- [ ] Corrupt image
-- [ ] ONNX Runtime initialization failure
-- [ ] Inference exception
-- [ ] Unexpected model output shape
+- [x] Missing ONNX model
+- [x] Missing `labels.json`
+- [x] Missing `disease_info.json`
+- [x] Malformed labels JSON
+- [x] Missing knowledge-base entry
+- [x] Unsupported image type
+- [x] Corrupt image
+- [x] ONNX Runtime initialization failure
+- [x] Inference exception
+- [x] Unexpected model output shape
 
 ### Acceptance criteria
 
-- [ ] Every failure produces a useful message
-- [ ] No raw Python stack trace appears in the normal UI
-- [ ] CLI mode still returns non-zero exit status on fatal errors
-- [ ] Tests cover important failure paths
+- [x] Every failure produces a useful message
+- [x] No raw Python stack trace appears in the normal UI
+- [x] CLI mode still returns non-zero exit status on fatal errors
+- [x] Tests cover important failure paths
 
 ---
 
@@ -318,11 +325,11 @@ Each record should contain:
 
 ### Requirements
 
-- [ ] Do not save source images by default
-- [ ] Allow optional correct-class selection after `Incorrect`
-- [ ] Add export-to-CSV functionality
-- [ ] All data remains local
-- [ ] UI confirms feedback was saved
+- [x] Do not save source images by default
+- [x] Allow optional correct-class selection after `Incorrect`
+- [x] Add export-to-CSV functionality
+- [x] All data remains local
+- [x] UI confirms feedback was saved
 
 ---
 
@@ -349,10 +356,10 @@ Fields:
 
 ### Requirements
 
-- [ ] Images are not stored by default
-- [ ] Logging can be disabled
-- [ ] Log write failures do not break inference
-- [ ] Runtime directory is ignored by Git
+- [x] Images are not stored by default
+- [x] Logging can be disabled
+- [x] Log write failures do not break inference
+- [x] Runtime directory is ignored by Git
 
 Add to `.gitignore`:
 
@@ -384,16 +391,16 @@ UI-ready response
 
 ### Required tests
 
-- [ ] Valid image → accepted response
-- [ ] Low-confidence mock → uncertain response
-- [ ] Close predictions → ambiguous response
-- [ ] Blurry image → rejected before model inference
-- [ ] Dark image → rejected before model inference
-- [ ] Missing KB entry → safe fallback
-- [ ] All 13 model labels have KB entries
-- [ ] Top-three output is sorted descending
-- [ ] Confidence values sum approximately to 1
-- [ ] Model is loaded once, not per prediction
+- [x] Valid image → accepted response
+- [x] Low-confidence mock → uncertain response
+- [x] Close predictions → ambiguous response
+- [x] Blurry image → rejected before model inference
+- [x] Dark image → rejected before model inference
+- [x] Missing KB entry → safe fallback
+- [x] All 13 model labels have KB entries
+- [x] Top-three output is sorted descending
+- [x] Confidence values sum approximately to 1
+- [x] Model is loaded once, not per prediction
 
 ---
 
@@ -448,9 +455,9 @@ python -m app.main --threads 4
 
 ### Acceptance criteria
 
-- [ ] Thread count reaches ONNX Runtime session options
-- [ ] Default remains reasonable
-- [ ] Benchmark can compare thread counts
+- [x] Thread count reaches ONNX Runtime session options
+- [x] Default remains reasonable
+- [x] Benchmark can compare thread counts
 
 ---
 
@@ -462,18 +469,18 @@ Improve hackathon-demo usability.
 
 ### Required improvements
 
-- [ ] Strong project title / branding area
-- [ ] Short one-line value proposition
-- [ ] Clear offline badge
-- [ ] Clean image-upload area
-- [ ] Strong visual hierarchy for result
-- [ ] Confidence shown as percentage
-- [ ] Top-three predictions easy to scan
-- [ ] Knowledge-base content broken into readable sections
-- [ ] Supported-crops section
-- [ ] Clear disclaimer
-- [ ] Mobile-width layout still usable
-- [ ] Avoid excessive technical jargon
+- [x] Strong project title / branding area
+- [x] Short one-line value proposition
+- [x] Clear offline badge
+- [x] Clean image-upload area
+- [x] Strong visual hierarchy for result
+- [x] Confidence shown as percentage
+- [x] Top-three predictions easy to scan
+- [x] Knowledge-base content broken into readable sections
+- [x] Supported-crops section
+- [x] Clear disclaimer
+- [x] Mobile-width layout still usable
+- [x] Avoid excessive technical jargon
 
 ### Demo readability
 
@@ -488,10 +495,10 @@ The important result should be understandable from several feet away:
 
 ## 13. Add a restart / analyze-another-image flow
 
-- [ ] Add obvious `Analyze another image` or `Clear` action
-- [ ] Reset all previous results
-- [ ] Reset feedback state
-- [ ] Avoid stale guidance remaining after image removal
+- [x] Add obvious `Analyze another image` or `Clear` action
+- [x] Reset all previous results
+- [x] Reset feedback state
+- [x] Avoid stale guidance remaining after image removal
 
 ---
 
@@ -565,16 +572,25 @@ plant-disease-agent/
 
 ### Cleanup tasks
 
-- [ ] Delete abandoned scripts
-- [ ] Remove temporary notebooks if not needed
-- [ ] Remove duplicate milestone files
-- [ ] Remove large training data from repository
-- [ ] Remove checkpoints that are not required
-- [ ] Remove debug prints
-- [ ] Remove unused imports
-- [ ] Run formatter
-- [ ] Run linter
-- [ ] Run all tests
+- [x] Delete abandoned scripts
+  - None were in the tree.
+- [x] Remove temporary notebooks if not needed
+  - None were in the tree.
+- [x] Remove duplicate milestone files
+  - None were in the tree. The README clone path no longer says `plant-disease-agent-milestone-1`.
+- [x] Remove large training data from repository
+  - No dataset checkout is committed.
+- [x] Remove checkpoints that are not required
+  - No checkpoints are committed. `*.pt`, `*.pth`, and `checkpoints/` stay ignored.
+- [x] Remove debug prints
+  - App modules have no debug prints. Training scripts still print their CLI summaries.
+- [x] Remove unused imports
+- [x] Run formatter
+  - `ruff format` on `app/`, `tests/`, and `experimental/`.
+- [x] Run linter
+  - `ruff check app tests experimental --select F,E9,I` is clean. Pre-existing `TRY004` and `UP017` findings were left so validation errors stay `ValueError` and timestamps keep `timezone.utc`.
+- [x] Run all tests
+  - 84 passed. `python -m app.smoke_test` passed.
 
 ---
 
@@ -671,26 +687,27 @@ must work without installing the training stack.
 
 README should include:
 
-- [ ] Project overview
-- [ ] Problem statement
-- [ ] Solution
-- [ ] Why offline inference matters
-- [ ] Screenshot/GIF
-- [ ] Supported crops and conditions
-- [ ] Architecture diagram
-- [ ] Model architecture
-- [ ] Dataset source
-- [ ] Test metrics
-- [ ] Model size
-- [ ] Installation
-- [ ] Quick start
-- [ ] Offline verification
-- [ ] Training instructions
-- [ ] Evaluation instructions
-- [ ] Limitations
-- [ ] Safety disclaimer
-- [ ] Future improvements
+- [x] Project overview
+- [x] Problem statement
+- [x] Solution
+- [x] Why offline inference matters
+- [x] Screenshot/GIF
+- [x] Supported crops and conditions
+- [x] Architecture diagram
+- [x] Model architecture
+- [x] Dataset source
+- [x] Test metrics
+- [x] Model size
+- [x] Installation
+- [x] Quick start
+- [x] Offline verification
+- [x] Training instructions
+- [x] Evaluation instructions
+- [x] Limitations
+- [x] Safety disclaimer
+- [x] Future improvements
 - [ ] License
+  - Open: no license has been chosen. README still says that. Do not invent one.
 
 ### Quick start must be short
 
@@ -802,6 +819,8 @@ On a clean machine/VM:
 - [ ] Guidance loads
 - [ ] No internet required
 
+Open: `packaging/PlantDiseaseAgent.spec` and `packaging/build.sh` exist, and `app/paths.py` resolves bundle paths, but the package was not built or run on a clean machine.
+
 ---
 
 ## 22. Add packaging path handling
@@ -840,11 +859,15 @@ data/test_images/
 
 Include, where licensing permits:
 
-- Healthy example
-- Clear diseased example
-- Ambiguous example
-- Poor-quality example
-- Unsupported example
+- [ ] Healthy example
+- [ ] Clear diseased example
+- [ ] Ambiguous example
+- [ ] Poor-quality example
+  - Synthetic `blurry.png`, `dark.png`, `bright.png`, and `tiny.png` are committed. A real leaf photo is not.
+- [ ] Unsupported example
+  - `uncertain_split.png` is a synthetic non-leaf the committed model currently marks uncertain. It is not a photo of an unsupported crop.
+
+Open: real healthy, diseased, ambiguous, and unsupported photos were not committed. Usage rights were not established, and synthetic search did not find a frame the committed model marks ambiguous.
 
 Do not commit images without appropriate usage rights.
 
@@ -885,11 +908,11 @@ Run this immediately before the live hackathon demo.
 
 At application startup:
 
-- [ ] Validate model file exists
-- [ ] Validate labels
-- [ ] Validate 13-class output
-- [ ] Validate KB coverage
-- [ ] Show a clean startup failure if invalid
+- [x] Validate model file exists
+- [x] Validate labels
+- [x] Validate 13-class output
+- [x] Validate KB coverage
+- [x] Show a clean startup failure if invalid
 
 Do not wait until the first user prediction to discover missing artifacts.
 
@@ -899,10 +922,12 @@ Do not wait until the first user prediction to discover missing artifacts.
 
 ## 26. Add CSV feedback export
 
-- [ ] Export prediction + feedback records
-- [ ] Exclude image data
-- [ ] User chooses destination
-- [ ] CSV opens cleanly in spreadsheet software
+- [x] Export prediction + feedback records
+- [x] Exclude image data
+- [x] User chooses destination
+  - The UI writes `data/runtime/feedback.csv` and offers that file as a browser download.
+- [x] CSV opens cleanly in spreadsheet software
+  - `tests/test_feedback.py` writes the file with the csv module and reads the rows back.
 
 ---
 
@@ -949,6 +974,8 @@ For the hackathon, quality checks + confidence rejection are sufficient.
 
 The coding agent should leave these items ready for a human tester.
 
+Open: every box in this section stays unchecked. Several behaviors have automated coverage, but this list asks for a person, a phone, a disconnected network, or a clean machine. A fresh virtualenv with only `requirements-app.txt` did pass `python -m app.smoke_test` on this machine; that does not replace the clean-machine list.
+
 ## Functional
 
 - [ ] JPG works
@@ -993,19 +1020,24 @@ The coding agent should leave these items ready for a human tester.
 
 The engineering portion of the hackathon submission is complete when:
 
-- [ ] Input-quality validation is implemented
+- [x] Input-quality validation is implemented
 - [ ] Unsupported/uncertain behavior is safe and clear
-- [ ] Gradio UI is polished and stable
+  - Open: uncertain and ambiguous results are visually distinct and are not shown as a diagnosis. A sharp non-leaf can still be accepted. See section 2.
+- [x] Gradio UI is polished and stable
 - [ ] Full workflow works with networking disabled
-- [ ] Runtime dependencies are minimal
-- [ ] Automated tests pass
-- [ ] Smoke test passes
-- [ ] README provides a working quick start
-- [ ] Architecture is documented
-- [ ] Repository contains no secrets or unnecessary datasets
+  - Open: needs the disconnected-network procedure in section 5. `unshare -n` was not permitted here.
+- [x] Runtime dependencies are minimal
+- [x] Automated tests pass
+- [x] Smoke test passes
+- [x] README provides a working quick start
+- [x] Architecture is documented
+- [x] Repository contains no secrets or unnecessary datasets
 - [ ] Demo test images are prepared
+  - Open: synthetic quality and uncertainty fixtures are committed. Real healthy, diseased, ambiguous, and unsupported photos are not. See section 23.
 - [ ] Application has been tested in a clean environment
+  - Open for a clean machine. A new virtualenv with only `requirements-app.txt` passed the smoke test on this machine.
 - [ ] Optional PyInstaller package is working, if packaging is included in the submission
+  - Open: spec and path handling exist. The bundle was not built.
 
 ---
 
@@ -1013,25 +1045,28 @@ The engineering portion of the hackathon submission is complete when:
 
 Work through the repository in this order:
 
-1. [ ] Inspect the existing codebase before changing APIs
-2. [ ] Run existing tests and establish a baseline
-3. [ ] Implement `app/image_quality.py`
-4. [ ] Integrate quality validation into inference/UI
-5. [ ] Harden uncertainty and unsupported-image UX
-6. [ ] Add supported-crops UI
-7. [ ] Add runtime error handling
-8. [ ] Add integration tests
-9. [ ] Add local logging/feedback
-10. [ ] Add benchmark command
-11. [ ] Add smoke test
-12. [ ] Clean runtime dependencies
-13. [ ] Clean repository structure
-14. [ ] Harden `.gitignore`
-15. [ ] Polish Gradio UI
-16. [ ] Add architecture documentation
-17. [ ] Rewrite/update README
+1. [x] Inspect the existing codebase before changing APIs
+2. [x] Run existing tests and establish a baseline
+3. [x] Implement `app/image_quality.py`
+4. [x] Integrate quality validation into inference/UI
+5. [x] Harden uncertainty and unsupported-image UX
+6. [x] Add supported-crops UI
+7. [x] Add runtime error handling
+8. [x] Add integration tests
+9. [x] Add local logging/feedback
+10. [x] Add benchmark command
+11. [x] Add smoke test
+12. [x] Clean runtime dependencies
+13. [x] Clean repository structure
+14. [x] Harden `.gitignore`
+15. [x] Polish Gradio UI
+16. [x] Add architecture documentation
+17. [x] Rewrite/update README
 18. [ ] Perform offline verification
+    - Code audit and loopback UI checks are done. The disconnected-network run in section 5 is still open.
 19. [ ] Perform clean-environment verification
+    - A fresh virtualenv passed the smoke test. The clean-machine list is still open.
 20. [ ] Package with PyInstaller only after everything above is stable
+    - Spec and `app/paths.py` are in place. The bundle was not built or tested.
 
 Do not retrain, quantize, or replace the current FP32 model unless explicitly requested. Preserve the working `plant_disease_fp32.onnx` model and current 13-class label mapping.

@@ -6,7 +6,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-DEFAULT_PREDICTIONS_PATH = Path("data/runtime/predictions.jsonl")
+from app.paths import predictions_path
+
+DEFAULT_PREDICTIONS_PATH = predictions_path()
 
 
 def log_prediction(

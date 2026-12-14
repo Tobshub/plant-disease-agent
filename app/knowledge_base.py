@@ -38,7 +38,9 @@ FALLBACK_ENTRY: dict[str, Any] = {
 class KnowledgeBase:
     """Load and validate reviewed, fully offline disease guidance."""
 
-    def __init__(self, path: str | Path, *, expected_labels: Iterable[str] | None = None) -> None:
+    def __init__(
+        self, path: str | Path, *, expected_labels: Iterable[str] | None = None
+    ) -> None:
         self.path = Path(path)
         if not self.path.exists():
             raise FileNotFoundError(f"Knowledge-base file not found: {self.path}")
@@ -47,7 +49,9 @@ class KnowledgeBase:
             payload = json.load(file)
 
         if not isinstance(payload, dict):
-            raise ValueError("Knowledge base must be a JSON object keyed by model label")
+            raise ValueError(
+                "Knowledge base must be a JSON object keyed by model label"
+            )
 
         self.entries: dict[str, dict[str, Any]] = payload
         self._validate_entries()
@@ -72,16 +76,24 @@ class KnowledgeBase:
             if not isinstance(label, str) or not label:
                 raise ValueError("Knowledge-base labels must be non-empty strings")
             if not isinstance(entry, dict):
-                raise ValueError(f"Knowledge-base entry for {label!r} must be an object")
+                raise ValueError(
+                    f"Knowledge-base entry for {label!r} must be an object"
+                )
 
             missing = sorted(REQUIRED_FIELDS - entry.keys())
             if missing:
-                raise ValueError(f"Knowledge-base entry {label!r} is missing: {', '.join(missing)}")
+                raise ValueError(
+                    f"Knowledge-base entry {label!r} is missing: {', '.join(missing)}"
+                )
 
             for list_field in ("common_signs", "recommended_actions", "photo_advice"):
                 value = entry[list_field]
-                if not isinstance(value, list) or not all(isinstance(item, str) for item in value):
-                    raise ValueError(f"{label!r}.{list_field} must be an array of strings")
+                if not isinstance(value, list) or not all(
+                    isinstance(item, str) for item in value
+                ):
+                    raise ValueError(
+                        f"{label!r}.{list_field} must be an array of strings"
+                    )
 
     def validate_coverage(self, expected_labels: Iterable[str]) -> None:
         expected = set(expected_labels)

@@ -1,3 +1,8 @@
+# Training and evaluation only. The Gradio app does not install this file.
+numpy>=1.26,<3
+torch>=2.2,<3
+torchvision>=0.17,<1
+scikit-learn>=1.4,<2
 datasets>=3.0,<5
 huggingface-hub>=0.25,<2
 Pillow>=10.4,<12
