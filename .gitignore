@@ -4,13 +4,19 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .env
+.env.*
 .DS_Store
+.ipynb_checkpoints/
 
 dataset/
 checkpoints/
 artifacts/inspection/*
 !artifacts/inspection/.gitkeep
+artifacts/local_benchmark.json
+
+data/runtime/
 
 *.pt
 *.pth
 *.onnx
+!models/*.onnx

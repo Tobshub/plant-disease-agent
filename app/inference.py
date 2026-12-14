@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 
 import numpy as np
+
 from app.preprocessing import ImageInput, preprocess_image
 
 
@@ -77,11 +78,14 @@ class PlantDiseaseClassifier:
                 raise ValueError("intra_op_threads must be at least 1")
             options.intra_op_num_threads = intra_op_threads
 
-        self.session = ort.InferenceSession(
-            str(self.model_path),
-            sess_options=options,
-            providers=["CPUExecutionProvider"],
-        )
+        try:
+            self.session = ort.InferenceSession(
+                str(self.model_path),
+                sess_options=options,
+                providers=["CPUExecutionProvider"],
+            )
+        except Exception as exc:
+            raise RuntimeError(f"Failed to initialize ONNX Runtime session: {exc}") from exc
         self.input_name = self.session.get_inputs()[0].name
         self.output_name = self.session.get_outputs()[0].name
 
@@ -105,8 +109,16 @@ class PlantDiseaseClassifier:
 
         tensor = preprocess_image(image, self.image_size)
         started = time.perf_counter()
-        logits = self.session.run([self.output_name], {self.input_name: tensor})[0]
+        try:
+            logits = self.session.run([self.output_name], {self.input_name: tensor})[0]
+        except Exception as exc:
+            raise RuntimeError(f"ONNX Runtime inference failed: {exc}") from exc
         inference_ms = (time.perf_counter() - started) * 1000.0
+
+        if logits.ndim != 2 or logits.shape[-1] != len(self.classes):
+            raise ValueError(
+                f"Unexpected model output shape {logits.shape}; expected (*, {len(self.classes)})"
+            )
 
         probabilities = softmax(logits)[0]
         ranked_ids = np.argsort(probabilities)[::-1][:top_k]

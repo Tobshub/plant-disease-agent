@@ -1,9 +1,10 @@
 from __future__ import annotations
 
 import json
+from collections.abc import Iterable
 from copy import deepcopy
 from pathlib import Path
-from typing import Any, Iterable
+from typing import Any
 
 REQUIRED_FIELDS = {
     "plant",
@@ -58,7 +59,7 @@ class KnowledgeBase:
         cls,
         path: str | Path,
         labels_path: str | Path,
-    ) -> "KnowledgeBase":
+    ) -> KnowledgeBase:
         with Path(labels_path).open(encoding="utf-8") as file:
             labels_payload = json.load(file)
         classes = labels_payload.get("classes")
