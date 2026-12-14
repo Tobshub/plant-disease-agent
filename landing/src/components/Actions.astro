@@ -1,0 +1,39 @@
+---
+import { DEMO_VIDEO_URL, DOWNLOAD_URL } from "../site.config";
+
+interface Props {
+  tone?: "dark" | "light";
+}
+
+const { tone = "light" } = Astro.props;
+const download = DOWNLOAD_URL.trim();
+const demo = DEMO_VIDEO_URL.trim();
+---
+
+<div class:list={["actions", tone === "dark" ? "tone-dark" : "tone-light"]}>
+  {
+    download ? (
+      <a class="button button-primary" href={download}>
+        Download for computer
+      </a>
+    ) : (
+      <button class="button button-primary" type="button" disabled>
+        Download coming soon
+      </button>
+    )
+  }
+  {
+    demo ? (
+      <a class="button button-secondary" href={demo}>
+        Watch the demo
+      </a>
+    ) : (
+      <button class="button button-secondary" type="button" disabled>
+        Demo video coming soon
+      </button>
+    )
+  }
+  {!download && !demo && <p class="soon-note">The computer download and the demo video are not ready yet.</p>}
+  {download && !demo && <p class="soon-note">The demo video is not ready yet.</p>}
+  {!download && demo && <p class="soon-note">The computer download is not ready yet.</p>}
+</div>

@@ -1,0 +1,15 @@
+# Cloudflare Pages project for the LeafWise landing site.
+# Deploy from the landing/ directory when you are ready. This file does not deploy by itself.
+#
+# Dashboard settings, if you connect the Git repository:
+#   Root directory:    landing
+#   Build command:     npm run build
+#   Output directory:  dist
+#
+# Command-line equivalent, from landing/:
+#   npm run build
+#   npx wrangler pages deploy dist
+
+name = "leafwise"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-12-14"

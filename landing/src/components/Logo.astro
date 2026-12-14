@@ -1,0 +1,11 @@
+---
+import logoSvg from "../assets/logo.svg?raw";
+
+interface Props {
+  class?: string;
+}
+
+const { class: className = "logo" } = Astro.props;
+---
+
+<span class={className} aria-hidden="true" set:html={logoSvg} />

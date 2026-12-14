@@ -4,6 +4,8 @@ A fully offline, CPU-friendly plant-leaf disease classifier. Take a photo of a
 leaf, get a top-3 prediction with confidence, and see locally-stored guidance
 — all without an internet connection or any external AI service.
 
+The public page is [LeafWise](landing/README.md), in `landing/`. From that folder the build command is `npm run build` and the output directory is `dist`.
+
 ## Problem
 
 Smallholder farmers often can't get a fast, affordable second opinion on a
