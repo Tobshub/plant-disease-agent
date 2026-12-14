@@ -4,7 +4,7 @@ import numpy as np
 import pytest
 from PIL import Image
 
-from app.image_quality import assess_image_quality
+from app.image_quality import assess_image_quality, green_leaf_fraction
 from app.preprocessing import load_image
 
 RNG = np.random.default_rng(0)
@@ -77,6 +77,35 @@ def test_metrics_contains_expected_keys() -> None:
         "blur_variance",
     }
     assert expected_keys.issubset(result.metrics.keys())
+
+
+def test_green_leaf_passes_and_skin_tone_is_rejected() -> None:
+    rng = np.random.default_rng(1)
+    noise = rng.integers(-70, 70, size=(180, 180, 3))
+    base = np.zeros((180, 180, 3), dtype=np.int16)
+    base[:] = (50, 150, 55)
+    leaf = Image.fromarray(np.clip(base + noise, 0, 255).astype(np.uint8))
+    skin = Image.new("RGB", (180, 180), (190, 150, 130))
+    assert green_leaf_fraction(leaf) > 0.8
+    assert green_leaf_fraction(skin) == 0.0
+    leaf_result = assess_image_quality(leaf)
+    assert leaf_result.accepted, leaf_result.reasons
+    skin_result = assess_image_quality(skin)
+    assert not skin_result.accepted
+    assert any("green leaf" in reason for reason in skin_result.reasons)
+
+
+def test_washed_out_but_not_white_image_is_rejected() -> None:
+    washed = Image.new("RGB", (180, 180), (220, 220, 220))
+    result = assess_image_quality(washed)
+    assert not result.accepted
+    assert any("bright" in reason for reason in result.reasons)
+
+
+def test_licensed_close_up_corn_leaf_is_not_rejected() -> None:
+    image = load_image("data/test_images/licensed/originals/corn_healthy.jpg")
+    result = assess_image_quality(image)
+    assert result.accepted, result.reasons
 
 
 def test_bundled_synthetic_fixtures_match_their_quality_names() -> None:

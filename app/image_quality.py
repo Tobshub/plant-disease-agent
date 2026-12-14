@@ -14,9 +14,15 @@ MIN_HEIGHT = 64
 BLUR_VARIANCE_MIN = 40.0
 DARK_MEAN_MAX = 25.0
 DARK_PIXEL_RATIO_MAX = 0.85
-BRIGHT_MEAN_MIN = 230.0
+# 215 stays above the brightest licensed original (a paper page near 201)
+# and catches washed-out 2.4x exposures that land around 220–230.
+BRIGHT_MEAN_MIN = 215.0
 BRIGHT_PIXEL_RATIO_MAX = 0.85
 CONTRAST_STD_MIN = 12.0
+# Soil, paper, skin, and fruit sit near 0. Real leaves in the licensed set
+# are about 0.09 (a sky-heavy mosaic photo) and up. 0.05 leaves that mosaic
+# photo eligible and rejects frames that are barely green at all.
+GREEN_LEAF_FRACTION_MIN = 0.05
 
 _LAPLACIAN_KERNEL = np.array(
     [[0, 1, 0], [1, -4, 1], [0, 1, 0]],
@@ -43,6 +49,14 @@ def _variance_of_laplacian(gray: np.ndarray) -> float:
     return float(convolved.var())
 
 
+def green_leaf_fraction(image: Image.Image) -> float:
+    """Share of pixels that are clearly greener than they are red or blue."""
+    array = np.asarray(image.convert("RGB"), dtype=np.float32) / 255.0
+    red, green, blue = array[:, :, 0], array[:, :, 1], array[:, :, 2]
+    leaf = (green > red + 0.04) & (green > blue + 0.02) & (green > 0.12)
+    return float(leaf.mean())
+
+
 def assess_image_quality(
     image: Image.Image,
     *,
@@ -57,6 +71,7 @@ def assess_image_quality(
 ) -> ImageQualityResult:
     width, height = image.size
     gray = np.asarray(image.convert("L"), dtype=np.float32)
+    leaf_fraction = green_leaf_fraction(image)
 
     mean_brightness = float(gray.mean())
     std_brightness = float(gray.std())
@@ -72,6 +87,7 @@ def assess_image_quality(
         "dark_pixel_ratio": dark_pixel_ratio,
         "bright_pixel_ratio": bright_pixel_ratio,
         "blur_variance": blur_variance,
+        "green_leaf_fraction": leaf_fraction,
     }
 
     reasons: list[str] = []
@@ -102,6 +118,12 @@ def assess_image_quality(
     if blur_variance < blur_variance_min:
         reasons.append(
             "Image appears too blurry. Hold the camera steady and focus on the leaf."
+        )
+
+    if leaf_fraction < GREEN_LEAF_FRACTION_MIN:
+        reasons.append(
+            "Very little of this photo looks like a green leaf. "
+            "Photograph a cassava, corn, pepper, or tomato leaf."
         )
 
     return ImageQualityResult(accepted=not reasons, reasons=reasons, metrics=metrics)

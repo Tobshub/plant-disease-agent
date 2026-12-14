@@ -209,8 +209,10 @@ an explicit decision to do so.
 - A prediction is **not** a definitive diagnosis. For serious, spreading, or
   high-impact cases, consult a qualified agricultural professional.
 - Image-quality checks catch blur, extreme darkness/brightness, low contrast,
-  and tiny images, but cannot guarantee the photographed subject is a
-  supported crop.
+  tiny images, and frames with almost no green leaf. A sharp green leaf of
+  an untrained plant, such as banana or spinach, can still be accepted.
+  Details from Wikimedia test photos are in
+  [`docs/licensed_photo_results.md`](docs/licensed_photo_results.md).
 
 ## Future improvements
 

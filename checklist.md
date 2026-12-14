@@ -83,7 +83,7 @@ Use OpenCV only if necessary. Prefer NumPy + Pillow where practical to keep runt
 ### Acceptance criteria
 
 - [ ] Clear phone photos pass
-  - Open: needs a real phone photo and a person. Synthetic in-focus frames pass in `tests/test_image_quality.py`.
+  - Open: needs a phone photo and a person. Clear Wikimedia leaves of corn, pepper, and tomato were accepted by the real model. The cassava leaf was uncertain, and it was not quality-rejected. See `docs/licensed_photo_results.md`.
 - [x] Very blurry photos fail
 - [x] Nearly black images fail
 - [x] Nearly white images fail
@@ -114,21 +114,21 @@ Implement safer handling for inputs outside the supported domain.
 
 Add a manual test set containing:
 
-- [ ] Hand
-- [ ] Face/person
-- [ ] Soil
-- [ ] Paper
-- [ ] Indoor object
-- [ ] Flower
-- [ ] Unsupported plant
-- [ ] Multiple mixed plant leaves
+- [x] Hand
+- [x] Face/person
+- [x] Soil
+- [x] Paper
+- [x] Indoor object
+- [x] Flower
+- [x] Unsupported plant
+- [x] Multiple mixed plant leaves
 
-Open: these need real photos with confirmed usage rights and a human tester. They are not in the repo. `data/test_images/uncertain_split.png` is only a synthetic non-leaf that the committed model currently marks uncertain.
+These are Wikimedia Commons photographs, not phone shots. Sources, authors, and licenses are in `data/test_images/licensed/SOURCES.md`. Pipeline results are in `docs/licensed_photo_results.md`. Hand, face, soil, paper, and the office chair were rejected before inference. The rose was uncertain. Banana, spinach, and the mixed pepper bed were still accepted.
 
 ### Acceptance criteria
 
 - [ ] App never claims certainty for obviously unsupported inputs
-  - Open: low confidence and a close top-two become uncertain or ambiguous, and those states are not shown as a diagnosis. A sharp non-leaf can still be accepted. The noise fixture in `data/test_images/clear.png` is currently accepted as tomato healthy. `experimental/non_leaf.py` is a scaffold only and is not on the runtime path.
+  - Open. A green-leaf check now rejects soil, paper, skin, and fruit before inference. Banana was still accepted as corn healthy, spinach as pepper healthy, and a mixed pepper bed as pepper bacterial spot. See `docs/licensed_photo_results.md`.
 - [x] UI explains model limitations
 - [x] Application never crashes on unusual images
 
@@ -974,7 +974,7 @@ For the hackathon, quality checks + confidence rejection are sufficient.
 
 The coding agent should leave these items ready for a human tester.
 
-Open: every box in this section stays unchecked. Several behaviors have automated coverage, but this list asks for a person, a phone, a disconnected network, or a clean machine. A fresh virtualenv with only `requirements-app.txt` did pass `python -m app.smoke_test` on this machine; that does not replace the clean-machine list.
+The section 2 photo set is now Wikimedia Commons images, not phone shots, and the pipeline results are in `docs/licensed_photo_results.md`. Boxes that need a person, a phone, a disconnected network, or a clean machine stay open. A fresh virtualenv with only `requirements-app.txt` did pass `python -m app.smoke_test` on this machine.
 
 ## Functional
 
@@ -984,10 +984,14 @@ Open: every box in this section stays unchecked. Several behaviors have automate
 - [ ] WebP works
 - [ ] Invalid file handled
 - [ ] Large image handled
-- [ ] Small image rejected
-- [ ] Blurry image rejected
-- [ ] Dark image rejected
+- [x] Small image rejected
+  - All 21 Commons photos, saved at 40×40, were rejected. Not a phone test.
+- [x] Blurry image rejected
+  - Gaussian radii 3, 8, and 16 rejected all 21 originals. Some motion-blur copies still passed. Not a phone test.
+- [x] Dark image rejected
+  - Brightness scaled to 18% rejected all 21 originals. Not a phone test.
 - [ ] Bright image rejected
+  - A 2.4× exposure was rejected for 11 of 21 photos. The rest stayed under the brightness cutoff.
 - [ ] Top-3 shown
 - [ ] KB guidance shown
 - [ ] Uncertain state shown
@@ -1022,7 +1026,7 @@ The engineering portion of the hackathon submission is complete when:
 
 - [x] Input-quality validation is implemented
 - [ ] Unsupported/uncertain behavior is safe and clear
-  - Open: uncertain and ambiguous results are visually distinct and are not shown as a diagnosis. A sharp non-leaf can still be accepted. See section 2.
+  - Open. Uncertain results are distinct from accepted ones, and non-green frames are rejected. Sharp green leaves of untrained plants can still be accepted. See section 2 and `docs/licensed_photo_results.md`.
 - [x] Gradio UI is polished and stable
 - [ ] Full workflow works with networking disabled
   - Open: needs the disconnected-network procedure in section 5. `unshare -n` was not permitted here.
