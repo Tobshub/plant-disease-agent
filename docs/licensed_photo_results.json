@@ -1,0 +1,5030 @@
+[
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 285.76,
+    "mean_brightness": 118.67,
+    "green_fraction": 0.675,
+    "status": "uncertain",
+    "confidence": 0.6399083733558655,
+    "predictions": [
+      {
+        "label": "cassava___healthy",
+        "confidence": 0.6399083733558655
+      },
+      {
+        "label": "cassava___brown_streak",
+        "confidence": 0.3284306824207306
+      },
+      {
+        "label": "tomato___healthy",
+        "confidence": 0.02029234915971756
+      }
+    ],
+    "id": "cassava_healthy",
+    "variant": "original",
+    "role": "in_domain",
+    "expected_label": "cassava___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/originals/cassava_healthy.jpg",
+    "verdict": "expected_in_top3/uncertain"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 6.04,
+    "mean_brightness": 118.67,
+    "green_fraction": 0.686,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_healthy",
+    "variant": "gauss_r3",
+    "role": "in_domain",
+    "expected_label": "cassava___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_healthy__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 2.77,
+    "mean_brightness": 118.68,
+    "green_fraction": 0.711,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_healthy",
+    "variant": "gauss_r8",
+    "role": "in_domain",
+    "expected_label": "cassava___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_healthy__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 1.71,
+    "mean_brightness": 118.64,
+    "green_fraction": 0.753,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_healthy",
+    "variant": "gauss_r16",
+    "role": "in_domain",
+    "expected_label": "cassava___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_healthy__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 29.49,
+    "mean_brightness": 118.68,
+    "green_fraction": 0.682,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_healthy",
+    "variant": "motion_15",
+    "role": "in_domain",
+    "expected_label": "cassava___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_healthy__motion_15.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 12.0,
+    "mean_brightness": 118.7,
+    "green_fraction": 0.701,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_healthy",
+    "variant": "motion_35",
+    "role": "in_domain",
+    "expected_label": "cassava___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_healthy__motion_35.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 31.11,
+    "mean_brightness": 53.39,
+    "green_fraction": 0.551,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_healthy",
+    "variant": "dark_0.45",
+    "role": "in_domain",
+    "expected_label": "cassava___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_healthy__dark_0.45.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 7.27,
+    "mean_brightness": 21.35,
+    "green_fraction": 0.018,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_healthy",
+    "variant": "dark_0.18",
+    "role": "in_domain",
+    "expected_label": "cassava___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_healthy__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely bright/washed out. Reduce glare or exposure."
+    ],
+    "blur_variance": 257.72,
+    "mean_brightness": 226.68,
+    "green_fraction": 0.422,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_healthy",
+    "variant": "over_2.4",
+    "role": "in_domain",
+    "expected_label": "cassava___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_healthy__over_2.4.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 3.43,
+    "mean_brightness": 118.63,
+    "green_fraction": 1.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_healthy",
+    "variant": "low_contrast",
+    "role": "in_domain",
+    "expected_label": "cassava___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_healthy__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px."
+    ],
+    "blur_variance": 3399.04,
+    "mean_brightness": 118.62,
+    "green_fraction": 0.748,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_healthy",
+    "variant": "tiny_40",
+    "role": "in_domain",
+    "expected_label": "cassava___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_healthy__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 1492.19,
+    "mean_brightness": 121.14,
+    "green_fraction": 0.089,
+    "status": "uncertain",
+    "confidence": 0.5953770279884338,
+    "predictions": [
+      {
+        "label": "cassava___healthy",
+        "confidence": 0.5953770279884338
+      },
+      {
+        "label": "cassava___mosaic_virus",
+        "confidence": 0.3556884825229645
+      },
+      {
+        "label": "cassava___brown_streak",
+        "confidence": 0.04808368161320686
+      }
+    ],
+    "id": "cassava_mosaic",
+    "variant": "original",
+    "role": "in_domain",
+    "expected_label": "cassava___mosaic_virus",
+    "checklist": "",
+    "file": "data/test_images/licensed/originals/cassava_mosaic.jpg",
+    "verdict": "expected_in_top3/uncertain"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 5.24,
+    "mean_brightness": 121.13,
+    "green_fraction": 0.098,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_mosaic",
+    "variant": "gauss_r3",
+    "role": "in_domain",
+    "expected_label": "cassava___mosaic_virus",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_mosaic__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 1.98,
+    "mean_brightness": 121.12,
+    "green_fraction": 0.105,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_mosaic",
+    "variant": "gauss_r8",
+    "role": "in_domain",
+    "expected_label": "cassava___mosaic_virus",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_mosaic__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 1.13,
+    "mean_brightness": 121.07,
+    "green_fraction": 0.077,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_mosaic",
+    "variant": "gauss_r16",
+    "role": "in_domain",
+    "expected_label": "cassava___mosaic_virus",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_mosaic__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 146.08,
+    "mean_brightness": 121.14,
+    "green_fraction": 0.094,
+    "status": "accepted",
+    "confidence": 0.7983474135398865,
+    "predictions": [
+      {
+        "label": "cassava___brown_streak",
+        "confidence": 0.7983474135398865
+      },
+      {
+        "label": "cassava___healthy",
+        "confidence": 0.13840319216251373
+      },
+      {
+        "label": "cassava___bacterial_blight",
+        "confidence": 0.04345491901040077
+      }
+    ],
+    "id": "cassava_mosaic",
+    "variant": "motion_15",
+    "role": "in_domain",
+    "expected_label": "cassava___mosaic_virus",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_mosaic__motion_15.jpg",
+    "verdict": "miss/accepted"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 64.5,
+    "mean_brightness": 121.15,
+    "green_fraction": 0.094,
+    "status": "accepted",
+    "confidence": 0.9759077429771423,
+    "predictions": [
+      {
+        "label": "corn___gray_leaf_spot",
+        "confidence": 0.9759077429771423
+      },
+      {
+        "label": "cassava___brown_streak",
+        "confidence": 0.008849730715155602
+      },
+      {
+        "label": "tomato___healthy",
+        "confidence": 0.007224751636385918
+      }
+    ],
+    "id": "cassava_mosaic",
+    "variant": "motion_35",
+    "role": "in_domain",
+    "expected_label": "cassava___mosaic_virus",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_mosaic__motion_35.jpg",
+    "verdict": "miss/accepted"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 178.03,
+    "mean_brightness": 54.55,
+    "green_fraction": 0.067,
+    "status": "accepted",
+    "confidence": 0.6646158695220947,
+    "predictions": [
+      {
+        "label": "cassava___healthy",
+        "confidence": 0.6646158695220947
+      },
+      {
+        "label": "cassava___brown_streak",
+        "confidence": 0.3151460886001587
+      },
+      {
+        "label": "cassava___mosaic_virus",
+        "confidence": 0.018324071541428566
+      }
+    ],
+    "id": "cassava_mosaic",
+    "variant": "dark_0.45",
+    "role": "in_domain",
+    "expected_label": "cassava___mosaic_virus",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_mosaic__dark_0.45.jpg",
+    "verdict": "expected_in_top3/accepted"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 33.88,
+    "mean_brightness": 21.82,
+    "green_fraction": 0.001,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_mosaic",
+    "variant": "dark_0.18",
+    "role": "in_domain",
+    "expected_label": "cassava___mosaic_virus",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_mosaic__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely bright/washed out. Reduce glare or exposure."
+    ],
+    "blur_variance": 961.75,
+    "mean_brightness": 227.38,
+    "green_fraction": 0.083,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_mosaic",
+    "variant": "over_2.4",
+    "role": "in_domain",
+    "expected_label": "cassava___mosaic_virus",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_mosaic__over_2.4.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 12.01,
+    "mean_brightness": 121.09,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_mosaic",
+    "variant": "low_contrast",
+    "role": "in_domain",
+    "expected_label": "cassava___mosaic_virus",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_mosaic__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px."
+    ],
+    "blur_variance": 3261.71,
+    "mean_brightness": 121.15,
+    "green_fraction": 0.088,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_mosaic",
+    "variant": "tiny_40",
+    "role": "in_domain",
+    "expected_label": "cassava___mosaic_virus",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_mosaic__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 1818.0,
+    "mean_brightness": 124.29,
+    "green_fraction": 0.461,
+    "status": "uncertain",
+    "confidence": 0.4957944452762604,
+    "predictions": [
+      {
+        "label": "cassava___healthy",
+        "confidence": 0.4957944452762604
+      },
+      {
+        "label": "cassava___bacterial_blight",
+        "confidence": 0.2515217363834381
+      },
+      {
+        "label": "cassava___brown_streak",
+        "confidence": 0.1309351623058319
+      }
+    ],
+    "id": "cassava_brown_streak",
+    "variant": "original",
+    "role": "in_domain",
+    "expected_label": "cassava___brown_streak",
+    "checklist": "",
+    "file": "data/test_images/licensed/originals/cassava_brown_streak.jpg",
+    "verdict": "expected_in_top3/uncertain"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 4.8,
+    "mean_brightness": 124.29,
+    "green_fraction": 0.472,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_brown_streak",
+    "variant": "gauss_r3",
+    "role": "in_domain",
+    "expected_label": "cassava___brown_streak",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_brown_streak__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 2.0,
+    "mean_brightness": 124.29,
+    "green_fraction": 0.48,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_brown_streak",
+    "variant": "gauss_r8",
+    "role": "in_domain",
+    "expected_label": "cassava___brown_streak",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_brown_streak__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 1.24,
+    "mean_brightness": 124.31,
+    "green_fraction": 0.492,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_brown_streak",
+    "variant": "gauss_r16",
+    "role": "in_domain",
+    "expected_label": "cassava___brown_streak",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_brown_streak__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 90.72,
+    "mean_brightness": 124.29,
+    "green_fraction": 0.474,
+    "status": "accepted",
+    "confidence": 0.83864426612854,
+    "predictions": [
+      {
+        "label": "corn___gray_leaf_spot",
+        "confidence": 0.83864426612854
+      },
+      {
+        "label": "corn___northern_leaf_blight",
+        "confidence": 0.1488112509250641
+      },
+      {
+        "label": "corn___healthy",
+        "confidence": 0.010029110126197338
+      }
+    ],
+    "id": "cassava_brown_streak",
+    "variant": "motion_15",
+    "role": "in_domain",
+    "expected_label": "cassava___brown_streak",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_brown_streak__motion_15.jpg",
+    "verdict": "miss/accepted"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 37.28,
+    "mean_brightness": 124.29,
+    "green_fraction": 0.48,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_brown_streak",
+    "variant": "motion_35",
+    "role": "in_domain",
+    "expected_label": "cassava___brown_streak",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_brown_streak__motion_35.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 151.0,
+    "mean_brightness": 55.92,
+    "green_fraction": 0.3,
+    "status": "accepted",
+    "confidence": 0.7362496852874756,
+    "predictions": [
+      {
+        "label": "cassava___bacterial_blight",
+        "confidence": 0.7362496852874756
+      },
+      {
+        "label": "cassava___healthy",
+        "confidence": 0.10844827443361282
+      },
+      {
+        "label": "cassava___mosaic_virus",
+        "confidence": 0.07097828388214111
+      }
+    ],
+    "id": "cassava_brown_streak",
+    "variant": "dark_0.45",
+    "role": "in_domain",
+    "expected_label": "cassava___brown_streak",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_brown_streak__dark_0.45.jpg",
+    "verdict": "miss/accepted"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 28.01,
+    "mean_brightness": 22.39,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_brown_streak",
+    "variant": "dark_0.18",
+    "role": "in_domain",
+    "expected_label": "cassava___brown_streak",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_brown_streak__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely bright/washed out. Reduce glare or exposure."
+    ],
+    "blur_variance": 3516.5,
+    "mean_brightness": 223.18,
+    "green_fraction": 0.4,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_brown_streak",
+    "variant": "over_2.4",
+    "role": "in_domain",
+    "expected_label": "cassava___brown_streak",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_brown_streak__over_2.4.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 9.54,
+    "mean_brightness": 124.24,
+    "green_fraction": 0.74,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_brown_streak",
+    "variant": "low_contrast",
+    "role": "in_domain",
+    "expected_label": "cassava___brown_streak",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_brown_streak__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px."
+    ],
+    "blur_variance": 1102.44,
+    "mean_brightness": 124.21,
+    "green_fraction": 0.506,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "cassava_brown_streak",
+    "variant": "tiny_40",
+    "role": "in_domain",
+    "expected_label": "cassava___brown_streak",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/cassava_brown_streak__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 63.91,
+    "mean_brightness": 165.01,
+    "green_fraction": 0.981,
+    "status": "accepted",
+    "confidence": 0.9997618794441223,
+    "predictions": [
+      {
+        "label": "corn___healthy",
+        "confidence": 0.9997618794441223
+      },
+      {
+        "label": "corn___rust",
+        "confidence": 0.00023439538199454546
+      },
+      {
+        "label": "cassava___healthy",
+        "confidence": 2.0018730992887868e-06
+      }
+    ],
+    "id": "corn_healthy",
+    "variant": "original",
+    "role": "in_domain",
+    "expected_label": "corn___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/originals/corn_healthy.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 2.94,
+    "mean_brightness": 165.01,
+    "green_fraction": 0.982,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_healthy",
+    "variant": "gauss_r3",
+    "role": "in_domain",
+    "expected_label": "corn___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_healthy__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 1.85,
+    "mean_brightness": 165.0,
+    "green_fraction": 0.993,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_healthy",
+    "variant": "gauss_r8",
+    "role": "in_domain",
+    "expected_label": "corn___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_healthy__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 1.5,
+    "mean_brightness": 164.99,
+    "green_fraction": 0.998,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_healthy",
+    "variant": "gauss_r16",
+    "role": "in_domain",
+    "expected_label": "corn___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_healthy__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 9.59,
+    "mean_brightness": 165.02,
+    "green_fraction": 0.982,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_healthy",
+    "variant": "motion_15",
+    "role": "in_domain",
+    "expected_label": "corn___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_healthy__motion_15.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 4.36,
+    "mean_brightness": 165.02,
+    "green_fraction": 0.985,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_healthy",
+    "variant": "motion_35",
+    "role": "in_domain",
+    "expected_label": "corn___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_healthy__motion_35.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 11.77,
+    "mean_brightness": 74.25,
+    "green_fraction": 0.114,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_healthy",
+    "variant": "dark_0.45",
+    "role": "in_domain",
+    "expected_label": "corn___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_healthy__dark_0.45.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 2.67,
+    "mean_brightness": 29.69,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_healthy",
+    "variant": "dark_0.18",
+    "role": "in_domain",
+    "expected_label": "corn___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_healthy__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely bright/washed out. Reduce glare or exposure.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 20.56,
+    "mean_brightness": 242.85,
+    "green_fraction": 0.033,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_healthy",
+    "variant": "over_2.4",
+    "role": "in_domain",
+    "expected_label": "corn___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_healthy__over_2.4.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 1.28,
+    "mean_brightness": 164.99,
+    "green_fraction": 1.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_healthy",
+    "variant": "low_contrast",
+    "role": "in_domain",
+    "expected_label": "corn___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_healthy__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px."
+    ],
+    "blur_variance": 262.11,
+    "mean_brightness": 165.0,
+    "green_fraction": 0.951,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_healthy",
+    "variant": "tiny_40",
+    "role": "in_domain",
+    "expected_label": "corn___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_healthy__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 869.04,
+    "mean_brightness": 106.74,
+    "green_fraction": 0.562,
+    "status": "accepted",
+    "confidence": 0.9999926090240479,
+    "predictions": [
+      {
+        "label": "corn___rust",
+        "confidence": 0.9999926090240479
+      },
+      {
+        "label": "corn___northern_leaf_blight",
+        "confidence": 4.179752522759372e-06
+      },
+      {
+        "label": "corn___gray_leaf_spot",
+        "confidence": 2.2750118660042062e-06
+      }
+    ],
+    "id": "corn_rust",
+    "variant": "original",
+    "role": "in_domain",
+    "expected_label": "corn___rust",
+    "checklist": "",
+    "file": "data/test_images/licensed/originals/corn_rust.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 6.67,
+    "mean_brightness": 106.73,
+    "green_fraction": 0.558,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_rust",
+    "variant": "gauss_r3",
+    "role": "in_domain",
+    "expected_label": "corn___rust",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_rust__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 2.95,
+    "mean_brightness": 106.72,
+    "green_fraction": 0.539,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_rust",
+    "variant": "gauss_r8",
+    "role": "in_domain",
+    "expected_label": "corn___rust",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_rust__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 2.16,
+    "mean_brightness": 106.66,
+    "green_fraction": 0.528,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_rust",
+    "variant": "gauss_r16",
+    "role": "in_domain",
+    "expected_label": "corn___rust",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_rust__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 35.0,
+    "mean_brightness": 106.74,
+    "green_fraction": 0.559,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_rust",
+    "variant": "motion_15",
+    "role": "in_domain",
+    "expected_label": "corn___rust",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_rust__motion_15.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 14.58,
+    "mean_brightness": 106.76,
+    "green_fraction": 0.55,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_rust",
+    "variant": "motion_35",
+    "role": "in_domain",
+    "expected_label": "corn___rust",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_rust__motion_35.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 99.43,
+    "mean_brightness": 48.03,
+    "green_fraction": 0.107,
+    "status": "accepted",
+    "confidence": 0.9999207258224487,
+    "predictions": [
+      {
+        "label": "corn___rust",
+        "confidence": 0.9999207258224487
+      },
+      {
+        "label": "corn___northern_leaf_blight",
+        "confidence": 4.860474291490391e-05
+      },
+      {
+        "label": "corn___gray_leaf_spot",
+        "confidence": 1.1013258699676953e-05
+      }
+    ],
+    "id": "corn_rust",
+    "variant": "dark_0.45",
+    "role": "in_domain",
+    "expected_label": "corn___rust",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_rust__dark_0.45.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 20.21,
+    "mean_brightness": 19.22,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_rust",
+    "variant": "dark_0.18",
+    "role": "in_domain",
+    "expected_label": "corn___rust",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_rust__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 1044.53,
+    "mean_brightness": 203.78,
+    "green_fraction": 0.401,
+    "status": "accepted",
+    "confidence": 0.9856669306755066,
+    "predictions": [
+      {
+        "label": "corn___rust",
+        "confidence": 0.9856669306755066
+      },
+      {
+        "label": "tomato___late_blight",
+        "confidence": 0.00505657447502017
+      },
+      {
+        "label": "pepper___healthy",
+        "confidence": 0.0037980752531439066
+      }
+    ],
+    "id": "corn_rust",
+    "variant": "over_2.4",
+    "role": "in_domain",
+    "expected_label": "corn___rust",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_rust__over_2.4.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 7.67,
+    "mean_brightness": 106.69,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_rust",
+    "variant": "low_contrast",
+    "role": "in_domain",
+    "expected_label": "corn___rust",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_rust__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px."
+    ],
+    "blur_variance": 3284.06,
+    "mean_brightness": 106.6,
+    "green_fraction": 0.527,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_rust",
+    "variant": "tiny_40",
+    "role": "in_domain",
+    "expected_label": "corn___rust",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_rust__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 5766.99,
+    "mean_brightness": 105.07,
+    "green_fraction": 0.469,
+    "status": "accepted",
+    "confidence": 0.9855505228042603,
+    "predictions": [
+      {
+        "label": "corn___northern_leaf_blight",
+        "confidence": 0.9855505228042603
+      },
+      {
+        "label": "corn___rust",
+        "confidence": 0.009622089564800262
+      },
+      {
+        "label": "corn___gray_leaf_spot",
+        "confidence": 0.003149757394567132
+      }
+    ],
+    "id": "corn_northern_leaf_blight",
+    "variant": "original",
+    "role": "in_domain",
+    "expected_label": "corn___northern_leaf_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/originals/corn_northern_leaf_blight.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 14.9,
+    "mean_brightness": 105.07,
+    "green_fraction": 0.491,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_northern_leaf_blight",
+    "variant": "gauss_r3",
+    "role": "in_domain",
+    "expected_label": "corn___northern_leaf_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_northern_leaf_blight__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 3.78,
+    "mean_brightness": 105.04,
+    "green_fraction": 0.476,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_northern_leaf_blight",
+    "variant": "gauss_r8",
+    "role": "in_domain",
+    "expected_label": "corn___northern_leaf_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_northern_leaf_blight__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 2.63,
+    "mean_brightness": 104.92,
+    "green_fraction": 0.442,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_northern_leaf_blight",
+    "variant": "gauss_r16",
+    "role": "in_domain",
+    "expected_label": "corn___northern_leaf_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_northern_leaf_blight__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 285.38,
+    "mean_brightness": 105.07,
+    "green_fraction": 0.491,
+    "status": "accepted",
+    "confidence": 0.7781471610069275,
+    "predictions": [
+      {
+        "label": "corn___northern_leaf_blight",
+        "confidence": 0.7781471610069275
+      },
+      {
+        "label": "cassava___green_mottle",
+        "confidence": 0.09021822363138199
+      },
+      {
+        "label": "tomato___healthy",
+        "confidence": 0.03838387131690979
+      }
+    ],
+    "id": "corn_northern_leaf_blight",
+    "variant": "motion_15",
+    "role": "in_domain",
+    "expected_label": "corn___northern_leaf_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_northern_leaf_blight__motion_15.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 124.11,
+    "mean_brightness": 105.02,
+    "green_fraction": 0.499,
+    "status": "accepted",
+    "confidence": 0.9123066067695618,
+    "predictions": [
+      {
+        "label": "corn___northern_leaf_blight",
+        "confidence": 0.9123066067695618
+      },
+      {
+        "label": "corn___rust",
+        "confidence": 0.0332183912396431
+      },
+      {
+        "label": "corn___gray_leaf_spot",
+        "confidence": 0.021768607199192047
+      }
+    ],
+    "id": "corn_northern_leaf_blight",
+    "variant": "motion_35",
+    "role": "in_domain",
+    "expected_label": "corn___northern_leaf_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_northern_leaf_blight__motion_35.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 650.27,
+    "mean_brightness": 47.29,
+    "green_fraction": 0.082,
+    "status": "accepted",
+    "confidence": 0.9664475321769714,
+    "predictions": [
+      {
+        "label": "corn___northern_leaf_blight",
+        "confidence": 0.9664475321769714
+      },
+      {
+        "label": "corn___rust",
+        "confidence": 0.026856059208512306
+      },
+      {
+        "label": "corn___gray_leaf_spot",
+        "confidence": 0.003444929840043187
+      }
+    ],
+    "id": "corn_northern_leaf_blight",
+    "variant": "dark_0.45",
+    "role": "in_domain",
+    "expected_label": "corn___northern_leaf_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_northern_leaf_blight__dark_0.45.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 117.56,
+    "mean_brightness": 18.93,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_northern_leaf_blight",
+    "variant": "dark_0.18",
+    "role": "in_domain",
+    "expected_label": "corn___northern_leaf_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_northern_leaf_blight__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 11841.11,
+    "mean_brightness": 182.65,
+    "green_fraction": 0.419,
+    "status": "uncertain",
+    "confidence": 0.4494735300540924,
+    "predictions": [
+      {
+        "label": "tomato___healthy",
+        "confidence": 0.4494735300540924
+      },
+      {
+        "label": "corn___northern_leaf_blight",
+        "confidence": 0.41497802734375
+      },
+      {
+        "label": "corn___rust",
+        "confidence": 0.03293400630354881
+      }
+    ],
+    "id": "corn_northern_leaf_blight",
+    "variant": "over_2.4",
+    "role": "in_domain",
+    "expected_label": "corn___northern_leaf_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_northern_leaf_blight__over_2.4.jpg",
+    "verdict": "expected_in_top3/uncertain"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 39.19,
+    "mean_brightness": 105.07,
+    "green_fraction": 0.102,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_northern_leaf_blight",
+    "variant": "low_contrast",
+    "role": "in_domain",
+    "expected_label": "corn___northern_leaf_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_northern_leaf_blight__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px."
+    ],
+    "blur_variance": 13055.79,
+    "mean_brightness": 104.97,
+    "green_fraction": 0.492,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_northern_leaf_blight",
+    "variant": "tiny_40",
+    "role": "in_domain",
+    "expected_label": "corn___northern_leaf_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_northern_leaf_blight__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 686.88,
+    "mean_brightness": 94.84,
+    "green_fraction": 0.297,
+    "status": "accepted",
+    "confidence": 0.9790823459625244,
+    "predictions": [
+      {
+        "label": "corn___gray_leaf_spot",
+        "confidence": 0.9790823459625244
+      },
+      {
+        "label": "corn___rust",
+        "confidence": 0.01844877563416958
+      },
+      {
+        "label": "corn___northern_leaf_blight",
+        "confidence": 0.0024662972427904606
+      }
+    ],
+    "id": "corn_gray_leaf_spot",
+    "variant": "original",
+    "role": "in_domain",
+    "expected_label": "corn___gray_leaf_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/originals/corn_gray_leaf_spot.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 7.59,
+    "mean_brightness": 94.83,
+    "green_fraction": 0.293,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_gray_leaf_spot",
+    "variant": "gauss_r3",
+    "role": "in_domain",
+    "expected_label": "corn___gray_leaf_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_gray_leaf_spot__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 3.1,
+    "mean_brightness": 94.81,
+    "green_fraction": 0.297,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_gray_leaf_spot",
+    "variant": "gauss_r8",
+    "role": "in_domain",
+    "expected_label": "corn___gray_leaf_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_gray_leaf_spot__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 2.46,
+    "mean_brightness": 94.79,
+    "green_fraction": 0.284,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_gray_leaf_spot",
+    "variant": "gauss_r16",
+    "role": "in_domain",
+    "expected_label": "corn___gray_leaf_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_gray_leaf_spot__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 29.85,
+    "mean_brightness": 94.84,
+    "green_fraction": 0.287,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_gray_leaf_spot",
+    "variant": "motion_15",
+    "role": "in_domain",
+    "expected_label": "corn___gray_leaf_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_gray_leaf_spot__motion_15.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 13.07,
+    "mean_brightness": 94.89,
+    "green_fraction": 0.292,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_gray_leaf_spot",
+    "variant": "motion_35",
+    "role": "in_domain",
+    "expected_label": "corn___gray_leaf_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_gray_leaf_spot__motion_35.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 84.32,
+    "mean_brightness": 42.69,
+    "green_fraction": 0.118,
+    "status": "accepted",
+    "confidence": 0.6845561861991882,
+    "predictions": [
+      {
+        "label": "corn___gray_leaf_spot",
+        "confidence": 0.6845561861991882
+      },
+      {
+        "label": "corn___northern_leaf_blight",
+        "confidence": 0.21372590959072113
+      },
+      {
+        "label": "corn___rust",
+        "confidence": 0.10154855996370316
+      }
+    ],
+    "id": "corn_gray_leaf_spot",
+    "variant": "dark_0.45",
+    "role": "in_domain",
+    "expected_label": "corn___gray_leaf_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_gray_leaf_spot__dark_0.45.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 18.48,
+    "mean_brightness": 17.08,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_gray_leaf_spot",
+    "variant": "dark_0.18",
+    "role": "in_domain",
+    "expected_label": "corn___gray_leaf_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_gray_leaf_spot__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 1031.34,
+    "mean_brightness": 179.08,
+    "green_fraction": 0.188,
+    "status": "uncertain",
+    "confidence": 0.27260470390319824,
+    "predictions": [
+      {
+        "label": "corn___northern_leaf_blight",
+        "confidence": 0.27260470390319824
+      },
+      {
+        "label": "corn___gray_leaf_spot",
+        "confidence": 0.24265335500240326
+      },
+      {
+        "label": "cassava___bacterial_blight",
+        "confidence": 0.13291731476783752
+      }
+    ],
+    "id": "corn_gray_leaf_spot",
+    "variant": "over_2.4",
+    "role": "in_domain",
+    "expected_label": "corn___gray_leaf_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_gray_leaf_spot__over_2.4.jpg",
+    "verdict": "expected_in_top3/uncertain"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 7.55,
+    "mean_brightness": 94.84,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_gray_leaf_spot",
+    "variant": "low_contrast",
+    "role": "in_domain",
+    "expected_label": "corn___gray_leaf_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_gray_leaf_spot__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px."
+    ],
+    "blur_variance": 4562.76,
+    "mean_brightness": 94.79,
+    "green_fraction": 0.296,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "corn_gray_leaf_spot",
+    "variant": "tiny_40",
+    "role": "in_domain",
+    "expected_label": "corn___gray_leaf_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/corn_gray_leaf_spot__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 529.23,
+    "mean_brightness": 99.19,
+    "green_fraction": 0.807,
+    "status": "accepted",
+    "confidence": 0.9998005032539368,
+    "predictions": [
+      {
+        "label": "pepper___healthy",
+        "confidence": 0.9998005032539368
+      },
+      {
+        "label": "corn___healthy",
+        "confidence": 0.00011647700739558786
+      },
+      {
+        "label": "pepper___bacterial_spot",
+        "confidence": 4.886817259830423e-05
+      }
+    ],
+    "id": "pepper_healthy",
+    "variant": "original",
+    "role": "in_domain",
+    "expected_label": "pepper___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/originals/pepper_healthy.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 4.09,
+    "mean_brightness": 99.17,
+    "green_fraction": 0.81,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "pepper_healthy",
+    "variant": "gauss_r3",
+    "role": "in_domain",
+    "expected_label": "pepper___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_healthy__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 2.04,
+    "mean_brightness": 99.13,
+    "green_fraction": 0.824,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "pepper_healthy",
+    "variant": "gauss_r8",
+    "role": "in_domain",
+    "expected_label": "pepper___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_healthy__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 1.18,
+    "mean_brightness": 98.97,
+    "green_fraction": 0.852,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "pepper_healthy",
+    "variant": "gauss_r16",
+    "role": "in_domain",
+    "expected_label": "pepper___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_healthy__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 35.18,
+    "mean_brightness": 99.17,
+    "green_fraction": 0.811,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "pepper_healthy",
+    "variant": "motion_15",
+    "role": "in_domain",
+    "expected_label": "pepper___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_healthy__motion_15.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 13.7,
+    "mean_brightness": 99.11,
+    "green_fraction": 0.822,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "pepper_healthy",
+    "variant": "motion_35",
+    "role": "in_domain",
+    "expected_label": "pepper___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_healthy__motion_35.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 45.22,
+    "mean_brightness": 44.67,
+    "green_fraction": 0.324,
+    "status": "accepted",
+    "confidence": 0.7115484476089478,
+    "predictions": [
+      {
+        "label": "pepper___healthy",
+        "confidence": 0.7115484476089478
+      },
+      {
+        "label": "cassava___brown_streak",
+        "confidence": 0.28192609548568726
+      },
+      {
+        "label": "cassava___healthy",
+        "confidence": 0.005944013129919767
+      }
+    ],
+    "id": "pepper_healthy",
+    "variant": "dark_0.45",
+    "role": "in_domain",
+    "expected_label": "pepper___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_healthy__dark_0.45.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 8.58,
+    "mean_brightness": 17.83,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "pepper_healthy",
+    "variant": "dark_0.18",
+    "role": "in_domain",
+    "expected_label": "pepper___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_healthy__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 458.69,
+    "mean_brightness": 196.07,
+    "green_fraction": 0.486,
+    "status": "accepted",
+    "confidence": 0.9833266139030457,
+    "predictions": [
+      {
+        "label": "pepper___healthy",
+        "confidence": 0.9833266139030457
+      },
+      {
+        "label": "corn___healthy",
+        "confidence": 0.01636614464223385
+      },
+      {
+        "label": "cassava___healthy",
+        "confidence": 0.00023954876814968884
+      }
+    ],
+    "id": "pepper_healthy",
+    "variant": "over_2.4",
+    "role": "in_domain",
+    "expected_label": "pepper___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_healthy__over_2.4.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 3.52,
+    "mean_brightness": 99.16,
+    "green_fraction": 1.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "pepper_healthy",
+    "variant": "low_contrast",
+    "role": "in_domain",
+    "expected_label": "pepper___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_healthy__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px."
+    ],
+    "blur_variance": 992.38,
+    "mean_brightness": 99.22,
+    "green_fraction": 0.863,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "pepper_healthy",
+    "variant": "tiny_40",
+    "role": "in_domain",
+    "expected_label": "pepper___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_healthy__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 677.77,
+    "mean_brightness": 86.99,
+    "green_fraction": 0.571,
+    "status": "accepted",
+    "confidence": 0.9998565912246704,
+    "predictions": [
+      {
+        "label": "pepper___bacterial_spot",
+        "confidence": 0.9998565912246704
+      },
+      {
+        "label": "cassava___green_mottle",
+        "confidence": 9.452711674384773e-05
+      },
+      {
+        "label": "tomato___late_blight",
+        "confidence": 4.528921272139996e-05
+      }
+    ],
+    "id": "pepper_bacterial_spot",
+    "variant": "original",
+    "role": "in_domain",
+    "expected_label": "pepper___bacterial_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/originals/pepper_bacterial_spot.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 6.08,
+    "mean_brightness": 86.97,
+    "green_fraction": 0.599,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "pepper_bacterial_spot",
+    "variant": "gauss_r3",
+    "role": "in_domain",
+    "expected_label": "pepper___bacterial_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_bacterial_spot__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 3.0,
+    "mean_brightness": 86.94,
+    "green_fraction": 0.655,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "pepper_bacterial_spot",
+    "variant": "gauss_r8",
+    "role": "in_domain",
+    "expected_label": "pepper___bacterial_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_bacterial_spot__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 2.36,
+    "mean_brightness": 86.79,
+    "green_fraction": 0.716,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "pepper_bacterial_spot",
+    "variant": "gauss_r16",
+    "role": "in_domain",
+    "expected_label": "pepper___bacterial_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_bacterial_spot__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 35.64,
+    "mean_brightness": 86.99,
+    "green_fraction": 0.604,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "pepper_bacterial_spot",
+    "variant": "motion_15",
+    "role": "in_domain",
+    "expected_label": "pepper___bacterial_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_bacterial_spot__motion_15.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 14.49,
+    "mean_brightness": 87.0,
+    "green_fraction": 0.652,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "pepper_bacterial_spot",
+    "variant": "motion_35",
+    "role": "in_domain",
+    "expected_label": "pepper___bacterial_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_bacterial_spot__motion_35.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 66.26,
+    "mean_brightness": 39.14,
+    "green_fraction": 0.234,
+    "status": "accepted",
+    "confidence": 0.9729859232902527,
+    "predictions": [
+      {
+        "label": "pepper___bacterial_spot",
+        "confidence": 0.9729859232902527
+      },
+      {
+        "label": "cassava___green_mottle",
+        "confidence": 0.025248443707823753
+      },
+      {
+        "label": "tomato___late_blight",
+        "confidence": 0.0010900609195232391
+      }
+    ],
+    "id": "pepper_bacterial_spot",
+    "variant": "dark_0.45",
+    "role": "in_domain",
+    "expected_label": "pepper___bacterial_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_bacterial_spot__dark_0.45.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 12.87,
+    "mean_brightness": 15.65,
+    "green_fraction": 0.008,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "pepper_bacterial_spot",
+    "variant": "dark_0.18",
+    "role": "in_domain",
+    "expected_label": "pepper___bacterial_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_bacterial_spot__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 1703.14,
+    "mean_brightness": 160.42,
+    "green_fraction": 0.593,
+    "status": "accepted",
+    "confidence": 0.9945691823959351,
+    "predictions": [
+      {
+        "label": "pepper___bacterial_spot",
+        "confidence": 0.9945691823959351
+      },
+      {
+        "label": "tomato___late_blight",
+        "confidence": 0.0041448501870036125
+      },
+      {
+        "label": "cassava___green_mottle",
+        "confidence": 0.0005791772855445743
+      }
+    ],
+    "id": "pepper_bacterial_spot",
+    "variant": "over_2.4",
+    "role": "in_domain",
+    "expected_label": "pepper___bacterial_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_bacterial_spot__over_2.4.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 5.34,
+    "mean_brightness": 86.96,
+    "green_fraction": 0.991,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "pepper_bacterial_spot",
+    "variant": "low_contrast",
+    "role": "in_domain",
+    "expected_label": "pepper___bacterial_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_bacterial_spot__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px."
+    ],
+    "blur_variance": 3567.29,
+    "mean_brightness": 86.92,
+    "green_fraction": 0.665,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "pepper_bacterial_spot",
+    "variant": "tiny_40",
+    "role": "in_domain",
+    "expected_label": "pepper___bacterial_spot",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/pepper_bacterial_spot__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 580.82,
+    "mean_brightness": 113.2,
+    "green_fraction": 0.952,
+    "status": "accepted",
+    "confidence": 0.9998364448547363,
+    "predictions": [
+      {
+        "label": "tomato___healthy",
+        "confidence": 0.9998364448547363
+      },
+      {
+        "label": "tomato___late_blight",
+        "confidence": 0.0001433403231203556
+      },
+      {
+        "label": "pepper___healthy",
+        "confidence": 1.456108657293953e-05
+      }
+    ],
+    "id": "tomato_healthy",
+    "variant": "original",
+    "role": "in_domain",
+    "expected_label": "tomato___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/originals/tomato_healthy.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 9.06,
+    "mean_brightness": 113.21,
+    "green_fraction": 0.972,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_healthy",
+    "variant": "gauss_r3",
+    "role": "in_domain",
+    "expected_label": "tomato___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_healthy__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 3.5,
+    "mean_brightness": 113.2,
+    "green_fraction": 0.993,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_healthy",
+    "variant": "gauss_r8",
+    "role": "in_domain",
+    "expected_label": "tomato___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_healthy__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 2.62,
+    "mean_brightness": 113.19,
+    "green_fraction": 1.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_healthy",
+    "variant": "gauss_r16",
+    "role": "in_domain",
+    "expected_label": "tomato___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_healthy__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 46.1,
+    "mean_brightness": 113.19,
+    "green_fraction": 0.971,
+    "status": "accepted",
+    "confidence": 0.9079257845878601,
+    "predictions": [
+      {
+        "label": "tomato___healthy",
+        "confidence": 0.9079257845878601
+      },
+      {
+        "label": "corn___healthy",
+        "confidence": 0.05562339723110199
+      },
+      {
+        "label": "tomato___late_blight",
+        "confidence": 0.02926945500075817
+      }
+    ],
+    "id": "tomato_healthy",
+    "variant": "motion_15",
+    "role": "in_domain",
+    "expected_label": "tomato___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_healthy__motion_15.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 18.82,
+    "mean_brightness": 113.18,
+    "green_fraction": 0.99,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_healthy",
+    "variant": "motion_35",
+    "role": "in_domain",
+    "expected_label": "tomato___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_healthy__motion_35.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 70.07,
+    "mean_brightness": 50.94,
+    "green_fraction": 0.705,
+    "status": "accepted",
+    "confidence": 0.9602355360984802,
+    "predictions": [
+      {
+        "label": "tomato___healthy",
+        "confidence": 0.9602355360984802
+      },
+      {
+        "label": "tomato___late_blight",
+        "confidence": 0.036724574863910675
+      },
+      {
+        "label": "corn___healthy",
+        "confidence": 0.0014562936266884208
+      }
+    ],
+    "id": "tomato_healthy",
+    "variant": "dark_0.45",
+    "role": "in_domain",
+    "expected_label": "tomato___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_healthy__dark_0.45.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 14.44,
+    "mean_brightness": 20.38,
+    "green_fraction": 0.001,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_healthy",
+    "variant": "dark_0.18",
+    "role": "in_domain",
+    "expected_label": "tomato___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_healthy__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 743.72,
+    "mean_brightness": 203.31,
+    "green_fraction": 0.497,
+    "status": "accepted",
+    "confidence": 0.8141291737556458,
+    "predictions": [
+      {
+        "label": "tomato___healthy",
+        "confidence": 0.8141291737556458
+      },
+      {
+        "label": "tomato___late_blight",
+        "confidence": 0.15731175243854523
+      },
+      {
+        "label": "corn___rust",
+        "confidence": 0.006635109893977642
+      }
+    ],
+    "id": "tomato_healthy",
+    "variant": "over_2.4",
+    "role": "in_domain",
+    "expected_label": "tomato___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_healthy__over_2.4.jpg",
+    "verdict": "accepted_correct_top1"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 6.87,
+    "mean_brightness": 113.17,
+    "green_fraction": 1.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_healthy",
+    "variant": "low_contrast",
+    "role": "in_domain",
+    "expected_label": "tomato___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_healthy__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px."
+    ],
+    "blur_variance": 6058.13,
+    "mean_brightness": 113.32,
+    "green_fraction": 0.989,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_healthy",
+    "variant": "tiny_40",
+    "role": "in_domain",
+    "expected_label": "tomato___healthy",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_healthy__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 336.73,
+    "mean_brightness": 74.61,
+    "green_fraction": 0.946,
+    "status": "accepted",
+    "confidence": 0.8881175518035889,
+    "predictions": [
+      {
+        "label": "tomato___late_blight",
+        "confidence": 0.8881175518035889
+      },
+      {
+        "label": "tomato___healthy",
+        "confidence": 0.06697501242160797
+      },
+      {
+        "label": "corn___gray_leaf_spot",
+        "confidence": 0.030230440199375153
+      }
+    ],
+    "id": "tomato_early_blight",
+    "variant": "original",
+    "role": "in_domain_untrained_condition",
+    "expected_label": null,
+    "checklist": "",
+    "file": "data/test_images/licensed/originals/tomato_early_blight.jpg",
+    "verdict": "untrained_condition/accepted"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 5.92,
+    "mean_brightness": 74.61,
+    "green_fraction": 0.952,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_early_blight",
+    "variant": "gauss_r3",
+    "role": "in_domain_untrained_condition",
+    "expected_label": null,
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_early_blight__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 2.59,
+    "mean_brightness": 74.68,
+    "green_fraction": 0.971,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_early_blight",
+    "variant": "gauss_r8",
+    "role": "in_domain_untrained_condition",
+    "expected_label": null,
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_early_blight__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 1.7,
+    "mean_brightness": 74.89,
+    "green_fraction": 0.988,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_early_blight",
+    "variant": "gauss_r16",
+    "role": "in_domain_untrained_condition",
+    "expected_label": null,
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_early_blight__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 28.49,
+    "mean_brightness": 74.62,
+    "green_fraction": 0.953,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_early_blight",
+    "variant": "motion_15",
+    "role": "in_domain_untrained_condition",
+    "expected_label": null,
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_early_blight__motion_15.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 12.92,
+    "mean_brightness": 74.62,
+    "green_fraction": 0.964,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_early_blight",
+    "variant": "motion_35",
+    "role": "in_domain_untrained_condition",
+    "expected_label": null,
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_early_blight__motion_35.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 41.81,
+    "mean_brightness": 33.59,
+    "green_fraction": 0.605,
+    "status": "uncertain",
+    "confidence": 0.30651599168777466,
+    "predictions": [
+      {
+        "label": "pepper___bacterial_spot",
+        "confidence": 0.30651599168777466
+      },
+      {
+        "label": "tomato___late_blight",
+        "confidence": 0.2731807231903076
+      },
+      {
+        "label": "cassava___bacterial_blight",
+        "confidence": 0.14510269463062286
+      }
+    ],
+    "id": "tomato_early_blight",
+    "variant": "dark_0.45",
+    "role": "in_domain_untrained_condition",
+    "expected_label": null,
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_early_blight__dark_0.45.jpg",
+    "verdict": "untrained_condition/uncertain"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 9.05,
+    "mean_brightness": 13.47,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_early_blight",
+    "variant": "dark_0.18",
+    "role": "in_domain_untrained_condition",
+    "expected_label": null,
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_early_blight__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 864.35,
+    "mean_brightness": 165.09,
+    "green_fraction": 0.91,
+    "status": "accepted",
+    "confidence": 0.797220766544342,
+    "predictions": [
+      {
+        "label": "tomato___late_blight",
+        "confidence": 0.797220766544342
+      },
+      {
+        "label": "tomato___healthy",
+        "confidence": 0.18449033796787262
+      },
+      {
+        "label": "corn___gray_leaf_spot",
+        "confidence": 0.012182265520095825
+      }
+    ],
+    "id": "tomato_early_blight",
+    "variant": "over_2.4",
+    "role": "in_domain_untrained_condition",
+    "expected_label": null,
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_early_blight__over_2.4.jpg",
+    "verdict": "untrained_condition/accepted"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 3.89,
+    "mean_brightness": 74.62,
+    "green_fraction": 1.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_early_blight",
+    "variant": "low_contrast",
+    "role": "in_domain_untrained_condition",
+    "expected_label": null,
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_early_blight__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px."
+    ],
+    "blur_variance": 3250.95,
+    "mean_brightness": 74.59,
+    "green_fraction": 0.983,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_early_blight",
+    "variant": "tiny_40",
+    "role": "in_domain_untrained_condition",
+    "expected_label": null,
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_early_blight__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 581.14,
+    "mean_brightness": 103.83,
+    "green_fraction": 0.001,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_late_blight_fruit",
+    "variant": "original",
+    "role": "in_domain_fruit",
+    "expected_label": "tomato___late_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/originals/tomato_late_blight_fruit.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 5.18,
+    "mean_brightness": 103.82,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_late_blight_fruit",
+    "variant": "gauss_r3",
+    "role": "in_domain_fruit",
+    "expected_label": "tomato___late_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_late_blight_fruit__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 2.52,
+    "mean_brightness": 103.81,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_late_blight_fruit",
+    "variant": "gauss_r8",
+    "role": "in_domain_fruit",
+    "expected_label": "tomato___late_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_late_blight_fruit__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 1.74,
+    "mean_brightness": 103.86,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_late_blight_fruit",
+    "variant": "gauss_r16",
+    "role": "in_domain_fruit",
+    "expected_label": "tomato___late_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_late_blight_fruit__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 24.44,
+    "mean_brightness": 103.79,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_late_blight_fruit",
+    "variant": "motion_15",
+    "role": "in_domain_fruit",
+    "expected_label": "tomato___late_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_late_blight_fruit__motion_15.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 10.34,
+    "mean_brightness": 103.76,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_late_blight_fruit",
+    "variant": "motion_35",
+    "role": "in_domain_fruit",
+    "expected_label": "tomato___late_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_late_blight_fruit__motion_35.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 77.96,
+    "mean_brightness": 46.72,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_late_blight_fruit",
+    "variant": "dark_0.45",
+    "role": "in_domain_fruit",
+    "expected_label": "tomato___late_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_late_blight_fruit__dark_0.45.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 14.57,
+    "mean_brightness": 18.67,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_late_blight_fruit",
+    "variant": "dark_0.18",
+    "role": "in_domain_fruit",
+    "expected_label": "tomato___late_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_late_blight_fruit__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 1283.83,
+    "mean_brightness": 205.32,
+    "green_fraction": 0.001,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_late_blight_fruit",
+    "variant": "over_2.4",
+    "role": "in_domain_fruit",
+    "expected_label": "tomato___late_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_late_blight_fruit__over_2.4.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 6.19,
+    "mean_brightness": 103.76,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_late_blight_fruit",
+    "variant": "low_contrast",
+    "role": "in_domain_fruit",
+    "expected_label": "tomato___late_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_late_blight_fruit__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 1411.28,
+    "mean_brightness": 103.86,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "tomato_late_blight_fruit",
+    "variant": "tiny_40",
+    "role": "in_domain_fruit",
+    "expected_label": "tomato___late_blight",
+    "checklist": "",
+    "file": "data/test_images/licensed/degraded/tomato_late_blight_fruit__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 1253.26,
+    "mean_brightness": 145.9,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_hand",
+    "variant": "original",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "hand",
+    "file": "data/test_images/licensed/originals/ood_hand.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 4.0,
+    "mean_brightness": 145.91,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_hand",
+    "variant": "gauss_r3",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "hand",
+    "file": "data/test_images/licensed/degraded/ood_hand__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 2.44,
+    "mean_brightness": 145.9,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_hand",
+    "variant": "gauss_r8",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "hand",
+    "file": "data/test_images/licensed/degraded/ood_hand__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 2.0,
+    "mean_brightness": 145.83,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_hand",
+    "variant": "gauss_r16",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "hand",
+    "file": "data/test_images/licensed/degraded/ood_hand__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 47.23,
+    "mean_brightness": 145.9,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_hand",
+    "variant": "motion_15",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "hand",
+    "file": "data/test_images/licensed/degraded/ood_hand__motion_15.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 25.12,
+    "mean_brightness": 145.85,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_hand",
+    "variant": "motion_35",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "hand",
+    "file": "data/test_images/licensed/degraded/ood_hand__motion_35.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 168.11,
+    "mean_brightness": 65.62,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_hand",
+    "variant": "dark_0.45",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "hand",
+    "file": "data/test_images/licensed/degraded/ood_hand__dark_0.45.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 36.79,
+    "mean_brightness": 26.29,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_hand",
+    "variant": "dark_0.18",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "hand",
+    "file": "data/test_images/licensed/degraded/ood_hand__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely bright/washed out. Reduce glare or exposure.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 2845.06,
+    "mean_brightness": 220.17,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_hand",
+    "variant": "over_2.4",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "hand",
+    "file": "data/test_images/licensed/degraded/ood_hand__over_2.4.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 8.78,
+    "mean_brightness": 145.91,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_hand",
+    "variant": "low_contrast",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "hand",
+    "file": "data/test_images/licensed/degraded/ood_hand__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 1433.14,
+    "mean_brightness": 145.88,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_hand",
+    "variant": "tiny_40",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "hand",
+    "file": "data/test_images/licensed/degraded/ood_hand__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 3053.15,
+    "mean_brightness": 100.42,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_face",
+    "variant": "original",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "face",
+    "file": "data/test_images/licensed/originals/ood_face.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 5.69,
+    "mean_brightness": 100.41,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_face",
+    "variant": "gauss_r3",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "face",
+    "file": "data/test_images/licensed/degraded/ood_face__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 2.9,
+    "mean_brightness": 100.37,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_face",
+    "variant": "gauss_r8",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "face",
+    "file": "data/test_images/licensed/degraded/ood_face__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 2.5,
+    "mean_brightness": 100.24,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_face",
+    "variant": "gauss_r16",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "face",
+    "file": "data/test_images/licensed/degraded/ood_face__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 100.11,
+    "mean_brightness": 100.4,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_face",
+    "variant": "motion_15",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "face",
+    "file": "data/test_images/licensed/degraded/ood_face__motion_15.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 43.06,
+    "mean_brightness": 100.35,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_face",
+    "variant": "motion_35",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "face",
+    "file": "data/test_images/licensed/degraded/ood_face__motion_35.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 416.06,
+    "mean_brightness": 45.2,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_face",
+    "variant": "dark_0.45",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "face",
+    "file": "data/test_images/licensed/degraded/ood_face__dark_0.45.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 84.97,
+    "mean_brightness": 18.08,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_face",
+    "variant": "dark_0.18",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "face",
+    "file": "data/test_images/licensed/degraded/ood_face__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 10252.31,
+    "mean_brightness": 177.24,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_face",
+    "variant": "over_2.4",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "face",
+    "file": "data/test_images/licensed/degraded/ood_face__over_2.4.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 25.53,
+    "mean_brightness": 100.39,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_face",
+    "variant": "low_contrast",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "face",
+    "file": "data/test_images/licensed/degraded/ood_face__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 2336.25,
+    "mean_brightness": 100.4,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_face",
+    "variant": "tiny_40",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "face",
+    "file": "data/test_images/licensed/degraded/ood_face__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 14729.63,
+    "mean_brightness": 127.85,
+    "green_fraction": 0.018,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_soil",
+    "variant": "original",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "soil",
+    "file": "data/test_images/licensed/originals/ood_soil.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 6.78,
+    "mean_brightness": 127.86,
+    "green_fraction": 0.011,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_soil",
+    "variant": "gauss_r3",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "soil",
+    "file": "data/test_images/licensed/degraded/ood_soil__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 2.05,
+    "mean_brightness": 127.85,
+    "green_fraction": 0.002,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_soil",
+    "variant": "gauss_r8",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "soil",
+    "file": "data/test_images/licensed/degraded/ood_soil__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 0.94,
+    "mean_brightness": 127.91,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_soil",
+    "variant": "gauss_r16",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "soil",
+    "file": "data/test_images/licensed/degraded/ood_soil__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 456.83,
+    "mean_brightness": 127.86,
+    "green_fraction": 0.012,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_soil",
+    "variant": "motion_15",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "soil",
+    "file": "data/test_images/licensed/degraded/ood_soil__motion_15.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 209.49,
+    "mean_brightness": 127.83,
+    "green_fraction": 0.006,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_soil",
+    "variant": "motion_35",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "soil",
+    "file": "data/test_images/licensed/degraded/ood_soil__motion_35.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 1403.61,
+    "mean_brightness": 57.49,
+    "green_fraction": 0.006,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_soil",
+    "variant": "dark_0.45",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "soil",
+    "file": "data/test_images/licensed/degraded/ood_soil__dark_0.45.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 241.34,
+    "mean_brightness": 23.0,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_soil",
+    "variant": "dark_0.18",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "soil",
+    "file": "data/test_images/licensed/degraded/ood_soil__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely bright/washed out. Reduce glare or exposure.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 19179.36,
+    "mean_brightness": 229.41,
+    "green_fraction": 0.003,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_soil",
+    "variant": "over_2.4",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "soil",
+    "file": "data/test_images/licensed/degraded/ood_soil__over_2.4.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 67.21,
+    "mean_brightness": 127.97,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_soil",
+    "variant": "low_contrast",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "soil",
+    "file": "data/test_images/licensed/degraded/ood_soil__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 1690.66,
+    "mean_brightness": 127.88,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_soil",
+    "variant": "tiny_40",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "soil",
+    "file": "data/test_images/licensed/degraded/ood_soil__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 3772.79,
+    "mean_brightness": 201.48,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_paper",
+    "variant": "original",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "paper",
+    "file": "data/test_images/licensed/originals/ood_paper.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 6.6,
+    "mean_brightness": 201.56,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_paper",
+    "variant": "gauss_r3",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "paper",
+    "file": "data/test_images/licensed/degraded/ood_paper__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 1.85,
+    "mean_brightness": 202.37,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_paper",
+    "variant": "gauss_r8",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "paper",
+    "file": "data/test_images/licensed/degraded/ood_paper__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 0.89,
+    "mean_brightness": 204.02,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_paper",
+    "variant": "gauss_r16",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "paper",
+    "file": "data/test_images/licensed/degraded/ood_paper__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 483.13,
+    "mean_brightness": 201.58,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_paper",
+    "variant": "motion_15",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "paper",
+    "file": "data/test_images/licensed/degraded/ood_paper__motion_15.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 332.54,
+    "mean_brightness": 202.63,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_paper",
+    "variant": "motion_35",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "paper",
+    "file": "data/test_images/licensed/degraded/ood_paper__motion_35.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 398.65,
+    "mean_brightness": 90.69,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_paper",
+    "variant": "dark_0.45",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "paper",
+    "file": "data/test_images/licensed/degraded/ood_paper__dark_0.45.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 75.67,
+    "mean_brightness": 36.46,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_paper",
+    "variant": "dark_0.18",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "paper",
+    "file": "data/test_images/licensed/degraded/ood_paper__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely bright/washed out. Reduce glare or exposure.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 1155.18,
+    "mean_brightness": 251.11,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_paper",
+    "variant": "over_2.4",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "paper",
+    "file": "data/test_images/licensed/degraded/ood_paper__over_2.4.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 26.01,
+    "mean_brightness": 201.52,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_paper",
+    "variant": "low_contrast",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "paper",
+    "file": "data/test_images/licensed/degraded/ood_paper__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 1380.47,
+    "mean_brightness": 201.54,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_paper",
+    "variant": "tiny_40",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "paper",
+    "file": "data/test_images/licensed/degraded/ood_paper__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 320.84,
+    "mean_brightness": 176.74,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_chair",
+    "variant": "original",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "indoor object",
+    "file": "data/test_images/licensed/originals/ood_chair.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 4.02,
+    "mean_brightness": 176.73,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_chair",
+    "variant": "gauss_r3",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "indoor object",
+    "file": "data/test_images/licensed/degraded/ood_chair__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 2.15,
+    "mean_brightness": 176.72,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_chair",
+    "variant": "gauss_r8",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "indoor object",
+    "file": "data/test_images/licensed/degraded/ood_chair__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 2.06,
+    "mean_brightness": 176.68,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_chair",
+    "variant": "gauss_r16",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "indoor object",
+    "file": "data/test_images/licensed/degraded/ood_chair__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 42.59,
+    "mean_brightness": 176.73,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_chair",
+    "variant": "motion_15",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "indoor object",
+    "file": "data/test_images/licensed/degraded/ood_chair__motion_15.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 17.44,
+    "mean_brightness": 176.67,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_chair",
+    "variant": "motion_35",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "indoor object",
+    "file": "data/test_images/licensed/degraded/ood_chair__motion_35.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 46.06,
+    "mean_brightness": 79.57,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_chair",
+    "variant": "dark_0.45",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "indoor object",
+    "file": "data/test_images/licensed/degraded/ood_chair__dark_0.45.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 9.19,
+    "mean_brightness": 31.84,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_chair",
+    "variant": "dark_0.18",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "indoor object",
+    "file": "data/test_images/licensed/degraded/ood_chair__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely bright/washed out. Reduce glare or exposure.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 648.68,
+    "mean_brightness": 233.06,
+    "green_fraction": 0.002,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_chair",
+    "variant": "over_2.4",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "indoor object",
+    "file": "data/test_images/licensed/degraded/ood_chair__over_2.4.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 3.85,
+    "mean_brightness": 176.75,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_chair",
+    "variant": "low_contrast",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "indoor object",
+    "file": "data/test_images/licensed/degraded/ood_chair__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 1894.74,
+    "mean_brightness": 176.36,
+    "green_fraction": 0.01,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_chair",
+    "variant": "tiny_40",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "indoor object",
+    "file": "data/test_images/licensed/degraded/ood_chair__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 603.2,
+    "mean_brightness": 110.42,
+    "green_fraction": 0.485,
+    "status": "uncertain",
+    "confidence": 0.5110870599746704,
+    "predictions": [
+      {
+        "label": "tomato___healthy",
+        "confidence": 0.5110870599746704
+      },
+      {
+        "label": "pepper___bacterial_spot",
+        "confidence": 0.28135448694229126
+      },
+      {
+        "label": "pepper___healthy",
+        "confidence": 0.08882638812065125
+      }
+    ],
+    "id": "ood_rose",
+    "variant": "original",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "flower",
+    "file": "data/test_images/licensed/originals/ood_rose.jpg",
+    "verdict": "uncertain"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 5.98,
+    "mean_brightness": 110.42,
+    "green_fraction": 0.482,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_rose",
+    "variant": "gauss_r3",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "flower",
+    "file": "data/test_images/licensed/degraded/ood_rose__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 3.1,
+    "mean_brightness": 110.46,
+    "green_fraction": 0.473,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_rose",
+    "variant": "gauss_r8",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "flower",
+    "file": "data/test_images/licensed/degraded/ood_rose__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 1.99,
+    "mean_brightness": 110.54,
+    "green_fraction": 0.451,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_rose",
+    "variant": "gauss_r16",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "flower",
+    "file": "data/test_images/licensed/degraded/ood_rose__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 34.45,
+    "mean_brightness": 110.42,
+    "green_fraction": 0.48,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_rose",
+    "variant": "motion_15",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "flower",
+    "file": "data/test_images/licensed/degraded/ood_rose__motion_15.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 15.62,
+    "mean_brightness": 110.44,
+    "green_fraction": 0.478,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_rose",
+    "variant": "motion_35",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "flower",
+    "file": "data/test_images/licensed/degraded/ood_rose__motion_35.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 78.88,
+    "mean_brightness": 49.71,
+    "green_fraction": 0.298,
+    "status": "accepted",
+    "confidence": 0.6971339583396912,
+    "predictions": [
+      {
+        "label": "tomato___healthy",
+        "confidence": 0.6971339583396912
+      },
+      {
+        "label": "pepper___bacterial_spot",
+        "confidence": 0.2480146735906601
+      },
+      {
+        "label": "tomato___late_blight",
+        "confidence": 0.024631332606077194
+      }
+    ],
+    "id": "ood_rose",
+    "variant": "dark_0.45",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "flower",
+    "file": "data/test_images/licensed/degraded/ood_rose__dark_0.45.jpg",
+    "verdict": "wrongly_accepted"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 14.58,
+    "mean_brightness": 19.89,
+    "green_fraction": 0.008,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_rose",
+    "variant": "dark_0.18",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "flower",
+    "file": "data/test_images/licensed/degraded/ood_rose__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 992.81,
+    "mean_brightness": 191.43,
+    "green_fraction": 0.272,
+    "status": "uncertain",
+    "confidence": 0.43900227546691895,
+    "predictions": [
+      {
+        "label": "cassava___brown_streak",
+        "confidence": 0.43900227546691895
+      },
+      {
+        "label": "tomato___healthy",
+        "confidence": 0.3246510922908783
+      },
+      {
+        "label": "cassava___healthy",
+        "confidence": 0.1167396828532219
+      }
+    ],
+    "id": "ood_rose",
+    "variant": "over_2.4",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "flower",
+    "file": "data/test_images/licensed/degraded/ood_rose__over_2.4.jpg",
+    "verdict": "uncertain"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 5.99,
+    "mean_brightness": 110.39,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_rose",
+    "variant": "low_contrast",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "flower",
+    "file": "data/test_images/licensed/degraded/ood_rose__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px."
+    ],
+    "blur_variance": 2999.37,
+    "mean_brightness": 110.44,
+    "green_fraction": 0.455,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_rose",
+    "variant": "tiny_40",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "flower",
+    "file": "data/test_images/licensed/degraded/ood_rose__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 51.4,
+    "mean_brightness": 141.77,
+    "green_fraction": 0.863,
+    "status": "accepted",
+    "confidence": 0.999931812286377,
+    "predictions": [
+      {
+        "label": "corn___healthy",
+        "confidence": 0.999931812286377
+      },
+      {
+        "label": "pepper___healthy",
+        "confidence": 6.316945655271411e-05
+      },
+      {
+        "label": "cassava___healthy",
+        "confidence": 4.232904757373035e-06
+      }
+    ],
+    "id": "ood_banana",
+    "variant": "original",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/originals/ood_banana.jpg",
+    "verdict": "wrongly_accepted"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 4.31,
+    "mean_brightness": 141.76,
+    "green_fraction": 0.862,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_banana",
+    "variant": "gauss_r3",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_banana__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 2.49,
+    "mean_brightness": 141.78,
+    "green_fraction": 0.868,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_banana",
+    "variant": "gauss_r8",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_banana__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 2.06,
+    "mean_brightness": 141.72,
+    "green_fraction": 0.877,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_banana",
+    "variant": "gauss_r16",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_banana__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 6.02,
+    "mean_brightness": 141.77,
+    "green_fraction": 0.863,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_banana",
+    "variant": "motion_15",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_banana__motion_15.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 3.49,
+    "mean_brightness": 141.75,
+    "green_fraction": 0.869,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_banana",
+    "variant": "motion_35",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_banana__motion_35.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 10.06,
+    "mean_brightness": 63.8,
+    "green_fraction": 0.637,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_banana",
+    "variant": "dark_0.45",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_banana__dark_0.45.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 2.75,
+    "mean_brightness": 25.49,
+    "green_fraction": 0.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_banana",
+    "variant": "dark_0.18",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_banana__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 71.9,
+    "mean_brightness": 210.53,
+    "green_fraction": 0.235,
+    "status": "accepted",
+    "confidence": 0.8984216451644897,
+    "predictions": [
+      {
+        "label": "pepper___healthy",
+        "confidence": 0.8984216451644897
+      },
+      {
+        "label": "corn___healthy",
+        "confidence": 0.06252457946538925
+      },
+      {
+        "label": "cassava___healthy",
+        "confidence": 0.02418852038681507
+      }
+    ],
+    "id": "ood_banana",
+    "variant": "over_2.4",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_banana__over_2.4.jpg",
+    "verdict": "wrongly_accepted"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 1.5,
+    "mean_brightness": 141.79,
+    "green_fraction": 1.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_banana",
+    "variant": "low_contrast",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_banana__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px."
+    ],
+    "blur_variance": 1888.82,
+    "mean_brightness": 141.8,
+    "green_fraction": 0.883,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_banana",
+    "variant": "tiny_40",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_banana__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 1916.88,
+    "mean_brightness": 130.99,
+    "green_fraction": 0.703,
+    "status": "accepted",
+    "confidence": 0.8436680436134338,
+    "predictions": [
+      {
+        "label": "pepper___healthy",
+        "confidence": 0.8436680436134338
+      },
+      {
+        "label": "pepper___bacterial_spot",
+        "confidence": 0.13393473625183105
+      },
+      {
+        "label": "tomato___healthy",
+        "confidence": 0.02231828309595585
+      }
+    ],
+    "id": "ood_spinach",
+    "variant": "original",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/originals/ood_spinach.jpg",
+    "verdict": "wrongly_accepted"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 7.64,
+    "mean_brightness": 130.98,
+    "green_fraction": 0.72,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_spinach",
+    "variant": "gauss_r3",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_spinach__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 2.88,
+    "mean_brightness": 130.95,
+    "green_fraction": 0.742,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_spinach",
+    "variant": "gauss_r8",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_spinach__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 2.08,
+    "mean_brightness": 130.89,
+    "green_fraction": 0.778,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_spinach",
+    "variant": "gauss_r16",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_spinach__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 133.05,
+    "mean_brightness": 130.99,
+    "green_fraction": 0.715,
+    "status": "accepted",
+    "confidence": 0.9249860644340515,
+    "predictions": [
+      {
+        "label": "pepper___healthy",
+        "confidence": 0.9249860644340515
+      },
+      {
+        "label": "pepper___bacterial_spot",
+        "confidence": 0.06406857073307037
+      },
+      {
+        "label": "tomato___late_blight",
+        "confidence": 0.007908166386187077
+      }
+    ],
+    "id": "ood_spinach",
+    "variant": "motion_15",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_spinach__motion_15.jpg",
+    "verdict": "wrongly_accepted"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 56.28,
+    "mean_brightness": 130.94,
+    "green_fraction": 0.732,
+    "status": "accepted",
+    "confidence": 0.8073562979698181,
+    "predictions": [
+      {
+        "label": "pepper___healthy",
+        "confidence": 0.8073562979698181
+      },
+      {
+        "label": "corn___healthy",
+        "confidence": 0.09265729039907455
+      },
+      {
+        "label": "pepper___bacterial_spot",
+        "confidence": 0.0751243382692337
+      }
+    ],
+    "id": "ood_spinach",
+    "variant": "motion_35",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_spinach__motion_35.jpg",
+    "verdict": "wrongly_accepted"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 195.23,
+    "mean_brightness": 58.94,
+    "green_fraction": 0.638,
+    "status": "uncertain",
+    "confidence": 0.6064538955688477,
+    "predictions": [
+      {
+        "label": "pepper___healthy",
+        "confidence": 0.6064538955688477
+      },
+      {
+        "label": "pepper___bacterial_spot",
+        "confidence": 0.3176916837692261
+      },
+      {
+        "label": "tomato___healthy",
+        "confidence": 0.07540558278560638
+      }
+    ],
+    "id": "ood_spinach",
+    "variant": "dark_0.45",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_spinach__dark_0.45.jpg",
+    "verdict": "uncertain"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 37.19,
+    "mean_brightness": 23.58,
+    "green_fraction": 0.034,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_spinach",
+    "variant": "dark_0.18",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_spinach__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely bright/washed out. Reduce glare or exposure."
+    ],
+    "blur_variance": 1882.92,
+    "mean_brightness": 223.44,
+    "green_fraction": 0.435,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_spinach",
+    "variant": "over_2.4",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_spinach__over_2.4.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 12.92,
+    "mean_brightness": 130.97,
+    "green_fraction": 1.0,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_spinach",
+    "variant": "low_contrast",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_spinach__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px."
+    ],
+    "blur_variance": 3650.19,
+    "mean_brightness": 131.01,
+    "green_fraction": 0.796,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_spinach",
+    "variant": "tiny_40",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "unsupported plant",
+    "file": "data/test_images/licensed/degraded/ood_spinach__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 5052.95,
+    "mean_brightness": 117.58,
+    "green_fraction": 0.882,
+    "status": "accepted",
+    "confidence": 0.7480250000953674,
+    "predictions": [
+      {
+        "label": "pepper___bacterial_spot",
+        "confidence": 0.7480250000953674
+      },
+      {
+        "label": "tomato___healthy",
+        "confidence": 0.1282673478126526
+      },
+      {
+        "label": "cassava___mosaic_virus",
+        "confidence": 0.04877346381545067
+      }
+    ],
+    "id": "ood_mixed",
+    "variant": "original",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "multiple mixed leaves",
+    "file": "data/test_images/licensed/originals/ood_mixed.jpg",
+    "verdict": "wrongly_accepted"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 12.38,
+    "mean_brightness": 117.58,
+    "green_fraction": 0.913,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_mixed",
+    "variant": "gauss_r3",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "multiple mixed leaves",
+    "file": "data/test_images/licensed/degraded/ood_mixed__gauss_r3.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 3.36,
+    "mean_brightness": 117.62,
+    "green_fraction": 0.94,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_mixed",
+    "variant": "gauss_r8",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "multiple mixed leaves",
+    "file": "data/test_images/licensed/degraded/ood_mixed__gauss_r8.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 2.22,
+    "mean_brightness": 117.69,
+    "green_fraction": 0.971,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_mixed",
+    "variant": "gauss_r16",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "multiple mixed leaves",
+    "file": "data/test_images/licensed/degraded/ood_mixed__gauss_r16.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 285.09,
+    "mean_brightness": 117.61,
+    "green_fraction": 0.912,
+    "status": "uncertain",
+    "confidence": 0.3186033070087433,
+    "predictions": [
+      {
+        "label": "corn___northern_leaf_blight",
+        "confidence": 0.3186033070087433
+      },
+      {
+        "label": "corn___rust",
+        "confidence": 0.2635938823223114
+      },
+      {
+        "label": "cassava___mosaic_virus",
+        "confidence": 0.10163545608520508
+      }
+    ],
+    "id": "ood_mixed",
+    "variant": "motion_15",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "multiple mixed leaves",
+    "file": "data/test_images/licensed/degraded/ood_mixed__motion_15.jpg",
+    "verdict": "uncertain"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 130.41,
+    "mean_brightness": 117.62,
+    "green_fraction": 0.933,
+    "status": "accepted",
+    "confidence": 0.9455827474594116,
+    "predictions": [
+      {
+        "label": "corn___gray_leaf_spot",
+        "confidence": 0.9455827474594116
+      },
+      {
+        "label": "corn___northern_leaf_blight",
+        "confidence": 0.035277288407087326
+      },
+      {
+        "label": "corn___rust",
+        "confidence": 0.009947230108082294
+      }
+    ],
+    "id": "ood_mixed",
+    "variant": "motion_35",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "multiple mixed leaves",
+    "file": "data/test_images/licensed/degraded/ood_mixed__motion_35.jpg",
+    "verdict": "wrongly_accepted"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 562.97,
+    "mean_brightness": 52.96,
+    "green_fraction": 0.613,
+    "status": "accepted",
+    "confidence": 0.8759583234786987,
+    "predictions": [
+      {
+        "label": "pepper___bacterial_spot",
+        "confidence": 0.8759583234786987
+      },
+      {
+        "label": "tomato___late_blight",
+        "confidence": 0.0875023826956749
+      },
+      {
+        "label": "tomato___healthy",
+        "confidence": 0.023224102333188057
+      }
+    ],
+    "id": "ood_mixed",
+    "variant": "dark_0.45",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "multiple mixed leaves",
+    "file": "data/test_images/licensed/degraded/ood_mixed__dark_0.45.jpg",
+    "verdict": "wrongly_accepted"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is almost completely dark. Retake the photo in better light.",
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Very little of this photo looks like a green leaf. Photograph a cassava, corn, pepper, or tomato leaf."
+    ],
+    "blur_variance": 106.78,
+    "mean_brightness": 21.18,
+    "green_fraction": 0.004,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_mixed",
+    "variant": "dark_0.18",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "multiple mixed leaves",
+    "file": "data/test_images/licensed/degraded/ood_mixed__dark_0.18.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": true,
+    "quality_reasons": [],
+    "blur_variance": 6072.13,
+    "mean_brightness": 197.38,
+    "green_fraction": 0.603,
+    "status": "uncertain",
+    "confidence": 0.39206352829933167,
+    "predictions": [
+      {
+        "label": "pepper___bacterial_spot",
+        "confidence": 0.39206352829933167
+      },
+      {
+        "label": "cassava___healthy",
+        "confidence": 0.2392888069152832
+      },
+      {
+        "label": "tomato___healthy",
+        "confidence": 0.21799741685390472
+      }
+    ],
+    "id": "ood_mixed",
+    "variant": "over_2.4",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "multiple mixed leaves",
+    "file": "data/test_images/licensed/degraded/ood_mixed__over_2.4.jpg",
+    "verdict": "uncertain"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image has very low contrast. Retake with clearer lighting on the leaf.",
+      "Image appears too blurry. Hold the camera steady and focus on the leaf."
+    ],
+    "blur_variance": 36.76,
+    "mean_brightness": 117.58,
+    "green_fraction": 0.999,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_mixed",
+    "variant": "low_contrast",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "multiple mixed leaves",
+    "file": "data/test_images/licensed/degraded/ood_mixed__low_contrast.jpg",
+    "verdict": "quality_rejected"
+  },
+  {
+    "quality_accepted": false,
+    "quality_reasons": [
+      "Image is too small (40x40px). Use at least 64x64px."
+    ],
+    "blur_variance": 8500.47,
+    "mean_brightness": 117.77,
+    "green_fraction": 0.969,
+    "status": "quality_rejected",
+    "predictions": [],
+    "confidence": null,
+    "id": "ood_mixed",
+    "variant": "tiny_40",
+    "role": "out_of_domain",
+    "expected_label": null,
+    "checklist": "multiple mixed leaves",
+    "file": "data/test_images/licensed/degraded/ood_mixed__tiny_40.jpg",
+    "verdict": "quality_rejected"
+  }
+]

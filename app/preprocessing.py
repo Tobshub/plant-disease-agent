@@ -2,14 +2,14 @@ from __future__ import annotations
 
 from io import BytesIO
 from pathlib import Path
-from typing import BinaryIO, Union
+from typing import BinaryIO
 
 import numpy as np
 from PIL import Image, UnidentifiedImageError
 
 IMAGENET_MEAN = np.array([0.485, 0.456, 0.406], dtype=np.float32)
 IMAGENET_STD = np.array([0.229, 0.224, 0.225], dtype=np.float32)
-ImageInput = Union[str, Path, bytes, bytearray, BinaryIO, Image.Image]
+ImageInput = str | Path | bytes | bytearray | BinaryIO | Image.Image
 
 
 def load_image(image: ImageInput) -> Image.Image:
