@@ -1,0 +1,13 @@
+---
+import { icons, type IconName } from "./icons";
+
+interface Props {
+  name: IconName;
+  class?: string;
+}
+
+// Solar linear icons by 480 Design (CC BY 4.0). One size and one stroke everywhere: 24 px, 1.75.
+const { name, class: className } = Astro.props;
+---
+
+<svg class:list={["icon", className]} viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" set:html={icons[name]} />
