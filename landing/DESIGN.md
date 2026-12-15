@@ -23,7 +23,7 @@ Verdict: heavy slop, so the full process was used.
 - **Character.** Plain-spoken, sturdy, honest about doubt.
 - **World.** Field work under hard sun: a camera held over a leaf, printed field sheets.
 - **Moment.** The score rail: match strength drawn against the 65% line the app uses to decide, set large with the two real examples from the app screens.
-- **Signature.** The app's viewfinder corners, used once on the page, around the crops LeafWise knows. (They also appear inside the app screens themselves.)
+- **Signature.** The app's viewfinder corners, used once on the page, around the crops LeafWise knows. (They also appear inside the app screens themselves, and the logo is a leaf inside the same corners.)
 
 ## Tokens
 
