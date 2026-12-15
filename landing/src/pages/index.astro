@@ -7,7 +7,7 @@ import Viewfinder from "../components/Viewfinder.astro";
 import Base from "../layouts/Base.astro";
 
 const title = "LeafWise | Spot leaf disease from a photo, offline";
-const description = "Cassava, corn, pepper and tomato. No internet needed.";
+const description = "Cassava, corn, pepper, potato and tomato. No internet needed.";
 
 type Concern = "none" | "moderate" | "high";
 const concernLabel: Record<Concern, string> = {
@@ -49,6 +49,22 @@ const crops: { crop: string; conditions: { name: string; sign: string; concern: 
     conditions: [
       { name: "Healthy", sign: "None of the known problems was seen", concern: "none" },
       { name: "Late Blight", sign: "Irregular dark, wet-looking patches", concern: "high" },
+      { name: "Yellow Leaf Curl Virus", sign: "Small young leaves, curled up, yellow at the edges", concern: "high" },
+      { name: "Bacterial Spot", sign: "Small dark spots, often with a yellow ring", concern: "moderate" },
+      { name: "Early Blight", sign: "Brown spots with rings, on older leaves first", concern: "moderate" },
+      { name: "Septoria Leaf Spot", sign: "Many small round spots with grey centres", concern: "moderate" },
+      { name: "Target Spot", sign: "Brown spots with rings, in warm, humid weather", concern: "moderate" },
+      { name: "Leaf Mold", sign: "Yellow patches on top, olive mold underneath", concern: "moderate" },
+      { name: "Spider Mites", sign: "Fine pale speckles and webbing. A pest, not a disease", concern: "moderate" },
+      { name: "Mosaic Virus", sign: "Light and dark green mottling, twisted leaves", concern: "moderate" },
+    ],
+  },
+  {
+    crop: "Potato",
+    conditions: [
+      { name: "Healthy", sign: "None of the known problems was seen", concern: "none" },
+      { name: "Early Blight", sign: "Dark brown spots with rings, on older leaves first", concern: "moderate" },
+      { name: "Late Blight", sign: "Dark, wet-looking patches that spread fast", concern: "high" },
     ],
   },
 ];
@@ -57,10 +73,10 @@ const faq = [
   { q: "Does it need internet?", a: "No. The check runs on the phone, so it works where there is no signal and uses no data." },
   { q: "Is my photo sent anywhere?", a: "No. LeafWise does not upload your photos and needs no account." },
   { q: "Is it a diagnosis?", a: "No. It is guidance. When the match is not strong enough, it says “not sure” and shows no guidance." },
-  { q: "Which crops does it check?", a: "Cassava, corn (maize), pepper and tomato. Only those four." },
+  { q: "Which crops does it check?", a: "Cassava, corn (maize), pepper, potato and tomato. Only those five." },
   {
     q: "What if I photograph the wrong plant?",
-    a: "It may refuse the photo. It may also accept a plant it does not know, and be wrong. Banana, spinach and a mixed pepper bed have been accepted in tests. Stick to the four crops.",
+    a: "It may refuse the photo. It may also accept a plant it does not know, and be wrong. Banana, spinach, a rose and a mixed pepper bed have been accepted in tests. Stick to the five crops.",
   },
   {
     q: "Which phones does it run on?",
@@ -68,7 +84,7 @@ const faq = [
   },
   {
     q: "How accurate is it?",
-    a: "On a test of 3,256 photos, the top answer was right about 83 times out of 100. The right answer was in the top three about 98 times out of 100. That test is not a visit to your farm. Cassava is harder, because some cassava conditions look alike.",
+    a: "On a test of 5,594 photos, the top answer was right about 88 times out of 100. The right answer was in the top three about 97 times out of 100. Most test photos show a single leaf on a plain background. On photos taken in the field, the top answer was right only about 5 to 7 times out of 10. That test is not a visit to your farm. Cassava is harder, because some cassava conditions look alike.",
   },
 ];
 ---
@@ -81,7 +97,7 @@ const faq = [
       <div class="wrap hero-grid">
         <div class="hero-text">
           <h1 class="h1">Spot leaf disease from a photo, offline.</h1>
-          <p class="lead">Cassava, corn, pepper and tomato. No internet needed.</p>
+          <p class="lead">Cassava, corn, pepper, potato and tomato. No internet needed.</p>
           <Actions />
         </div>
         <figure class="hero-shot">
@@ -183,8 +199,8 @@ const faq = [
       <div class="wrap">
         <div class="crops-top">
           <div class="section-head">
-            <h2 class="h2">4 crops, 13 conditions</h2>
-            <p class="lead">LeafWise checks a cassava, corn (maize), pepper or tomato leaf. Here is what it looks for.</p>
+            <h2 class="h2">5 crops. 24 conditions.</h2>
+            <p class="lead">LeafWise checks a cassava, corn (maize), pepper, potato or tomato leaf. Here is what it looks for.</p>
             <p class="note">Cassava is the hardest crop. Some cassava conditions look alike. If you are not sure, retake the photo and ask an extension officer.</p>
           </div>
           <Viewfinder class="crop-frame">
@@ -193,6 +209,7 @@ const faq = [
               <li>Cassava</li>
               <li>Corn</li>
               <li>Pepper</li>
+              <li>Potato</li>
               <li>Tomato</li>
             </ul>
           </Viewfinder>
@@ -308,7 +325,7 @@ const faq = [
           <li><Icon name="leaf" /><div><h3 class="h4">One leaf fills the frame</h3><p>Get close and keep it in focus.</p></div></li>
           <li><Icon name="smartphone" /><div><h3 class="h4">Hold the phone still</h3><p>Wait until it focuses, then take the photo.</p></div></li>
           <li><Icon name="eye" /><div><h3 class="h4">Top and underside if you can</h3><p>Both sides help.</p></div></li>
-          <li><Icon name="closeCircle" /><div><h3 class="h4">Only the four crops</h3><p>Cassava, corn, pepper or tomato leaves. Not fruit, hands, soil or a mixed bed.</p></div></li>
+          <li><Icon name="closeCircle" /><div><h3 class="h4">Only the five crops</h3><p>Cassava, corn, pepper, potato or tomato leaves. Not fruit, hands, soil or a mixed bed.</p></div></li>
         </ul>
       </div>
     </section>

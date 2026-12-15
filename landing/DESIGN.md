@@ -19,7 +19,7 @@ Verdict: heavy slop, so the full process was used.
 
 ## Direction
 
-- **Product.** A phone app for farmers and extension workers that looks at a photo of one cassava, corn, pepper or tomato leaf and, without internet, names the closest of 13 known conditions or says it is not sure.
+- **Product.** A phone app for farmers and extension workers that looks at a photo of one cassava, corn, pepper, potato or tomato leaf and, without internet, names the closest of 24 known conditions or says it is not sure.
 - **Character.** Plain-spoken, sturdy, honest about doubt.
 - **World.** Field work under hard sun: a camera held over a leaf, printed field sheets.
 - **Moment.** The score rail: match strength drawn against the 65% line the app uses to decide, set large with the two real examples from the app screens.

@@ -40,7 +40,7 @@ const og = `<?xml version="1.0" encoding="UTF-8"?>
   <text x="96" y="268" font-family="${font}" font-size="76" font-weight="500" fill="${ink}">Spot leaf disease from</text>
   <text x="96" y="356" font-family="${font}" font-size="76" font-weight="500" fill="${ink}">a photo, offline.</text>
   ${corner(96, 420, 1, 1)}${corner(1104, 420, -1, 1)}${corner(96, 548, 1, -1)}${corner(1104, 548, -1, -1)}
-  <text x="136" y="498" font-family="${font}" font-size="36" fill="${green}">Cassava, corn, pepper and tomato. No internet needed.</text>
+  <text x="136" y="496" font-family="${font}" font-size="32" fill="${green}">Cassava, corn, pepper, potato and tomato. No internet needed.</text>
   <rect x="0" y="626" width="1200" height="4" fill="${line}"/>
   <text x="1104" y="128" text-anchor="end" font-family="${font}" font-size="26" fill="${grey}">For Android and iPhone</text>
 </svg>`;
