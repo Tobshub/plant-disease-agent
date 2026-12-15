@@ -1,0 +1,17 @@
+---
+interface Props {
+  class?: string;
+}
+
+// The LeafWise signature, shared with the phone app: camera viewfinder corner marks.
+// Used only around what belongs in the viewfinder: the crops LeafWise knows.
+const { class: className } = Astro.props;
+---
+
+<div class:list={["viewfinder", className]}>
+  <slot />
+  <span class="vf vf-tl" aria-hidden="true"></span>
+  <span class="vf vf-tr" aria-hidden="true"></span>
+  <span class="vf vf-bl" aria-hidden="true"></span>
+  <span class="vf vf-br" aria-hidden="true"></span>
+</div>

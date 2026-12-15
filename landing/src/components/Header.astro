@@ -1,16 +1,32 @@
 ---
+import Icon from "./Icon.astro";
 import Logo from "./Logo.astro";
+
+const links = [
+  { href: "/#how", label: "How it works" },
+  { href: "/#crops", label: "Crops" },
+  { href: "/#results", label: "Results" },
+  { href: "/#faq", label: "Questions" },
+];
 ---
 
-<div class="wrap nav">
-  <a class="brand" href="/#top" aria-label="LeafWise home">
-    <Logo />
-    LeafWise
-  </a>
-  <nav class="navlinks" aria-label="Page sections">
-    <a href="/#how">How it works</a>
-    <a href="/#crops">Crops</a>
-    <a href="/#results">Results</a>
-    <a href="/#faq">Questions</a>
-  </nav>
-</div>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="/#top" aria-label="LeafWise home">
+      <Logo />
+      <span>LeafWise</span>
+    </a>
+    <nav class="navlinks" aria-label="Page sections">
+      {links.map((l) => <a href={l.href}>{l.label}</a>)}
+    </nav>
+    <details class="navmenu">
+      <summary class="btn btn-ghost btn-sm" aria-label="Open the section menu">
+        <Icon name="hamburger" />
+        <span>Menu</span>
+      </summary>
+      <nav class="navmenu-panel" aria-label="Page sections">
+        {links.map((l) => <a href={l.href}>{l.label}</a>)}
+      </nav>
+    </details>
+  </div>
+</header>

@@ -2,305 +2,335 @@
 import Actions from "../components/Actions.astro";
 import Footer from "../components/Footer.astro";
 import Header from "../components/Header.astro";
+import Icon from "../components/Icon.astro";
+import Viewfinder from "../components/Viewfinder.astro";
 import Base from "../layouts/Base.astro";
 
-const title = "LeafWise — Spot leaf disease from a photo, offline.";
+const title = "LeafWise | Spot leaf disease from a photo, offline";
 const description = "Cassava, corn, pepper and tomato. No internet needed.";
+
+type Concern = "none" | "moderate" | "high";
+const concernLabel: Record<Concern, string> = {
+  none: "No disease found",
+  moderate: "Moderate concern",
+  high: "High concern",
+};
+
+// Names and concern levels follow data/disease_info.json, the same guidance the app shows.
+const crops: { crop: string; conditions: { name: string; sign: string; concern: Concern }[] }[] = [
+  {
+    crop: "Cassava",
+    conditions: [
+      { name: "Healthy", sign: "None of the known problems was seen", concern: "none" },
+      { name: "Cassava Mosaic Disease", sign: "Patchy yellow-green mosaic", concern: "high" },
+      { name: "Cassava Green Mottle", sign: "Irregular light and dark mottling", concern: "moderate" },
+      { name: "Cassava Brown Streak Disease", sign: "Yellow along the veins", concern: "high" },
+      { name: "Cassava Bacterial Blight", sign: "Angular, wet-looking spots that turn brown", concern: "high" },
+    ],
+  },
+  {
+    crop: "Corn (maize)",
+    conditions: [
+      { name: "Healthy", sign: "None of the known problems was seen", concern: "none" },
+      { name: "Common Rust", sign: "Raised rusty-orange or brown spots", concern: "moderate" },
+      { name: "Northern Corn Leaf Blight", sign: "Long, cigar-shaped patches", concern: "moderate" },
+      { name: "Gray Leaf Spot", sign: "Rectangular grey or tan patches", concern: "moderate" },
+    ],
+  },
+  {
+    crop: "Pepper",
+    conditions: [
+      { name: "Healthy", sign: "None of the known problems was seen", concern: "none" },
+      { name: "Bacterial Spot", sign: "Small brown or black spots", concern: "moderate" },
+    ],
+  },
+  {
+    crop: "Tomato",
+    conditions: [
+      { name: "Healthy", sign: "None of the known problems was seen", concern: "none" },
+      { name: "Late Blight", sign: "Irregular dark, wet-looking patches", concern: "high" },
+    ],
+  },
+];
+
+const faq = [
+  { q: "Does it need internet?", a: "No. The check runs on the phone, so it works where there is no signal and uses no data." },
+  { q: "Is my photo sent anywhere?", a: "No. LeafWise does not upload your photos and needs no account." },
+  { q: "Is it a diagnosis?", a: "No. It is guidance. When the match is not strong enough, it says “not sure” and shows no guidance." },
+  { q: "Which crops does it check?", a: "Cassava, corn (maize), pepper and tomato. Only those four." },
+  {
+    q: "What if I photograph the wrong plant?",
+    a: "It may refuse the photo. It may also accept a plant it does not know, and be wrong. Banana, spinach and a mixed pepper bed have been accepted in tests. Stick to the four crops.",
+  },
+  {
+    q: "Which phones does it run on?",
+    a: "LeafWise is built for Android phones and iPhones. It is not in Google Play or the App Store yet. There is also a version that runs on a computer, from the source code on GitHub.",
+  },
+  {
+    q: "How accurate is it?",
+    a: "On a test of 3,256 photos, the top answer was right about 83 times out of 100. The right answer was in the top three about 98 times out of 100. That test is not a visit to your farm. Cassava is harder, because some cassava conditions look alike.",
+  },
+];
 ---
 
 <Base title={title} description={description}>
   <Header />
 
   <main id="main">
-    <section class="hero" id="top" style="padding-top:24px">
+    <section class="hero" id="top">
       <div class="wrap hero-grid">
-        <div class="reveal">
-          <h1 class="display">Spot leaf disease from a photo, offline.</h1>
+        <div class="hero-text">
+          <h1 class="h1">Spot leaf disease from a photo, offline.</h1>
           <p class="lead">Cassava, corn, pepper and tomato. No internet needed.</p>
           <Actions />
         </div>
-
-        <div class="field reveal">
-          <svg class="scene" viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-            <circle cx="390" cy="92" r="64" fill="#F2A93B"></circle>
-            <g class="leaf" fill="#2F7D4A">
-              <path d="M120 300 C 60 240, 80 130, 170 96 C 210 170, 190 250, 120 300 Z"></path>
-              <path d="M130 300 L 165 110" stroke="#CFE6CF" stroke-width="3" fill="none" opacity=".7"></path>
-            </g>
-            <g class="leaf" fill="#3FA063">
-              <path d="M250 330 C 210 260, 240 170, 330 150 C 350 230, 320 300, 250 330 Z"></path>
-              <path d="M258 326 L 322 160" stroke="#E6F3E0" stroke-width="3" fill="none" opacity=".6"></path>
-            </g>
-            <g class="leaf" fill="#17523A">
-              <path d="M360 350 C 320 290, 350 210, 440 200 C 452 270, 420 330, 360 350 Z"></path>
-            </g>
-          </svg>
-          <div class="float-card">
-            <div class="check" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#FBF6EA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M5 12.5l4.2 4.2L19 7"></path>
-              </svg>
-            </div>
-            <div>
-              <b>Clear result, on this computer</b>
-              <span>Likely condition, with signs and next steps. Nothing uploaded.</span>
-            </div>
+        <figure class="hero-shot">
+          <div class="screen">
+            <img
+              src="/screenshots/result-clear-top.webp"
+              alt="The LeafWise result screen: a corn leaf photo, Clear result, Gray Leaf Spot, moderate concern, 85% match, with the score bar past the 65% line."
+              width="720"
+              height="1132"
+              decoding="async"
+              fetchpriority="high"
+            />
           </div>
-        </div>
+          <figcaption>A result in the LeafWise app</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="problem" id="problem">
-      <div class="wrap problem-grid">
-        <div>
-          <p class="eyebrow">The problem</p>
-          <h2 class="display">A sick crop needs a fast second opinion.</h2>
+    <section class="section" id="offline">
+      <div class="wrap split">
+        <div class="section-head">
+          <h2 class="h2">A sick crop needs a fast second opinion</h2>
           <p class="lead">Farmers can’t always get a quick, affordable second opinion on a sick crop. Online tools need data and send photos away.</p>
         </div>
-        <div class="split">
-          <div class="bad">
-            <h3>Online tools</h3>
-            <p>Need data to work. Send your photos away from your farm.</p>
-          </div>
-          <div class="good">
-            <h3>LeafWise</h3>
-            <p>The check and the guidance stay on your computer. Nothing is uploaded.</p>
-          </div>
-        </div>
+        <ul class="rows">
+          <li>
+            <Icon name="cloudOff" />
+            <div>
+              <h3 class="h4">Works without internet</h3>
+              <p>The check runs on the phone, in the field, with no signal.</p>
+            </div>
+          </li>
+          <li>
+            <Icon name="smartphone" />
+            <div>
+              <h3 class="h4">Photos stay on the phone</h3>
+              <p>LeafWise does not upload your photos and needs no account.</p>
+            </div>
+          </li>
+          <li>
+            <Icon name="shieldWarning" />
+            <div>
+              <h3 class="h4">Honest about doubt</h3>
+              <p>When the match is weak it says “not sure” instead of guessing.</p>
+            </div>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section id="how">
+    <section class="section" id="how">
       <div class="wrap">
-        <p class="eyebrow">How it works</p>
-        <h2 class="display">Three steps, in plain order.</h2>
+        <div class="section-head">
+          <h2 class="h2">How a check works</h2>
+          <p class="lead">Three steps, all on the phone.</p>
+        </div>
         <ol class="steps">
           <li>
-            <div class="num" aria-hidden="true">1</div>
-            <h3>Take a photo</h3>
-            <p>One leaf, in daylight. Fill the frame and hold still.</p>
+            <div class="screen screen-sm">
+              <img src="/screenshots/home.webp" alt="LeafWise home screen with the four crops and buttons to take a photo or choose one from the gallery." width="720" height="1600" loading="lazy" decoding="async" />
+            </div>
+            <div class="step-text">
+              <span class="step-num" aria-hidden="true">1</span>
+              <div>
+                <h3 class="h3">Take a photo</h3>
+                <p>One leaf, in daylight. Fill the frame and hold still. A photo from the gallery works too.</p>
+              </div>
+            </div>
           </li>
           <li>
-            <div class="num" aria-hidden="true">2</div>
-            <h3>The app checks the photo</h3>
-            <p>Blurry, very dark, washed-out, low-contrast, tiny or not-green-leaf photos are refused before any guess.</p>
+            <div class="screen screen-sm">
+              <img src="/screenshots/preview.webp" alt="LeafWise asking “Use this photo?” with a corn leaf framed by viewfinder corners." width="720" height="1600" loading="lazy" decoding="async" />
+            </div>
+            <div class="step-text">
+              <span class="step-num" aria-hidden="true">2</span>
+              <div>
+                <h3 class="h3">Check the photo</h3>
+                <p>Make sure one leaf is sharp and fills most of the frame, or retake it.</p>
+              </div>
+            </div>
           </li>
           <li>
-            <div class="num" aria-hidden="true">3</div>
-            <h3>You get guidance</h3>
-            <p>A likely condition with signs and next steps, stored on the computer. Or a clear “not sure”.</p>
+            <div class="screen screen-sm">
+              <img src="/screenshots/checking.webp" alt="LeafWise checking the leaf: photo quality passed, now comparing with 13 conditions." width="720" height="1600" loading="lazy" decoding="async" />
+            </div>
+            <div class="step-text">
+              <span class="step-num" aria-hidden="true">3</span>
+              <div>
+                <h3 class="h3">LeafWise checks it</h3>
+                <p>Blurry, dark, washed-out, low-contrast, tiny or not-green-leaf photos are refused before any guess.</p>
+              </div>
+            </div>
           </li>
         </ol>
       </div>
     </section>
 
-    <section class="crops" id="crops">
+    <section class="section" id="crops">
       <div class="wrap">
-        <p class="eyebrow">Crops and conditions</p>
-        <h2 class="display">4 crops. 13 conditions.</h2>
-        <p class="lead">LeafWise checks a cassava, corn (maize), pepper or tomato leaf. Here is what it looks for.</p>
-
-        <div class="crop-grid">
-          <article class="crop-card">
-            <h3>Cassava</h3>
-            <p class="count">5 conditions</p>
-            <ul class="cond-list">
-              <li>
-                <div><strong>Healthy</strong><small>None of the known problems was seen.</small></div>
-                <span class="healthy">Healthy</span>
-              </li>
-              <li>
-                <div><strong>Mosaic Virus</strong><small>Patchy yellow-green mosaic.</small></div>
-                <span class="high">High concern</span>
-              </li>
-              <li>
-                <div><strong>Green Mottle</strong><small>Irregular light and dark mottling.</small></div>
-              </li>
-              <li>
-                <div><strong>Brown Streak</strong><small>Yellow along the veins.</small></div>
-                <span class="high">High concern</span>
-              </li>
-              <li>
-                <div><strong>Bacterial Blight</strong><small>Angular, wet-looking spots that turn brown.</small></div>
-                <span class="high">High concern</span>
-              </li>
+        <div class="crops-top">
+          <div class="section-head">
+            <h2 class="h2">4 crops, 13 conditions</h2>
+            <p class="lead">LeafWise checks a cassava, corn (maize), pepper or tomato leaf. Here is what it looks for.</p>
+            <p class="note">Cassava is the hardest crop. Some cassava conditions look alike. If you are not sure, retake the photo and ask an extension officer.</p>
+          </div>
+          <Viewfinder class="crop-frame">
+            <p class="caption">Crops LeafWise knows</p>
+            <ul class="crop-names">
+              <li>Cassava</li>
+              <li>Corn</li>
+              <li>Pepper</li>
+              <li>Tomato</li>
             </ul>
-          </article>
-
-          <article class="crop-card">
-            <h3>Corn (maize)</h3>
-            <p class="count">4 conditions</p>
-            <ul class="cond-list">
-              <li>
-                <div><strong>Healthy</strong><small>None of the known problems was seen.</small></div>
-                <span class="healthy">Healthy</span>
-              </li>
-              <li>
-                <div><strong>Rust</strong><small>Raised rusty-orange or brown spots.</small></div>
-              </li>
-              <li>
-                <div><strong>Northern Leaf Blight</strong><small>Long, cigar-shaped patches.</small></div>
-              </li>
-              <li>
-                <div><strong>Gray Leaf Spot</strong><small>Rectangular gray or tan patches.</small></div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="crop-card">
-            <h3>Pepper</h3>
-            <p class="count">2 conditions</p>
-            <ul class="cond-list">
-              <li>
-                <div><strong>Healthy</strong><small>None of the known problems was seen.</small></div>
-                <span class="healthy">Healthy</span>
-              </li>
-              <li>
-                <div><strong>Bacterial Spot</strong><small>Small brown or black spots.</small></div>
-              </li>
-            </ul>
-          </article>
-
-          <article class="crop-card">
-            <h3>Tomato</h3>
-            <p class="count">2 conditions</p>
-            <ul class="cond-list">
-              <li>
-                <div><strong>Healthy</strong><small>None of the known problems was seen.</small></div>
-                <span class="healthy">Healthy</span>
-              </li>
-              <li>
-                <div><strong>Late Blight</strong><small>Irregular dark, wet-looking patches.</small></div>
-                <span class="high">High concern</span>
-              </li>
-            </ul>
-          </article>
+          </Viewfinder>
         </div>
-
-        <p class="crop-note">Cassava is the hardest crop. Some cassava conditions look alike. If you are not sure, retake the photo and ask an extension officer.</p>
+        <div class="crop-lists">
+          {
+            crops.map((g) => (
+              <div class="crop-group">
+                <h3 class="h3 crop-title">{g.crop}</h3>
+                <ul class="cond-rows">
+                  {g.conditions.map((c) => (
+                    <li>
+                      <span class="cond-name">{c.name}</span>
+                      <span class="cond-sign">{c.sign}</span>
+                      <span class="concern">
+                        <span class:list={["dot", `dot-${c.concern}`]} aria-hidden="true" />
+                        {concernLabel[c.concern]}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))
+          }
+        </div>
       </div>
     </section>
 
-    <section id="results">
+    <section class="section" id="results">
       <div class="wrap">
-        <p class="eyebrow">Three kinds of result</p>
-        <h2 class="display">You always know where you stand.</h2>
-        <p class="lead">A check ends as a clear answer, a “not sure,” or a request to take the photo again.</p>
+        <div class="section-head">
+          <h2 class="h2">Every check ends one of three ways</h2>
+          <p class="lead">A clear result, a “not sure”, or a request to take the photo again.</p>
+        </div>
 
-        <div class="states">
-          <figure class="state">
-            <img
-              src="/screenshots/accepted.webp"
-              alt="LeafWise screen with a clear result: Tomato, Healthy."
-              width="960"
-              height="675"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="body">
-              <span class="pill pill-ok">Clear result</span>
-              <h3>A clear answer</h3>
-              <p>The app is confident and shows the likely condition, with signs and next steps.</p>
+        <figure class="rails">
+          <div class="rail-row">
+            <div class="rail-label">
+              <p class="status status-clear"><Icon name="checkCircle" />Clear result</p>
+              <p class="rail-name">Corn, Gray Leaf Spot</p>
             </div>
+            <p class="figure">85% match</p>
+            <div class="rail" role="img" aria-label="85% match, past the 65% line">
+              <span class="rail-fill rail-fill-clear" style="width:85%"></span>
+              <span class="rail-mark" style="left:65%"></span>
+            </div>
+          </div>
+          <div class="rail-row">
+            <div class="rail-label">
+              <p class="status status-unsure"><Icon name="questionCircle" />Not sure</p>
+              <p class="rail-name">LeafWise cannot name this leaf</p>
+            </div>
+            <p class="figure">56% match</p>
+            <div class="rail" role="img" aria-label="56% match, short of the 65% line">
+              <span class="rail-fill rail-fill-unsure" style="width:56%"></span>
+              <span class="rail-mark" style="left:65%"></span>
+            </div>
+          </div>
+          <figcaption>
+            <span class="mark-key" aria-hidden="true"></span>
+            A clear result needs a 65% match. Below that line, LeafWise shows no guidance. Both examples are from the app screens below.
+          </figcaption>
+        </figure>
+
+        <div class="outcomes">
+          <figure class="outcome">
+            <div class="screen screen-sm">
+              <img src="/screenshots/result-clear.webp" alt="Clear result for a corn leaf: Gray Leaf Spot, 85% match, with the safety line and buttons to check another leaf or open the crop guide." width="720" height="1600" loading="lazy" decoding="async" />
+            </div>
+            <figcaption>
+              <p class="status status-clear"><Icon name="checkCircle" />Clear result</p>
+              <p>The likely condition, its signs and what to do next.</p>
+            </figcaption>
           </figure>
-
-          <figure class="state">
-            <img
-              src="/screenshots/uncertain.webp"
-              alt="LeafWise screen saying the result is not a diagnosis, because it is not sure."
-              width="960"
-              height="675"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="body">
-              <span class="pill pill-unsure">Not sure</span>
-              <h3>Not a diagnosis</h3>
-              <p>When the best guess is too weak, LeafWise says it is not sure. The ranked guesses are for reference only.</p>
+          <figure class="outcome">
+            <div class="screen screen-sm">
+              <img src="/screenshots/result-not-sure.webp" alt="Not sure: LeafWise cannot name this leaf. The best match was 56%, and a clear result needs 65%, so no guidance is shown." width="720" height="1600" loading="lazy" decoding="async" />
             </div>
+            <figcaption>
+              <p class="status status-unsure"><Icon name="questionCircle" />Not sure</p>
+              <p>No guidance. The closest matches are listed for reference only.</p>
+            </figcaption>
           </figure>
-
-          <figure class="state">
-            <img
-              src="/screenshots/quality-rejected.webp"
-              alt="LeafWise screen refusing a dark, blurry photo, with tips to retake it"
-              width="960"
-              height="675"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="body">
-              <span class="pill pill-no">Photo refused</span>
-              <h3>A bad photo is refused</h3>
-              <p>The app gives the reason and tips to retake the photo. It does not guess.</p>
+          <figure class="outcome">
+            <div class="screen screen-sm">
+              <img src="/screenshots/photo-refused.webp" alt="Photo not usable: retake the photo, because there is too little contrast and it is blurry, with a fix for each." width="720" height="1600" loading="lazy" decoding="async" />
             </div>
+            <figcaption>
+              <p class="status status-refused"><Icon name="closeCircle" />Photo not usable</p>
+              <p>The reason and how to fix it. LeafWise does not guess.</p>
+            </figcaption>
           </figure>
         </div>
 
-        <aside class="guidance" aria-labelledby="gnd">
+        <aside class="safety" aria-label="Guidance, not a diagnosis">
+          <Icon name="shieldWarning" />
           <div>
-            <p class="eyebrow">Important</p>
-            <h2 class="display" id="gnd">Guidance, not a diagnosis.</h2>
-          </div>
-          <div>
-            <p>LeafWise gives guidance. For serious or spreading problems, talk to an extension officer.</p>
-            <p class="more">“Healthy” only means none of the known problems was seen.</p>
+            <p class="safety-title">Guidance, not a diagnosis</p>
+            <p>For serious or spreading problems, talk to an extension officer. “Healthy” only means none of the known problems was seen.</p>
           </div>
         </aside>
       </div>
     </section>
 
-    <section id="tips" style="padding-top:24px">
-      <div class="wrap">
-        <p class="eyebrow">Photo tips</p>
-        <h2 class="display">Get a good photo first time.</h2>
-        <ul class="tips">
-          <li><strong>Use natural daylight.</strong>Avoid heavy shadow and glare.</li>
-          <li><strong>One leaf fills the frame.</strong>Keep it in focus.</li>
-          <li><strong>Hold steady and get close.</strong>Show the detail.</li>
-          <li><strong>Top and underside if you can.</strong>Both sides help.</li>
-          <li><strong>Only cassava, corn, pepper or tomato leaves.</strong>Not fruit, hands, soil or a mixed bed.</li>
+    <section class="section" id="tips">
+      <div class="wrap split">
+        <div class="section-head">
+          <h2 class="h2">For a good photo</h2>
+          <p class="lead">A clear photo gives a clear answer more often.</p>
+        </div>
+        <ul class="rows">
+          <li><Icon name="sun" /><div><h3 class="h4">Use daylight</h3><p>Avoid heavy shadow and glare on the leaf.</p></div></li>
+          <li><Icon name="leaf" /><div><h3 class="h4">One leaf fills the frame</h3><p>Get close and keep it in focus.</p></div></li>
+          <li><Icon name="smartphone" /><div><h3 class="h4">Hold the phone still</h3><p>Wait until it focuses, then take the photo.</p></div></li>
+          <li><Icon name="eye" /><div><h3 class="h4">Top and underside if you can</h3><p>Both sides help.</p></div></li>
+          <li><Icon name="closeCircle" /><div><h3 class="h4">Only the four crops</h3><p>Cassava, corn, pepper or tomato leaves. Not fruit, hands, soil or a mixed bed.</p></div></li>
         </ul>
       </div>
     </section>
 
-    <section class="faq" id="faq">
-      <div class="wrap">
-        <p class="eyebrow">Questions</p>
-        <h2 class="display">Good questions, plain answers.</h2>
-        <div class="faq-list">
-          <details>
-            <summary>Does it need internet?</summary>
-            <p>No. Not for the check.</p>
-          </details>
-          <details>
-            <summary>Is my photo sent anywhere?</summary>
-            <p>No. Photos never leave the computer.</p>
-          </details>
-          <details>
-            <summary>Is it a diagnosis?</summary>
-            <p>No. It is guidance. When it is not confident, it says “not sure”.</p>
-          </details>
-          <details>
-            <summary>Which crops does it check?</summary>
-            <p>Cassava, corn (maize), pepper and tomato. Only those four.</p>
-          </details>
-          <details>
-            <summary>What if I photograph the wrong plant?</summary>
-            <p>
-              It may refuse the photo. It may also accept a plant it does not know, and be wrong. Banana, spinach, and a mixed pepper bed have been accepted. Stick to the four crops.
-            </p>
-          </details>
-          <details>
-            <summary>Does it work on my phone?</summary>
-            <p>LeafWise runs on a computer. You can read this page on your phone. The check itself is on the computer.</p>
-          </details>
-          <details>
-            <summary>How accurate is it?</summary>
-            <p>
-              On a test of 3,256 photos, the top answer was right about 83 times out of 100. The right answer was in the top three about 98 times out of 100. That test is not a visit to your farm. Cassava is harder, because some cassava conditions look alike.
-            </p>
-          </details>
+    <section class="section" id="faq">
+      <div class="wrap split">
+        <div class="section-head">
+          <h2 class="h2">Questions</h2>
+          <p class="lead">Plain answers about how LeafWise works.</p>
+        </div>
+        <div class="accordion">
+          {
+            faq.map((f) => (
+              <details class="accordion-item">
+                <summary class="accordion-trigger">
+                  <span>{f.q}</span>
+                  <Icon name="altArrowDown" class="chev" />
+                </summary>
+                <p class="accordion-content">{f.a}</p>
+              </details>
+            ))
+          }
         </div>
       </div>
     </section>

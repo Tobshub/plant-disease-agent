@@ -1,31 +1,39 @@
 ---
-import { DEMO_VIDEO_URL, DOWNLOAD_URL } from "../site.config";
+import Icon from "./Icon.astro";
+import { APP_STORE_URL, PLAY_STORE_URL } from "../site.config";
 
-const download = DOWNLOAD_URL.trim();
-const demo = DEMO_VIDEO_URL.trim();
+const play = PLAY_STORE_URL.trim();
+const appStore = APP_STORE_URL.trim();
+const live = Boolean(play || appStore);
 ---
 
-<div class="btnrow">
+<div class="actions">
   {
-    download ? (
-      <a class="btn btn-primary" href={download}>
-        Download for computer
-      </a>
+    live ? (
+      <div class="btnrow">
+        {play && (
+          <a class="btn btn-primary" href={play}>
+            Get it on Google Play
+          </a>
+        )}
+        {appStore && (
+          <a class:list={["btn", play ? "btn-outline" : "btn-primary"]} href={appStore}>
+            Download on the App Store
+          </a>
+        )}
+      </div>
     ) : (
-      <button class="btn btn-soon" type="button" disabled>
-        Download for computer <span class="tag">Coming soon</span>
-      </button>
-    )
-  }
-  {
-    demo ? (
-      <a class="btn btn-ghost" href={demo}>
-        Watch demo
-      </a>
-    ) : (
-      <a class="btn btn-ghost" href="/#how">
-        How it works
-      </a>
+      <>
+        <div class="btnrow">
+          <a class="btn btn-primary" href="/#how">
+            See how a check works
+          </a>
+        </div>
+        <p class="availability">
+          <Icon name="smartphone" />
+          <span>For Android and iPhone. Coming to Google Play and the App Store</span>
+        </p>
+      </>
     )
   }
 </div>

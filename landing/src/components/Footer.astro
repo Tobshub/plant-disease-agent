@@ -1,45 +1,50 @@
 ---
 import Logo from "./Logo.astro";
-import { DEMO_VIDEO_URL, DOWNLOAD_URL, LICENSE, LICENSE_URL } from "../site.config";
+import { LICENSE, LICENSE_URL, REPO_URL } from "../site.config";
 
-const download = DOWNLOAD_URL.trim();
-const demo = DEMO_VIDEO_URL.trim();
 const licenseName = LICENSE.trim();
 const licenseHref = LICENSE_URL.trim();
-const launch =
-  download && demo
-    ? "Download and demo are available"
-    : download
-      ? "Demo: coming soon"
-      : demo
-        ? "Download: coming soon"
-        : "Download and demo: coming soon";
 ---
 
-<footer>
+<footer class="site-footer">
   <div class="wrap foot">
-    <div>
+    <div class="foot-brand">
       <a class="brand" href="/#top">
-        <Logo size={28} />
-        LeafWise
+        <Logo />
+        <span>LeafWise</span>
       </a>
-      <p class="tagline">Offline crop leaf disease checker. Guidance, not a diagnosis.</p>
+      <p>Offline leaf checks for cassava, corn, pepper and tomato. Guidance, not a diagnosis.</p>
     </div>
-    <p>
-      <a href="https://github.com/Tobshub/plant-disease-agent">GitHub</a>
-      · {launch}
-      ·
-      {
-        licenseName && licenseHref ? (
-          <a href={licenseHref}>License: {licenseName}</a>
-        ) : licenseName ? (
-          <span>License: {licenseName}</span>
-        ) : licenseHref ? (
-          <a href={licenseHref}>License</a>
-        ) : (
-          <span>License coming soon</span>
-        )
-      }
-    </p>
+    <ul class="foot-rows">
+      <li><span>Source code</span><a href={REPO_URL}>GitHub</a></li>
+      <li>
+        <span>Licence</span>
+        {
+          licenseName && licenseHref ? (
+            <a href={licenseHref}>{licenseName}</a>
+          ) : licenseName ? (
+            <span>{licenseName}</span>
+          ) : licenseHref ? (
+            <a href={licenseHref}>Read the licence</a>
+          ) : (
+            <span>Not chosen yet</span>
+          )
+        }
+      </li>
+      <li>
+        <span>Icons</span>
+        <span>
+          <a href="https://www.figma.com/community/file/1166831539721848736">Solar</a> by 480 Design,
+          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+        </span>
+      </li>
+      <li>
+        <span>Typeface</span>
+        <span>
+          <a href="https://www.brailleinstitute.org/freefont/">Atkinson Hyperlegible Next</a> by the Braille Institute,
+          <a href="https://openfontlicense.org">SIL Open Font License</a>
+        </span>
+      </li>
+    </ul>
   </div>
 </footer>
