@@ -1,7 +1,7 @@
 import type { ConfigContext, ExpoConfig } from 'expo/config';
 
-// Bundle ids are placeholders until the owner confirms them (see README "Before the first store build").
-const BUNDLE_ID = process.env.LEAFWISE_BUNDLE_ID ?? 'com.leafwise.app';
+// App id chosen by the owner on 2026-12-15, based on the EAS org tobshub-ltds-organization.
+const BUNDLE_ID = process.env.LEAFWISE_BUNDLE_ID ?? 'com.tobshubltdsorganization.leafwise';
 
 export default ({ config }: ConfigContext): ExpoConfig => ({
   ...config,
@@ -89,8 +89,8 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   },
   extra: {
     eas: {
-      // Filled in by `eas init` on the owner's Expo account
-      projectId: process.env.EAS_PROJECT_ID,
+      // EAS project @tobshub-ltds-organization/leafwise
+      projectId: process.env.EAS_PROJECT_ID ?? 'a74a2e12-1fb2-461f-a871-05c9d157a3c8',
     },
   },
 });

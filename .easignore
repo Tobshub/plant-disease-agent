@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+.DS_Store
+.ipynb_checkpoints/
+
+dataset/
+checkpoints/
+artifacts/inspection/*
+!artifacts/inspection/.gitkeep
+artifacts/local_benchmark.json
+artifacts/prepared_dataset/
+artifacts/training/
+
+data/runtime/
+
+*.pt
+*.pth
+*.onnx
+!models/*.onnx
+!models/*/*.onnx
+
+# EAS reads each .gitignore separately, so the negation in mobile/.gitignore does not
+# override *.onnx above. Keep the bundled on-device model in the upload.
+!mobile/assets/model/leafwise.onnx
