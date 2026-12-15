@@ -1,0 +1,47 @@
+{
+  "id_to_label": {
+    "0": "cassava___healthy",
+    "1": "cassava___mosaic_virus",
+    "2": "cassava___green_mottle",
+    "3": "cassava___brown_streak",
+    "4": "cassava___bacterial_blight",
+    "5": "corn___healthy",
+    "6": "corn___rust",
+    "7": "corn___northern_leaf_blight",
+    "8": "corn___gray_leaf_spot",
+    "9": "pepper___healthy",
+    "10": "pepper___bacterial_spot",
+    "11": "tomato___healthy",
+    "12": "tomato___late_blight"
+  },
+  "label_to_id": {
+    "cassava___healthy": 0,
+    "cassava___mosaic_virus": 1,
+    "cassava___green_mottle": 2,
+    "cassava___brown_streak": 3,
+    "cassava___bacterial_blight": 4,
+    "corn___healthy": 5,
+    "corn___rust": 6,
+    "corn___northern_leaf_blight": 7,
+    "corn___gray_leaf_spot": 8,
+    "pepper___healthy": 9,
+    "pepper___bacterial_spot": 10,
+    "tomato___healthy": 11,
+    "tomato___late_blight": 12
+  },
+  "classes": [
+    "cassava___healthy",
+    "cassava___mosaic_virus",
+    "cassava___green_mottle",
+    "cassava___brown_streak",
+    "cassava___bacterial_blight",
+    "corn___healthy",
+    "corn___rust",
+    "corn___northern_leaf_blight",
+    "corn___gray_leaf_spot",
+    "pepper___healthy",
+    "pepper___bacterial_spot",
+    "tomato___healthy",
+    "tomato___late_blight"
+  ]
+}

@@ -1,0 +1,6 @@
+# Python tools for mobile/scripts (model export and golden fixtures)
+numpy
+pillow
+onnx>=1.16
+onnxruntime>=1.18
+onnxconverter-common>=1.14

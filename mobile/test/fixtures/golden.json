@@ -1,0 +1,2414 @@
+{
+ "generated_by": "mobile/scripts/make_golden.py",
+ "classes": [
+  "cassava___healthy",
+  "cassava___mosaic_virus",
+  "cassava___green_mottle",
+  "cassava___brown_streak",
+  "cassava___bacterial_blight",
+  "corn___healthy",
+  "corn___rust",
+  "corn___northern_leaf_blight",
+  "corn___gray_leaf_spot",
+  "pepper___healthy",
+  "pepper___bacterial_spot",
+  "tomato___healthy",
+  "tomato___late_blight"
+ ],
+ "thresholds": {
+  "minimum_confidence": 0.65,
+  "minimum_margin": 0.15
+ },
+ "images": [
+  {
+   "file": "original__cassava_brown_streak.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 171.0,
+    "height": 256.0,
+    "mean_brightness": 124.41851806640625,
+    "std_brightness": 55.850990295410156,
+    "dark_pixel_ratio": 0.0006396198830409356,
+    "bright_pixel_ratio": 0.16319444444444445,
+    "blur_variance": 647.2239379882812,
+    "green_leaf_fraction": 0.4629934210526316
+   },
+   "logits": [
+    0.9694201946258545,
+    1.3166680335998535,
+    -0.832539975643158,
+    -0.5703946352005005,
+    2.741711139678955,
+    -4.676422119140625,
+    -0.8088142275810242,
+    1.2168571949005127,
+    -0.0641777515411377,
+    -4.143553256988525,
+    -4.164651393890381,
+    -4.988340377807617,
+    -1.9587461948394775
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "cassava___bacterial_blight",
+     "confidence": 0.5574486255645752
+    },
+    {
+     "label": "cassava___mosaic_virus",
+     "confidence": 0.13406533002853394
+    },
+    {
+     "label": "corn___northern_leaf_blight",
+     "confidence": 0.12133026868104935
+    }
+   ]
+  },
+  {
+   "file": "original__cassava_healthy.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 256.0,
+    "height": 192.0,
+    "mean_brightness": 118.8023910522461,
+    "std_brightness": 31.602237701416016,
+    "dark_pixel_ratio": 0.00518798828125,
+    "bright_pixel_ratio": 0.006917317708333333,
+    "blur_variance": 209.7694091796875,
+    "green_leaf_fraction": 0.6758219401041666
+   },
+   "logits": [
+    3.6018974781036377,
+    -3.7574071884155273,
+    -0.6668808460235596,
+    3.1604275703430176,
+    -1.1227327585220337,
+    -8.50585651397705,
+    -5.981602191925049,
+    -7.745816707611084,
+    -4.736965179443359,
+    -1.072372555732727,
+    -1.3265845775604248,
+    -0.4150409698486328,
+    -1.5683619976043701
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "cassava___healthy",
+     "confidence": 0.5857592821121216
+    },
+    {
+     "label": "cassava___brown_streak",
+     "confidence": 0.3766961693763733
+    },
+    {
+     "label": "tomato___healthy",
+     "confidence": 0.01054836343973875
+    }
+   ]
+  },
+  {
+   "file": "original__cassava_mosaic.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 222.0,
+    "height": 256.0,
+    "mean_brightness": 121.20616912841797,
+    "std_brightness": 28.01484489440918,
+    "dark_pixel_ratio": 1.759572072072072e-05,
+    "bright_pixel_ratio": 0.014076576576576577,
+    "blur_variance": 946.0711059570312,
+    "green_leaf_fraction": 0.09030123873873874
+   },
+   "logits": [
+    4.4043426513671875,
+    4.025871753692627,
+    -2.9328696727752686,
+    3.6448159217834473,
+    -0.9502968788146973,
+    -16.829492568969727,
+    -14.271675109863281,
+    -11.29977798461914,
+    -9.710573196411133,
+    -8.260010719299316,
+    -7.054187774658203,
+    -2.053222179412842,
+    -2.7300121784210205
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "cassava___healthy",
+     "confidence": 0.4628444314002991
+    },
+    {
+     "label": "cassava___mosaic_virus",
+     "confidence": 0.31700578331947327
+    },
+    {
+     "label": "cassava___brown_streak",
+     "confidence": 0.2165592610836029
+    }
+   ]
+  },
+  {
+   "file": "original__corn_gray_leaf_spot.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 256.0,
+    "height": 184.0,
+    "mean_brightness": 94.91096496582031,
+    "std_brightness": 55.754608154296875,
+    "dark_pixel_ratio": 0.26218580163043476,
+    "bright_pixel_ratio": 0.0019318953804347825,
+    "blur_variance": 720.1237182617188,
+    "green_leaf_fraction": 0.2957710597826087
+   },
+   "logits": [
+    -8.61012077331543,
+    -6.999955177307129,
+    -6.224811553955078,
+    -6.340362548828125,
+    -6.901261806488037,
+    -8.542386054992676,
+    5.622076988220215,
+    2.8313112258911133,
+    7.418787479400635,
+    -9.025172233581543,
+    -7.199184894561768,
+    -6.860588073730469,
+    -2.1184935569763184
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "corn___gray_leaf_spot",
+     "confidence": 0.8502686023712158
+    },
+    {
+     "label": "corn___rust",
+     "confidence": 0.1410115659236908
+    },
+    {
+     "label": "corn___northern_leaf_blight",
+     "confidence": 0.008654470555484295
+    }
+   ]
+  },
+  {
+   "file": "original__corn_healthy.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 256.0,
+    "height": 192.0,
+    "mean_brightness": 165.1505584716797,
+    "std_brightness": 30.7645206451416,
+    "dark_pixel_ratio": 0.0,
+    "bright_pixel_ratio": 0.04052734375,
+    "blur_variance": 78.57564544677734,
+    "green_leaf_fraction": 0.9834391276041666
+   },
+   "logits": [
+    -2.0014734268188477,
+    -11.291559219360352,
+    -7.076852321624756,
+    -3.260343313217163,
+    -4.777922630310059,
+    11.586653709411621,
+    2.111839771270752,
+    -2.6821305751800537,
+    -7.431877136230469,
+    -3.6323471069335938,
+    -5.968522071838379,
+    -7.374800682067871,
+    -5.657503604888916
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "corn___healthy",
+     "confidence": 0.9999206066131592
+    },
+    {
+     "label": "corn___rust",
+     "confidence": 7.675493543501943e-05
+    },
+    {
+     "label": "cassava___healthy",
+     "confidence": 1.2552113730635028e-06
+    }
+   ]
+  },
+  {
+   "file": "original__corn_northern_leaf_blight.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 256.0,
+    "height": 192.0,
+    "mean_brightness": 105.19073486328125,
+    "std_brightness": 60.34800720214844,
+    "dark_pixel_ratio": 0.15598551432291666,
+    "bright_pixel_ratio": 0.043375651041666664,
+    "blur_variance": 2995.197998046875,
+    "green_leaf_fraction": 0.4794514973958333
+   },
+   "logits": [
+    -3.249904155731201,
+    -9.054082870483398,
+    -4.139233112335205,
+    -3.317188262939453,
+    -3.591186285018921,
+    -1.2753609418869019,
+    1.259010672569275,
+    6.257781028747559,
+    -1.5780775547027588,
+    -6.338271141052246,
+    -7.154925346374512,
+    -2.4063916206359863,
+    -3.2087135314941406
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "corn___northern_leaf_blight",
+     "confidence": 0.9919072389602661
+    },
+    {
+     "label": "corn___rust",
+     "confidence": 0.006691642105579376
+    },
+    {
+     "label": "corn___healthy",
+     "confidence": 0.0005307243554852903
+    }
+   ]
+  },
+  {
+   "file": "original__corn_rust.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 192.0,
+    "height": 256.0,
+    "mean_brightness": 106.86600494384766,
+    "std_brightness": 46.71337890625,
+    "dark_pixel_ratio": 0.058736165364583336,
+    "bright_pixel_ratio": 0.0062255859375,
+    "blur_variance": 472.1352844238281,
+    "green_leaf_fraction": 0.56304931640625
+   },
+   "logits": [
+    -3.657562017440796,
+    -10.082246780395508,
+    -2.683443784713745,
+    -3.9531302452087402,
+    -5.1740875244140625,
+    -8.839591979980469,
+    10.802226066589355,
+    -1.5273054838180542,
+    -2.7926061153411865,
+    -5.504514694213867,
+    -6.58548641204834,
+    -4.767302513122559,
+    -1.3638523817062378
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "corn___rust",
+     "confidence": 0.9999865293502808
+    },
+    {
+     "label": "tomato___late_blight",
+     "confidence": 5.203952696319902e-06
+    },
+    {
+     "label": "corn___northern_leaf_blight",
+     "confidence": 4.4192297536937986e-06
+    }
+   ]
+  },
+  {
+   "file": "original__ood_banana.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 170.0,
+    "height": 256.0,
+    "mean_brightness": 141.84307861328125,
+    "std_brightness": 58.91565704345703,
+    "dark_pixel_ratio": 0.059880514705882355,
+    "bright_pixel_ratio": 0.04774816176470588,
+    "blur_variance": 115.3480224609375,
+    "green_leaf_fraction": 0.8639016544117647
+   },
+   "logits": [
+    -0.5790532827377319,
+    -9.553817749023438,
+    -11.725471496582031,
+    -5.136789321899414,
+    -7.877158164978027,
+    12.045693397521973,
+    -3.5098679065704346,
+    -3.8988890647888184,
+    -10.91195011138916,
+    3.9982545375823975,
+    -6.292291641235352,
+    -5.0586347579956055,
+    -1.8210848569869995
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "corn___healthy",
+     "confidence": 0.9996756315231323
+    },
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.0003198165213689208
+    },
+    {
+     "label": "cassava___healthy",
+     "confidence": 3.288527295808308e-06
+    }
+   ]
+  },
+  {
+   "file": "original__ood_chair.png",
+   "accepted": false,
+   "reasons": [
+    "not_a_leaf"
+   ],
+   "metrics": {
+    "width": 170.0,
+    "height": 256.0,
+    "mean_brightness": 176.7937469482422,
+    "std_brightness": 72.06149291992188,
+    "dark_pixel_ratio": 0.030170036764705883,
+    "bright_pixel_ratio": 0.4248621323529412,
+    "blur_variance": 281.0318603515625,
+    "green_leaf_fraction": 0.0
+   }
+  },
+  {
+   "file": "original__ood_face.png",
+   "accepted": false,
+   "reasons": [
+    "not_a_leaf"
+   ],
+   "metrics": {
+    "width": 192.0,
+    "height": 256.0,
+    "mean_brightness": 100.54715728759766,
+    "std_brightness": 63.904850006103516,
+    "dark_pixel_ratio": 0.22255452473958334,
+    "bright_pixel_ratio": 0.045796712239583336,
+    "blur_variance": 970.1552124023438,
+    "green_leaf_fraction": 0.0
+   }
+  },
+  {
+   "file": "original__ood_hand.png",
+   "accepted": false,
+   "reasons": [
+    "not_a_leaf"
+   ],
+   "metrics": {
+    "width": 192.0,
+    "height": 256.0,
+    "mean_brightness": 146.02227783203125,
+    "std_brightness": 56.56247329711914,
+    "dark_pixel_ratio": 0.022420247395833332,
+    "bright_pixel_ratio": 0.12040201822916667,
+    "blur_variance": 231.0772705078125,
+    "green_leaf_fraction": 0.0
+   }
+  },
+  {
+   "file": "original__ood_mixed.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 192.0,
+    "height": 256.0,
+    "mean_brightness": 117.7042236328125,
+    "std_brightness": 55.00551986694336,
+    "dark_pixel_ratio": 0.05072021484375,
+    "bright_pixel_ratio": 0.031819661458333336,
+    "blur_variance": 2806.708984375,
+    "green_leaf_fraction": 0.8916015625
+   },
+   "logits": [
+    -2.9457569122314453,
+    1.7436450719833374,
+    -3.360483169555664,
+    -4.129803657531738,
+    -3.537026882171631,
+    -2.771432876586914,
+    -4.851924896240234,
+    -7.899956226348877,
+    -7.726672172546387,
+    1.0220377445220947,
+    4.223884582519531,
+    3.5032529830932617,
+    3.2321975231170654
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "pepper___bacterial_spot",
+     "confidence": 0.5038322806358337
+    },
+    {
+     "label": "tomato___healthy",
+     "confidence": 0.245086669921875
+    },
+    {
+     "label": "tomato___late_blight",
+     "confidence": 0.18689674139022827
+    }
+   ]
+  },
+  {
+   "file": "original__ood_paper.png",
+   "accepted": false,
+   "reasons": [
+    "not_a_leaf"
+   ],
+   "metrics": {
+    "width": 202.0,
+    "height": 256.0,
+    "mean_brightness": 201.4782257080078,
+    "std_brightness": 33.41316604614258,
+    "dark_pixel_ratio": 0.006284808168316832,
+    "bright_pixel_ratio": 0.39093440594059403,
+    "blur_variance": 2088.025390625,
+    "green_leaf_fraction": 0.0
+   }
+  },
+  {
+   "file": "original__ood_rose.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 256.0,
+    "height": 192.0,
+    "mean_brightness": 110.54451751708984,
+    "std_brightness": 42.31232833862305,
+    "dark_pixel_ratio": 0.017293294270833332,
+    "bright_pixel_ratio": 0.005228678385416667,
+    "blur_variance": 402.34228515625,
+    "green_leaf_fraction": 0.4856160481770833
+   },
+   "logits": [
+    -0.5751094222068787,
+    -3.485062599182129,
+    -3.194577693939209,
+    -0.7480695843696594,
+    -5.708213806152344,
+    -11.242364883422852,
+    -7.1508378982543945,
+    -11.638763427734375,
+    -9.236856460571289,
+    1.3143877983093262,
+    2.182889461517334,
+    2.7113494873046875,
+    0.4493279457092285
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "tomato___healthy",
+     "confidence": 0.4963090121746063
+    },
+    {
+     "label": "pepper___bacterial_spot",
+     "confidence": 0.29258018732070923
+    },
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.12276071310043335
+    }
+   ]
+  },
+  {
+   "file": "original__ood_soil.png",
+   "accepted": false,
+   "reasons": [
+    "not_a_leaf"
+   ],
+   "metrics": {
+    "width": 193.0,
+    "height": 256.0,
+    "mean_brightness": 127.9722900390625,
+    "std_brightness": 27.71721076965332,
+    "dark_pixel_ratio": 0.0006071891191709844,
+    "bright_pixel_ratio": 0.006314766839378238,
+    "blur_variance": 2978.71240234375,
+    "green_leaf_fraction": 0.017244170984455957
+   }
+  },
+  {
+   "file": "original__ood_spinach.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 256.0,
+    "height": 189.0,
+    "mean_brightness": 131.12623596191406,
+    "std_brightness": 44.68685531616211,
+    "dark_pixel_ratio": 0.037140376984126984,
+    "bright_pixel_ratio": 0.008308531746031746,
+    "blur_variance": 997.7567749023438,
+    "green_leaf_fraction": 0.7073412698412699
+   },
+   "logits": [
+    -4.842782974243164,
+    -8.977459907531738,
+    -8.678887367248535,
+    -6.899991989135742,
+    -9.216438293457031,
+    -3.234482765197754,
+    -9.317628860473633,
+    -9.358522415161133,
+    -5.471925735473633,
+    12.52633285522461,
+    10.707137107849121,
+    6.79915714263916,
+    2.0664615631103516
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.8580442070960999
+    },
+    {
+     "label": "pepper___bacterial_spot",
+     "confidence": 0.1391371190547943
+    },
+    {
+     "label": "tomato___healthy",
+     "confidence": 0.0027940156869590282
+    }
+   ]
+  },
+  {
+   "file": "original__pepper_bacterial_spot.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 192.0,
+    "height": 256.0,
+    "mean_brightness": 87.1160888671875,
+    "std_brightness": 63.172279357910156,
+    "dark_pixel_ratio": 0.20273844401041666,
+    "bright_pixel_ratio": 0.08542887369791667,
+    "blur_variance": 418.0402526855469,
+    "green_leaf_fraction": 0.5773722330729166
+   },
+   "logits": [
+    -2.7487106323242188,
+    -7.406960487365723,
+    1.993100881576538,
+    -4.819778919219971,
+    -1.7113921642303467,
+    -16.687711715698242,
+    -3.7629189491271973,
+    -7.693742752075195,
+    -5.135859966278076,
+    -2.4915008544921875,
+    7.901638984680176,
+    -10.644957542419434,
+    0.6087104678153992
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "pepper___bacterial_spot",
+     "confidence": 0.9964806437492371
+    },
+    {
+     "label": "cassava___green_mottle",
+     "confidence": 0.0027065963950008154
+    },
+    {
+     "label": "tomato___late_blight",
+     "confidence": 0.0006779382238164544
+    }
+   ]
+  },
+  {
+   "file": "original__pepper_healthy.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 256.0,
+    "height": 170.0,
+    "mean_brightness": 99.24834442138672,
+    "std_brightness": 36.44371032714844,
+    "dark_pixel_ratio": 0.17826286764705881,
+    "bright_pixel_ratio": 0.0,
+    "blur_variance": 264.47271728515625,
+    "green_leaf_fraction": 0.8079733455882353
+   },
+   "logits": [
+    -5.2742180824279785,
+    -8.28765869140625,
+    -6.776123523712158,
+    -0.09357142448425293,
+    -8.008825302124023,
+    0.03875055909156799,
+    -5.939502239227295,
+    -11.419246673583984,
+    -12.806961059570312,
+    10.15590763092041,
+    0.8895790576934814,
+    -1.5929609537124634,
+    -0.4502800703048706
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.9997966885566711
+    },
+    {
+     "label": "pepper___bacterial_spot",
+     "confidence": 9.453578240936622e-05
+    },
+    {
+     "label": "corn___healthy",
+     "confidence": 4.037255348521285e-05
+    }
+   ]
+  },
+  {
+   "file": "original__tomato_early_blight.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 256.0,
+    "height": 172.0,
+    "mean_brightness": 74.68506622314453,
+    "std_brightness": 33.73953628540039,
+    "dark_pixel_ratio": 0.09906431686046512,
+    "bright_pixel_ratio": 0.004133357558139535,
+    "blur_variance": 358.37957763671875,
+    "green_leaf_fraction": 0.9469476744186046
+   },
+   "logits": [
+    -3.4693808555603027,
+    -8.382080078125,
+    -5.292733192443848,
+    -5.2760701179504395,
+    -4.6206278800964355,
+    -8.068403244018555,
+    -3.7885241508483887,
+    -4.012744903564453,
+    -1.9736380577087402,
+    -3.660968065261841,
+    -0.14648330211639404,
+    1.3725335597991943,
+    4.290303707122803
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "tomato___late_blight",
+     "confidence": 0.9350953698158264
+    },
+    {
+     "label": "tomato___healthy",
+     "confidence": 0.05054572597146034
+    },
+    {
+     "label": "pepper___bacterial_spot",
+     "confidence": 0.011065823957324028
+    }
+   ]
+  },
+  {
+   "file": "original__tomato_healthy.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 256.0,
+    "height": 172.0,
+    "mean_brightness": 113.2679214477539,
+    "std_brightness": 49.958709716796875,
+    "dark_pixel_ratio": 0.08468840843023256,
+    "bright_pixel_ratio": 0.0,
+    "blur_variance": 654.429443359375,
+    "green_leaf_fraction": 0.9557367369186046
+   },
+   "logits": [
+    -6.202052593231201,
+    -5.57831335067749,
+    -4.897572994232178,
+    -9.8258056640625,
+    -11.110773086547852,
+    -1.8856512308120728,
+    -5.078315258026123,
+    -6.30084228515625,
+    -6.494496822357178,
+    1.4056921005249023,
+    1.9428422451019287,
+    11.38952350616455,
+    5.028244495391846
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "tomato___healthy",
+     "confidence": 0.9981492757797241
+    },
+    {
+     "label": "tomato___late_blight",
+     "confidence": 0.0017239596927538514
+    },
+    {
+     "label": "pepper___bacterial_spot",
+     "confidence": 7.880505290813744e-05
+    }
+   ]
+  },
+  {
+   "file": "original__tomato_late_blight_fruit.png",
+   "accepted": false,
+   "reasons": [
+    "not_a_leaf"
+   ],
+   "metrics": {
+    "width": 256.0,
+    "height": 129.0,
+    "mean_brightness": 103.96047973632812,
+    "std_brightness": 33.20073699951172,
+    "dark_pixel_ratio": 0.018653100775193797,
+    "bright_pixel_ratio": 0.0,
+    "blur_variance": 461.1589050292969,
+    "green_leaf_fraction": 0.0005450581395348837
+   }
+  },
+  {
+   "file": "degraded__cassava_brown_streak__dark_0.18.png",
+   "accepted": false,
+   "reasons": [
+    "too_dark",
+    "low_contrast",
+    "too_blurry",
+    "not_a_leaf"
+   ],
+   "metrics": {
+    "width": 342.0,
+    "height": 512.0,
+    "mean_brightness": 22.386524200439453,
+    "std_brightness": 10.340277671813965,
+    "dark_pixel_ratio": 0.8361430921052632,
+    "bright_pixel_ratio": 0.0,
+    "blur_variance": 28.007001876831055,
+    "green_leaf_fraction": 0.0
+   }
+  },
+  {
+   "file": "degraded__cassava_brown_streak__dark_0.45.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 342.0,
+    "height": 512.0,
+    "mean_brightness": 55.923484802246094,
+    "std_brightness": 25.657697677612305,
+    "dark_pixel_ratio": 0.265413697002924,
+    "bright_pixel_ratio": 0.0,
+    "blur_variance": 151.00106811523438,
+    "green_leaf_fraction": 0.2995476973684211
+   },
+   "logits": [
+    1.81360924243927,
+    1.288654088973999,
+    0.2989693582057953,
+    -0.04040631651878357,
+    3.6896204948425293,
+    -5.480690956115723,
+    -3.494631767272949,
+    0.5392139554023743,
+    -0.7105023860931396,
+    -4.630825042724609,
+    -3.839306592941284,
+    -5.712063789367676,
+    -2.296778678894043
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "cassava___bacterial_blight",
+     "confidence": 0.7348302602767944
+    },
+    {
+     "label": "cassava___healthy",
+     "confidence": 0.11257597804069519
+    },
+    {
+     "label": "cassava___mosaic_virus",
+     "confidence": 0.06659790873527527
+    }
+   ]
+  },
+  {
+   "file": "degraded__cassava_brown_streak__gauss_r16.png",
+   "accepted": false,
+   "reasons": [
+    "too_blurry"
+   ],
+   "metrics": {
+    "width": 342.0,
+    "height": 512.0,
+    "mean_brightness": 124.31461334228516,
+    "std_brightness": 51.48299789428711,
+    "dark_pixel_ratio": 0.0,
+    "bright_pixel_ratio": 0.13897455226608188,
+    "blur_variance": 1.240485668182373,
+    "green_leaf_fraction": 0.4924730445906433
+   }
+  },
+  {
+   "file": "degraded__cassava_brown_streak__gauss_r3.png",
+   "accepted": false,
+   "reasons": [
+    "too_blurry"
+   ],
+   "metrics": {
+    "width": 342.0,
+    "height": 512.0,
+    "mean_brightness": 124.29324340820312,
+    "std_brightness": 54.29435729980469,
+    "dark_pixel_ratio": 0.0,
+    "bright_pixel_ratio": 0.15741502192982457,
+    "blur_variance": 4.797354698181152,
+    "green_leaf_fraction": 0.47177106176900585
+   }
+  },
+  {
+   "file": "degraded__cassava_brown_streak__gauss_r8.png",
+   "accepted": false,
+   "reasons": [
+    "too_blurry"
+   ],
+   "metrics": {
+    "width": 342.0,
+    "height": 512.0,
+    "mean_brightness": 124.28547668457031,
+    "std_brightness": 52.96521759033203,
+    "dark_pixel_ratio": 0.0,
+    "bright_pixel_ratio": 0.14869449013157895,
+    "blur_variance": 1.9983552694320679,
+    "green_leaf_fraction": 0.48020033808479534
+   }
+  },
+  {
+   "file": "degraded__cassava_brown_streak__low_contrast.png",
+   "accepted": false,
+   "reasons": [
+    "low_contrast",
+    "too_blurry"
+   ],
+   "metrics": {
+    "width": 342.0,
+    "height": 512.0,
+    "mean_brightness": 124.24440002441406,
+    "std_brightness": 6.725188732147217,
+    "dark_pixel_ratio": 0.0,
+    "bright_pixel_ratio": 0.0,
+    "blur_variance": 9.542271614074707,
+    "green_leaf_fraction": 0.7395433570906432
+   }
+  },
+  {
+   "file": "degraded__cassava_brown_streak__motion_15.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 342.0,
+    "height": 512.0,
+    "mean_brightness": 124.28691864013672,
+    "std_brightness": 54.671077728271484,
+    "dark_pixel_ratio": 2.2843567251461987e-05,
+    "bright_pixel_ratio": 0.1583344755116959,
+    "blur_variance": 90.7219467163086,
+    "green_leaf_fraction": 0.47423245614035087
+   },
+   "logits": [
+    -3.1054646968841553,
+    -5.6841936111450195,
+    -4.726914882659912,
+    -1.8641505241394043,
+    -2.418950080871582,
+    1.287734031677246,
+    -0.5510945916175842,
+    4.019455432891846,
+    5.764704704284668,
+    -5.351212978363037,
+    -7.802119255065918,
+    -3.2134299278259277,
+    -4.950563907623291
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "corn___gray_leaf_spot",
+     "confidence": 0.8411238193511963
+    },
+    {
+     "label": "corn___northern_leaf_blight",
+     "confidence": 0.14686144888401031
+    },
+    {
+     "label": "corn___healthy",
+     "confidence": 0.00956172589212656
+    }
+   ]
+  },
+  {
+   "file": "degraded__cassava_brown_streak__motion_35.png",
+   "accepted": false,
+   "reasons": [
+    "too_blurry"
+   ],
+   "metrics": {
+    "width": 342.0,
+    "height": 512.0,
+    "mean_brightness": 124.29214477539062,
+    "std_brightness": 53.82761001586914,
+    "dark_pixel_ratio": 0.0,
+    "bright_pixel_ratio": 0.15291483918128654,
+    "blur_variance": 37.279720306396484,
+    "green_leaf_fraction": 0.4798234192251462
+   }
+  },
+  {
+   "file": "degraded__cassava_brown_streak__over_2.4.png",
+   "accepted": false,
+   "reasons": [
+    "too_bright"
+   ],
+   "metrics": {
+    "width": 342.0,
+    "height": 512.0,
+    "mean_brightness": 223.17530822753906,
+    "std_brightness": 35.239585876464844,
+    "dark_pixel_ratio": 0.00014277229532163742,
+    "bright_pixel_ratio": 0.6904182657163743,
+    "blur_variance": 3516.5,
+    "green_leaf_fraction": 0.3998937774122807
+   }
+  },
+  {
+   "file": "degraded__cassava_brown_streak__tiny_40.png",
+   "accepted": false,
+   "reasons": [
+    "too_small"
+   ],
+   "metrics": {
+    "width": 40.0,
+    "height": 40.0,
+    "mean_brightness": 124.2143783569336,
+    "std_brightness": 54.046932220458984,
+    "dark_pixel_ratio": 0.0,
+    "bright_pixel_ratio": 0.153125,
+    "blur_variance": 1102.4412841796875,
+    "green_leaf_fraction": 0.505625
+   }
+  },
+  {
+   "file": "synthetic__blurry.png",
+   "accepted": false,
+   "reasons": [
+    "too_blurry",
+    "not_a_leaf"
+   ],
+   "metrics": {
+    "width": 240.0,
+    "height": 240.0,
+    "mean_brightness": 129.50416564941406,
+    "std_brightness": 40.583248138427734,
+    "dark_pixel_ratio": 0.0,
+    "bright_pixel_ratio": 0.0,
+    "blur_variance": 0.824999988079071,
+    "green_leaf_fraction": 0.0
+   }
+  },
+  {
+   "file": "synthetic__bright.png",
+   "accepted": false,
+   "reasons": [
+    "too_bright",
+    "low_contrast",
+    "too_blurry",
+    "not_a_leaf"
+   ],
+   "metrics": {
+    "width": 240.0,
+    "height": 240.0,
+    "mean_brightness": 250.0,
+    "std_brightness": 0.0,
+    "dark_pixel_ratio": 0.0,
+    "bright_pixel_ratio": 1.0,
+    "blur_variance": 0.0,
+    "green_leaf_fraction": 0.0
+   }
+  },
+  {
+   "file": "synthetic__clear.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 240.0,
+    "height": 240.0,
+    "mean_brightness": 129.2869110107422,
+    "std_brightness": 19.371456146240234,
+    "dark_pixel_ratio": 0.0,
+    "bright_pixel_ratio": 0.0,
+    "blur_variance": 7444.0078125,
+    "green_leaf_fraction": 0.2566145833333333
+   },
+   "logits": [
+    -2.4964687824249268,
+    -4.229291915893555,
+    -5.242410659790039,
+    -2.936494827270508,
+    -2.658508777618408,
+    1.0111379623413086,
+    -0.6806157231330872,
+    0.965879499912262,
+    -0.6450783014297485,
+    -0.5620741844177246,
+    -1.6333801746368408,
+    7.5430402755737305,
+    1.1735126972198486
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "tomato___healthy",
+     "confidence": 0.9943996071815491
+    },
+    {
+     "label": "tomato___late_blight",
+     "confidence": 0.0017033745534718037
+    },
+    {
+     "label": "corn___healthy",
+     "confidence": 0.0014480776153504848
+    }
+   ]
+  },
+  {
+   "file": "synthetic__dark.png",
+   "accepted": false,
+   "reasons": [
+    "too_dark",
+    "low_contrast",
+    "too_blurry",
+    "not_a_leaf"
+   ],
+   "metrics": {
+    "width": 240.0,
+    "height": 240.0,
+    "mean_brightness": 4.0,
+    "std_brightness": 0.0,
+    "dark_pixel_ratio": 1.0,
+    "bright_pixel_ratio": 0.0,
+    "blur_variance": 0.0,
+    "green_leaf_fraction": 0.0
+   }
+  },
+  {
+   "file": "synthetic__tiny.png",
+   "accepted": false,
+   "reasons": [
+    "too_small"
+   ],
+   "metrics": {
+    "width": 24.0,
+    "height": 24.0,
+    "mean_brightness": 129.15798950195312,
+    "std_brightness": 19.21156883239746,
+    "dark_pixel_ratio": 0.0,
+    "bright_pixel_ratio": 0.0,
+    "blur_variance": 6924.982421875,
+    "green_leaf_fraction": 0.2534722222222222
+   }
+  },
+  {
+   "file": "synthetic__uncertain_split.png",
+   "accepted": true,
+   "reasons": [],
+   "metrics": {
+    "width": 240.0,
+    "height": 240.0,
+    "mean_brightness": 110.0,
+    "std_brightness": 42.0,
+    "dark_pixel_ratio": 0.0,
+    "bright_pixel_ratio": 0.0,
+    "blur_variance": 58.79999923706055,
+    "green_leaf_fraction": 0.5
+   },
+   "logits": [
+    -1.8295605182647705,
+    -1.518639326095581,
+    -7.009359836578369,
+    -1.8559049367904663,
+    -0.5182313323020935,
+    3.0698041915893555,
+    -2.52622652053833,
+    -5.9784932136535645,
+    -3.783827066421509,
+    2.897325038909912,
+    -3.0561208724975586,
+    2.26168155670166,
+    2.58811616897583
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "corn___healthy",
+     "confidence": 0.3373076021671295
+    },
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.2838699221611023
+    },
+    {
+     "label": "tomato___late_blight",
+     "confidence": 0.20836833119392395
+    }
+   ]
+  }
+ ],
+ "logit_cases": [
+  {
+   "name": "confident",
+   "logits": [
+    0.0,
+    0.0,
+    0.0,
+    9.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "cassava___brown_streak",
+     "confidence": 0.9985215067863464
+    },
+    {
+     "label": "tomato___healthy",
+     "confidence": 0.00012322733527980745
+    },
+    {
+     "label": "pepper___bacterial_spot",
+     "confidence": 0.00012322733527980745
+    }
+   ],
+   "margin": 0.9983982794510666,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "two_close",
+   "logits": [
+    0.0,
+    5.0,
+    4.800000190734863,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "cassava___mosaic_virus",
+     "confidence": 0.5283043384552002
+    },
+    {
+     "label": "cassava___green_mottle",
+     "confidence": 0.43253910541534424
+    },
+    {
+     "label": "pepper___bacterial_spot",
+     "confidence": 0.003559686476364732
+    }
+   ],
+   "margin": 0.09576523303985596,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "flat",
+   "logits": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "tomato___late_blight",
+     "confidence": 0.07692307978868484
+    },
+    {
+     "label": "tomato___healthy",
+     "confidence": 0.07692307978868484
+    },
+    {
+     "label": "pepper___bacterial_spot",
+     "confidence": 0.07692307978868484
+    }
+   ],
+   "margin": 0.0,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_0",
+   "logits": [
+    0.0025313689839094877,
+    0.6147487163543701,
+    -0.5641118288040161,
+    -1.8326305150985718,
+    -0.9356065988540649,
+    -2.0405776500701904,
+    0.12376152724027634,
+    2.7578508853912354,
+    -1.0128463506698608,
+    -1.2767927646636963,
+    1.0079808235168457,
+    0.7343903183937073,
+    0.2169179767370224
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "corn___northern_leaf_blight",
+     "confidence": 0.5689783096313477
+    },
+    {
+     "label": "pepper___bacterial_spot",
+     "confidence": 0.09888645261526108
+    },
+    {
+     "label": "tomato___healthy",
+     "confidence": 0.07521732896566391
+    }
+   ],
+   "margin": 0.4700918570160866,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_1",
+   "logits": [
+    -0.108526811003685,
+    2.5796353816986084,
+    -4.987153053283691,
+    -1.6977944374084473,
+    -7.053702354431152,
+    -4.784297466278076,
+    -6.832997798919678,
+    -0.8722085952758789,
+    -4.70233678817749,
+    1.0064144134521484,
+    0.5815601944923401,
+    -0.6935300827026367,
+    -9.337397575378418
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "cassava___mosaic_virus",
+     "confidence": 0.6682605147361755
+    },
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.1385812908411026
+    },
+    {
+     "label": "pepper___bacterial_spot",
+     "confidence": 0.0906134694814682
+    }
+   ],
+   "margin": 0.5296792238950729,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_2",
+   "logits": [
+    -0.11078914999961853,
+    0.2588280737400055,
+    -3.4952399730682373,
+    -1.0913164615631104,
+    -2.2351996898651123,
+    -1.8476009368896484,
+    2.4233765602111816,
+    -1.844625473022461,
+    -0.07428828626871109,
+    2.0201833248138428,
+    -1.3330997228622437,
+    -0.2551571726799011,
+    0.25232967734336853
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "corn___rust",
+     "confidence": 0.4503325819969177
+    },
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.3009045720100403
+    },
+    {
+     "label": "cassava___mosaic_virus",
+     "confidence": 0.05169897526502609
+    }
+   ],
+   "margin": 0.14942800998687744,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_3",
+   "logits": [
+    -4.11273717880249,
+    0.2556167244911194,
+    4.561819553375244,
+    -5.1940484046936035,
+    2.8851053714752197,
+    0.4006933569908142,
+    -2.153533697128296,
+    6.715764999389648,
+    2.5590455532073975,
+    -4.026232719421387,
+    0.250164657831192,
+    1.936052680015564,
+    -0.6337761878967285
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "corn___northern_leaf_blight",
+     "confidence": 0.85650235414505
+    },
+    {
+     "label": "cassava___green_mottle",
+     "confidence": 0.09937609732151031
+    },
+    {
+     "label": "cassava___bacterial_blight",
+     "confidence": 0.018582073971629143
+    }
+   ],
+   "margin": 0.7571262568235397,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_4",
+   "logits": [
+    -0.1896527260541916,
+    1.9024416208267212,
+    4.101484298706055,
+    -1.9264334440231323,
+    0.579184353351593,
+    -1.3209724426269531,
+    0.3628649115562439,
+    -3.3849029541015625,
+    -1.6516920328140259,
+    -0.5593896508216858,
+    2.5625357627868652,
+    3.2652318477630615,
+    -3.773613452911377
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "cassava___green_mottle",
+     "confidence": 0.5416374802589417
+    },
+    {
+     "label": "tomato___healthy",
+     "confidence": 0.2347085326910019
+    },
+    {
+     "label": "pepper___bacterial_spot",
+     "confidence": 0.11623899638652802
+    }
+   ],
+   "margin": 0.30692894756793976,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_5",
+   "logits": [
+    2.3250997066497803,
+    -7.161153316497803,
+    -1.6647247076034546,
+    -0.34966859221458435,
+    4.5179619789123535,
+    2.4778549671173096,
+    -1.176070213317871,
+    -1.324735164642334,
+    -0.8992521166801453,
+    5.475868225097656,
+    -1.5384068489074707,
+    -1.0914877653121948,
+    1.267275333404541
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.6660329699516296
+    },
+    {
+     "label": "cassava___bacterial_blight",
+     "confidence": 0.2555537819862366
+    },
+    {
+     "label": "corn___healthy",
+     "confidence": 0.03322577103972435
+    }
+   ],
+   "margin": 0.41047918796539307,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_6",
+   "logits": [
+    -0.11959883570671082,
+    -0.6753764748573303,
+    -0.006984613835811615,
+    -0.2689104974269867,
+    0.7069370150566101,
+    0.3959192633628845,
+    -0.014636486768722534,
+    0.40518996119499207,
+    -0.20603777468204498,
+    0.6378263831138611,
+    -0.0032733541447669268,
+    0.35366156697273254,
+    -0.7825731039047241
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "cassava___bacterial_blight",
+     "confidence": 0.13760222494602203
+    },
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.1284136027097702
+    },
+    {
+     "label": "corn___northern_leaf_blight",
+     "confidence": 0.10176030546426773
+    }
+   ],
+   "margin": 0.009188622236251831,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_7",
+   "logits": [
+    -1.736685872077942,
+    -2.0937795639038086,
+    -0.3132208287715912,
+    -0.9257717132568359,
+    0.16876405477523804,
+    2.3092215061187744,
+    -0.8556085824966431,
+    -0.6418619751930237,
+    0.2113027274608612,
+    0.507171630859375,
+    -0.18147209286689758,
+    -0.21184423565864563,
+    0.7226362824440002
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "corn___healthy",
+     "confidence": 0.4976741373538971
+    },
+    {
+     "label": "tomato___late_blight",
+     "confidence": 0.10183564573526382
+    },
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.08209653198719025
+    }
+   ],
+   "margin": 0.39583849161863327,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_8",
+   "logits": [
+    -1.235060691833496,
+    -0.09460774064064026,
+    0.042161572724580765,
+    -1.2599235773086548,
+    0.31046199798583984,
+    -1.0251070261001587,
+    1.16144859790802,
+    0.23029744625091553,
+    0.10670553147792816,
+    -0.7061748504638672,
+    -0.14171786606311798,
+    -2.3869552612304688,
+    -1.3518328666687012
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "corn___rust",
+     "confidence": 0.27710554003715515
+    },
+    {
+     "label": "cassava___bacterial_blight",
+     "confidence": 0.11832226067781448
+    },
+    {
+     "label": "corn___northern_leaf_blight",
+     "confidence": 0.10920723527669907
+    }
+   ],
+   "margin": 0.15878327935934067,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_9",
+   "logits": [
+    -6.597889423370361,
+    2.624220609664917,
+    -5.412350654602051,
+    2.345651626586914,
+    -2.6207752227783203,
+    2.41462779045105,
+    0.40590763092041016,
+    -4.763705730438232,
+    3.8719687461853027,
+    4.468839645385742,
+    -0.20397454500198364,
+    -0.8490543961524963,
+    -0.4955374002456665
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.5010299682617188
+    },
+    {
+     "label": "corn___gray_leaf_spot",
+     "confidence": 0.2758328318595886
+    },
+    {
+     "label": "cassava___mosaic_virus",
+     "confidence": 0.07920559495687485
+    }
+   ],
+   "margin": 0.22519713640213013,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_10",
+   "logits": [
+    2.970224380493164,
+    -1.4678047895431519,
+    -0.13840237259864807,
+    -2.14481782913208,
+    -1.6926997900009155,
+    -3.454556941986084,
+    3.398710250854492,
+    -0.41660311818122864,
+    2.6115407943725586,
+    0.03602541610598564,
+    -1.8774433135986328,
+    -0.8832516074180603,
+    -1.5146842002868652
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "corn___rust",
+     "confidence": 0.446929395198822
+    },
+    {
+     "label": "cassava___healthy",
+     "confidence": 0.29117217659950256
+    },
+    {
+     "label": "corn___gray_leaf_spot",
+     "confidence": 0.2034115195274353
+    }
+   ],
+   "margin": 0.15575721859931946,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_11",
+   "logits": [
+    5.631573677062988,
+    -1.4503042697906494,
+    -1.1591157913208008,
+    -5.327816009521484,
+    -3.1182401180267334,
+    6.392482280731201,
+    -2.5941338539123535,
+    -4.073785781860352,
+    1.3036744594573975,
+    5.438724040985107,
+    -5.61940860748291,
+    -0.8058801889419556,
+    -2.442711114883423
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "corn___healthy",
+     "confidence": 0.5374175906181335
+    },
+    {
+     "label": "cassava___healthy",
+     "confidence": 0.251103937625885
+    },
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.2070617824792862
+    }
+   ],
+   "margin": 0.28631365299224854,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_12",
+   "logits": [
+    1.713529109954834,
+    -0.05466100946068764,
+    0.16657127439975739,
+    -1.7540627717971802,
+    1.0603586435317993,
+    -1.2574065923690796,
+    -0.3331880569458008,
+    -2.583981513977051,
+    -2.8354220390319824,
+    3.1138787269592285,
+    -1.182347297668457,
+    0.6800715923309326,
+    -0.07878457754850388
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.5988571047782898
+    },
+    {
+     "label": "cassava___healthy",
+     "confidence": 0.14762471616268158
+    },
+    {
+     "label": "cassava___bacterial_blight",
+     "confidence": 0.07682289183139801
+    }
+   ],
+   "margin": 0.4512323886156082,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_13",
+   "logits": [
+    -0.806131899356842,
+    0.9999383687973022,
+    -0.47906258702278137,
+    -0.24034041166305542,
+    0.035265516489744186,
+    1.8671135902404785,
+    1.079967975616455,
+    0.6071849465370178,
+    -0.8943853974342346,
+    -2.193178415298462,
+    1.5068999528884888,
+    1.5337474346160889,
+    -0.22330361604690552
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "corn___healthy",
+     "confidence": 0.23677091300487518
+    },
+    {
+     "label": "tomato___healthy",
+     "confidence": 0.1696482002735138
+    },
+    {
+     "label": "pepper___bacterial_spot",
+     "confidence": 0.16515417397022247
+    }
+   ],
+   "margin": 0.06712271273136139,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_14",
+   "logits": [
+    1.2604763507843018,
+    1.3407098054885864,
+    1.4862018823623657,
+    -0.7349163889884949,
+    2.4436683654785156,
+    -2.0107686519622803,
+    1.389968991279602,
+    0.7967180013656616,
+    1.409157395362854,
+    3.0308613777160645,
+    2.3944270610809326,
+    -1.8471832275390625,
+    -2.723846197128296
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.31327828764915466
+    },
+    {
+     "label": "cassava___bacterial_blight",
+     "confidence": 0.174146831035614
+    },
+    {
+     "label": "pepper___bacterial_spot",
+     "confidence": 0.16577932238578796
+    }
+   ],
+   "margin": 0.13913145661354065,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_15",
+   "logits": [
+    -0.8494231700897217,
+    -0.01038157194852829,
+    0.7027342319488525,
+    -1.3756279945373535,
+    -1.7657579183578491,
+    0.2169969379901886,
+    0.03714476898312569,
+    -0.20570272207260132,
+    0.03224819898605347,
+    -0.720130980014801,
+    -1.266582727432251,
+    -0.1394667625427246,
+    -0.8131840229034424
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "cassava___green_mottle",
+     "confidence": 0.20054054260253906
+    },
+    {
+     "label": "corn___healthy",
+     "confidence": 0.12338124215602875
+    },
+    {
+     "label": "corn___rust",
+     "confidence": 0.10307192802429199
+    }
+   ],
+   "margin": 0.07715930044651031,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_16",
+   "logits": [
+    1.925034761428833,
+    -0.23373326659202576,
+    1.547579288482666,
+    -3.766063690185547,
+    -2.505108594894409,
+    -3.8031728267669678,
+    -3.3752822875976562,
+    0.7438819408416748,
+    -2.980640172958374,
+    1.3554787635803223,
+    1.2933882474899292,
+    7.709414958953857,
+    -5.302091598510742
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "tomato___healthy",
+     "confidence": 0.9901431798934937
+    },
+    {
+     "label": "cassava___healthy",
+     "confidence": 0.003044904675334692
+    },
+    {
+     "label": "cassava___green_mottle",
+     "confidence": 0.0020875975023955107
+    }
+   ],
+   "margin": 0.987098275218159,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_17",
+   "logits": [
+    -0.12223461270332336,
+    -0.01916367933154106,
+    -1.9804176092147827,
+    -0.628594160079956,
+    1.0151580572128296,
+    -0.11265997588634491,
+    0.1107148826122284,
+    -0.39709967374801636,
+    1.5770655870437622,
+    -0.029330100864171982,
+    -3.0056216716766357,
+    -0.9453251361846924,
+    -2.6892454624176025
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "corn___gray_leaf_spot",
+     "confidence": 0.3385663628578186
+    },
+    {
+     "label": "cassava___bacterial_blight",
+     "confidence": 0.19302362203598022
+    },
+    {
+     "label": "corn___rust",
+     "confidence": 0.07812962681055069
+    }
+   ],
+   "margin": 0.14554274082183838,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_18",
+   "logits": [
+    -0.9891756772994995,
+    -0.7646145224571228,
+    1.9234668016433716,
+    0.06796363741159439,
+    -1.6912271976470947,
+    -1.356823205947876,
+    1.6307456493377686,
+    0.2273535579442978,
+    0.06923194974660873,
+    -0.07711087912321091,
+    0.05538681149482727,
+    1.1616809368133545,
+    0.7969982028007507
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "cassava___green_mottle",
+     "confidence": 0.2848886549472809
+    },
+    {
+     "label": "corn___rust",
+     "confidence": 0.21259251236915588
+    },
+    {
+     "label": "tomato___healthy",
+     "confidence": 0.132995143532753
+    }
+   ],
+   "margin": 0.072296142578125,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "random_19",
+   "logits": [
+    -1.874623417854309,
+    0.9187511205673218,
+    -1.2299784421920776,
+    1.9662584066390991,
+    -2.2847962379455566,
+    -0.24738262593746185,
+    -0.013226996175944805,
+    -2.381136178970337,
+    3.09535551071167,
+    2.625175714492798,
+    -0.8333218693733215,
+    1.3872188329696655,
+    0.6806947588920593
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "corn___gray_leaf_spot",
+     "confidence": 0.4063588082790375
+    },
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.2539295256137848
+    },
+    {
+     "label": "cassava___brown_streak",
+     "confidence": 0.13138599693775177
+    }
+   ],
+   "margin": 0.15242928266525269,
+   "thresholds": {
+    "minimum_confidence": 0.65,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "low_bar_random_0",
+   "logits": [
+    0.7495770454406738,
+    -0.18363609910011292,
+    0.24911467730998993,
+    -3.223670721054077,
+    -0.8063017725944519,
+    -0.5336251258850098,
+    3.556610345840454,
+    1.0011215209960938,
+    -0.016629217192530632,
+    4.577036380767822,
+    -1.6621581315994263,
+    -1.1657761335372925,
+    -5.438532829284668
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.6857288479804993
+    },
+    {
+     "label": "corn___rust",
+     "confidence": 0.2471650093793869
+    },
+    {
+     "label": "corn___northern_leaf_blight",
+     "confidence": 0.019193418323993683
+    }
+   ],
+   "margin": 0.43856383860111237,
+   "thresholds": {
+    "minimum_confidence": 0.3,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "low_bar_random_1",
+   "logits": [
+    2.592742919921875,
+    2.4650745391845703,
+    1.7984272241592407,
+    0.2961499094963074,
+    0.579372227191925,
+    -0.6775550842285156,
+    -0.5474082827568054,
+    0.1460028737783432,
+    4.064765453338623,
+    1.4940448999404907,
+    -0.15717825293540955,
+    -1.5577768087387085,
+    -1.7072824239730835
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "corn___gray_leaf_spot",
+     "confidence": 0.5796327590942383
+    },
+    {
+     "label": "cassava___healthy",
+     "confidence": 0.13300307095050812
+    },
+    {
+     "label": "cassava___mosaic_virus",
+     "confidence": 0.1170620247721672
+    }
+   ],
+   "margin": 0.44662968814373016,
+   "thresholds": {
+    "minimum_confidence": 0.3,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "low_bar_random_2",
+   "logits": [
+    1.3430490493774414,
+    0.1790526658296585,
+    -0.9176058173179626,
+    -2.939708948135376,
+    -0.17722637951374054,
+    2.3157589435577393,
+    -1.0404776334762573,
+    -0.6023398041725159,
+    -0.5858839750289917,
+    0.29049596190452576,
+    -4.222509384155273,
+    -0.6239578723907471,
+    -2.2647006511688232
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "corn___healthy",
+     "confidence": 0.5092222690582275
+    },
+    {
+     "label": "cassava___healthy",
+     "confidence": 0.19251510500907898
+    },
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.06719652563333511
+    }
+   ],
+   "margin": 0.31670716404914856,
+   "thresholds": {
+    "minimum_confidence": 0.3,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "low_bar_random_3",
+   "logits": [
+    -0.8207774758338928,
+    0.6146221160888672,
+    1.6237037181854248,
+    -0.3340165913105011,
+    -0.6407488584518433,
+    0.20389768481254578,
+    -0.0021611510310322046,
+    -1.0583173036575317,
+    0.4909329414367676,
+    2.1467597484588623,
+    -0.27491939067840576,
+    -0.21608681976795197,
+    -1.1129745244979858
+   ],
+   "status": "ambiguous",
+   "predictions": [
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.3678934872150421
+    },
+    {
+     "label": "cassava___green_mottle",
+     "confidence": 0.21805283427238464
+    },
+    {
+     "label": "cassava___mosaic_virus",
+     "confidence": 0.07949195057153702
+    }
+   ],
+   "margin": 0.14984065294265747,
+   "thresholds": {
+    "minimum_confidence": 0.3,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "low_bar_random_4",
+   "logits": [
+    -1.5540657043457031,
+    -1.379531979560852,
+    1.594807505607605,
+    -1.12843656539917,
+    1.3476605415344238,
+    1.8997575044631958,
+    0.3231900930404663,
+    0.6896736025810242,
+    2.4330265522003174,
+    -0.24517618119716644,
+    -0.7390437126159668,
+    -1.6864876747131348,
+    0.05197817087173462
+   ],
+   "status": "ambiguous",
+   "predictions": [
+    {
+     "label": "corn___gray_leaf_spot",
+     "confidence": 0.339964359998703
+    },
+    {
+     "label": "corn___healthy",
+     "confidence": 0.19945165514945984
+    },
+    {
+     "label": "cassava___green_mottle",
+     "confidence": 0.14702782034873962
+    }
+   ],
+   "margin": 0.14051270484924316,
+   "thresholds": {
+    "minimum_confidence": 0.3,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "low_bar_random_5",
+   "logits": [
+    2.6358885765075684,
+    -2.5878067016601562,
+    -2.349609136581421,
+    -1.3848953247070312,
+    0.8028238415718079,
+    -0.5639647841453552,
+    0.5890781879425049,
+    0.8151059746742249,
+    -0.8206936717033386,
+    -0.11035279184579849,
+    0.5674834251403809,
+    -0.2306542694568634,
+    1.3831088542938232
+   ],
+   "status": "accepted",
+   "predictions": [
+    {
+     "label": "cassava___healthy",
+     "confidence": 0.4792492985725403
+    },
+    {
+     "label": "tomato___late_blight",
+     "confidence": 0.13692606985569
+    },
+    {
+     "label": "corn___northern_leaf_blight",
+     "confidence": 0.0775899812579155
+    }
+   ],
+   "margin": 0.3423232287168503,
+   "thresholds": {
+    "minimum_confidence": 0.3,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "low_bar_random_6",
+   "logits": [
+    1.3023090362548828,
+    0.12278037518262863,
+    -3.7093756198883057,
+    0.8534859418869019,
+    -4.282594203948975,
+    -3.0998036861419678,
+    1.8801630735397339,
+    1.5536813735961914,
+    -0.3298582136631012,
+    -3.7619378566741943,
+    -0.8169479370117188,
+    -1.4931899309158325,
+    1.401017427444458
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "corn___rust",
+     "confidence": 0.27320927381515503
+    },
+    {
+     "label": "corn___northern_leaf_blight",
+     "confidence": 0.1971088945865631
+    },
+    {
+     "label": "tomato___late_blight",
+     "confidence": 0.16920186579227448
+    }
+   ],
+   "margin": 0.07610037922859192,
+   "thresholds": {
+    "minimum_confidence": 0.3,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "low_bar_random_7",
+   "logits": [
+    0.5451571345329285,
+    -1.958447813987732,
+    -2.9416544437408447,
+    -0.1409677267074585,
+    -0.4442901313304901,
+    -2.8938252925872803,
+    0.29240652918815613,
+    -2.892303228378296,
+    2.79478120803833,
+    2.6704940795898438,
+    2.726034164428711,
+    -1.191312551498413,
+    1.2930158376693726
+   ],
+   "status": "uncertain",
+   "predictions": [
+    {
+     "label": "corn___gray_leaf_spot",
+     "confidence": 0.297952264547348
+    },
+    {
+     "label": "pepper___bacterial_spot",
+     "confidence": 0.27815717458724976
+    },
+    {
+     "label": "pepper___healthy",
+     "confidence": 0.26312947273254395
+    }
+   ],
+   "margin": 0.019795089960098267,
+   "thresholds": {
+    "minimum_confidence": 0.3,
+    "minimum_margin": 0.15
+   }
+  },
+  {
+   "name": "low_bar_two_close",
+   "logits": [
+    0.0,
+    5.0,
+    4.800000190734863,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "status": "ambiguous",
+   "predictions": [
+    {
+     "label": "cassava___mosaic_virus",
+     "confidence": 0.5283043384552002
+    },
+    {
+     "label": "cassava___green_mottle",
+     "confidence": 0.43253910541534424
+    },
+    {
+     "label": "pepper___bacterial_spot",
+     "confidence": 0.003559686476364732
+    }
+   ],
+   "margin": 0.09576523303985596,
+   "thresholds": {
+    "minimum_confidence": 0.3,
+    "minimum_margin": 0.15
+   }
+  }
+ ]
+}

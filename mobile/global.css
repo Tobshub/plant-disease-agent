@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* LeafWise field palette. See DESIGN.md for the reasoning. */
+@layer base {
+  :root {
+    --background: 0 0% 100%;          /* #FFFFFF  paper white, best contrast in sun */
+    --foreground: 150 14% 7%;         /* #0F1411  ink */
+    --card: 0 0% 100%;
+    --card-foreground: 150 14% 7%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 14% 7%;
+    --primary: 146 52% 24%;           /* #1D5C38  LeafWise green, from the logo */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 140 10% 95%;         /* #F1F4F2  raised surface */
+    --secondary-foreground: 150 14% 7%;
+    --muted: 140 10% 95%;
+    --muted-foreground: 150 5% 30%;   /* #494F4B  7.9:1 on white */
+    --accent: 140 10% 95%;
+    --accent-foreground: 150 14% 7%;
+    --destructive: 4 76% 40%;         /* #B42318 */
+    --destructive-foreground: 0 0% 100%;
+    --border: 150 6% 82%;             /* #CDD2CF  visible in sun, not decorative */
+    --input: 150 6% 82%;
+    --ring: 146 52% 24%;
+    --radius: 0.75rem;
+    --caution: 37 100% 26%;           /* #855400  close call ink, 6.7:1 on white */
+    --caution-soft: 43 100% 92%;      /* #FFF2D6 */
+    --clear-soft: 140 40% 93%;        /* #E5F4EA */
+    --refused-soft: 4 80% 95%;        /* #FDECEB */
+  }
+}
