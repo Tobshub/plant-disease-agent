@@ -1,5 +1,7 @@
 /**
- * Regenerates the favicon PNGs, the Open Graph image and the WebP app screens.
+ * Regenerates the favicon PNGs, the phone app icons, the Open Graph image and the WebP app screens.
+ * The mark itself is public/favicon.svg (copied into src/assets/logo.svg, Logo.astro and
+ * mobile/src/components/logo.tsx). Change it there first, then run this.
  * Run from landing/: npm run render-brand
  *
  * The app screens come from the phone app's own screenshots in mobile/docs/screenshots/.
@@ -14,6 +16,9 @@ import sharp from "sharp";
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const repo = resolve(root, "..");
 const logo = readFileSync(resolve(root, "public/favicon.svg"));
+const appImages = resolve(repo, "mobile/assets/images");
+// The same mark in one flat colour, for the white-on-green app icons and the og image.
+const markIn = (colour) => Buffer.from(logo.toString().replaceAll("#1D5C38", colour));
 const paper = "#FFFFFF";
 const ink = "#0F1411";
 const grey = "#494F4B";
@@ -28,15 +33,30 @@ await sharp({ create: { width: 180, height: 180, channels: 4, background: paper 
   .png()
   .toFile(resolve(root, "public/apple-touch-icon.png"));
 
-const mark = "M16 1.5C10.4 6.8 4.5 12 4.5 19.5c0 6.2 4.8 10 9.7 10.6L14 32h4l-.2-1.9c4.9-.6 9.7-4.4 9.7-10.6C27.5 12 21.6 6.8 16 1.5zM8 12.2h16v2.6H8zm4.2 6.2 3.6 3.6 6.4-7.2 2.4 2.1-8.8 10-6-6z";
+// Phone app icons. Sizes are the mark's SVG box; the visible mark is about 80% of that.
+// icon.png: white mark on the brand green, for the store and home screen (the OS rounds the corners).
+const flat = async (svgBuf, box, canvas, background) => {
+  const m = await sharp(svgBuf, { density: 384 }).resize(box, box).png().toBuffer();
+  const offset = Math.round((canvas - box) / 2);
+  return sharp({ create: { width: canvas, height: canvas, channels: 4, background } })
+    .composite([{ input: m, left: offset, top: offset }]);
+};
+const clear = { r: 0, g: 0, b: 0, alpha: 0 };
+await (await flat(markIn("#FFFFFF"), 720, 1024, green)).removeAlpha().png().toFile(resolve(appImages, "icon.png"));
+// Android adaptive icon: the 108dp canvas keeps only a 66dp circle safe, so the mark's corners must stay inside a 676px circle of the 1024px canvas (they sit about 300px from the centre).
+await (await flat(markIn("#FFFFFF"), 540, 1024, clear)).png().toFile(resolve(appImages, "adaptive-icon.png"));
+await (await flat(markIn("#FFFFFF"), 540, 1024, clear)).png().toFile(resolve(appImages, "adaptive-icon-mono.png"));
+await (await flat(logo, 400, 512, clear)).png().toFile(resolve(appImages, "splash-icon.png"));
+await sharp(logo, { density: 384 }).resize(48, 48).png().toFile(resolve(appImages, "favicon.png"));
+
 const font = "'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', sans-serif";
 // Viewfinder corners, the LeafWise signature, around the crop line.
 const corner = (x, y, dx, dy) => `<path d="M${x} ${y + dy * 36}V${y}H${x + dx * 36}" fill="none" stroke="${ink}" stroke-width="6"/>`;
 const og = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <rect width="1200" height="630" fill="${paper}"/>
-  <g transform="translate(96, 84) scale(1.75)" fill="${green}"><path fill-rule="evenodd" d="${mark}"/></g>
-  <text x="160" y="128" font-family="${font}" font-size="40" font-weight="600" fill="${ink}">LeafWise</text>
+  <g transform="translate(90, 78) scale(2)">${logo.toString().replace(/<svg[^>]*>/, "").replace("</svg>", "")}</g>
+  <text x="166" y="128" font-family="${font}" font-size="40" font-weight="600" fill="${ink}">LeafWise</text>
   <text x="96" y="268" font-family="${font}" font-size="76" font-weight="500" fill="${ink}">Spot leaf disease from</text>
   <text x="96" y="356" font-family="${font}" font-size="76" font-weight="500" fill="${ink}">a photo, offline.</text>
   ${corner(96, 420, 1, 1)}${corner(1104, 420, -1, 1)}${corner(96, 548, 1, -1)}${corner(1104, 548, -1, -1)}

@@ -29,7 +29,7 @@ Verdict: heavy slop, so the full process was used. The owner asked for the redes
 - **Character.** Plain-spoken, sturdy, honest about doubt.
 - **World.** Field work under hard sun: a camera held over a leaf, printed field sheets, seed-sack labels. Bright light means maximum contrast, big type and big targets.
 - **Moments.** (1) The farmer's own leaf photo, shown large on preview, checking and results. (2) The score rail on results: the match strength drawn as a thick bar against a black marker at the 65% line the app uses to decide, so "clear" and "not sure" can be seen, not just read.
-- **Signature.** Camera viewfinder corner marks. They frame the leaf photo, and on Home they frame the list of crops the app knows (what belongs in the viewfinder). They are used nowhere else.
+- **Signature.** Camera viewfinder corner marks. They frame the leaf photo, and on Home they frame the list of crops the app knows (what belongs in the viewfinder). They are used nowhere else in the UI; the logo is the same corners around a leaf.
 
 ### Checked against the generic default
 
