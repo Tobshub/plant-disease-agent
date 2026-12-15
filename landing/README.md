@@ -1,6 +1,6 @@
 # LeafWise landing page
 
-Static page for the offline plant-leaf check. **LeafWise** is the name on this page. The Python package and the repository stay **Plant Disease Agent**.
+Static page for LeafWise, the offline leaf check for farmers and extension workers.
 
 The layout follows the Claude Design export: Fraunces and Inter, forest / cream / mango, and the leaf illustration in the hero. It is hand-written Astro and CSS. The export’s React runtime is not shipped.
 

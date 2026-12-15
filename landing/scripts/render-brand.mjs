@@ -34,8 +34,8 @@ const og = `<?xml version="1.0" encoding="UTF-8"?>
   </g>
   <text x="500" y="200" font-family="Fraunces, Georgia, serif" font-size="72" font-weight="800" fill="${forest}">LeafWise</text>
   <rect x="500" y="228" width="84" height="8" fill="#F2A93B"/>
-  <text x="500" y="310" font-family="Fraunces, Georgia, serif" font-size="40" font-weight="800" fill="${ink}">Works offline.</text>
-  <text x="500" y="368" font-family="Fraunces, Georgia, serif" font-size="40" font-weight="800" fill="${leaf}">Photos stay on your device.</text>
+  <text x="500" y="310" font-family="Fraunces, Georgia, serif" font-size="36" font-weight="800" fill="${ink}">A second opinion</text>
+  <text x="500" y="362" font-family="Fraunces, Georgia, serif" font-size="36" font-weight="800" fill="${leaf}">on a sick leaf. Offline.</text>
   <text x="500" y="470" font-family="Inter, sans-serif" font-size="26" fill="#34433A">Cassava, corn, pepper, and tomato</text>
   <text x="500" y="522" font-family="Inter, sans-serif" font-size="24" fill="#4A5A50">Guidance, not a diagnosis.</text>
 </svg>`;

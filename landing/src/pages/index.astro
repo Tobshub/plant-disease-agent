@@ -4,10 +4,9 @@ import Footer from "../components/Footer.astro";
 import Header from "../components/Header.astro";
 import Base from "../layouts/Base.astro";
 
-const title = "LeafWise: offline crop leaf disease checker";
+const title = "LeafWise — A second opinion on a sick leaf, offline";
 const description =
-  "Check a cassava, corn (maize), pepper or tomato leaf without internet. Photos stay on your device. Guidance, not a diagnosis.";
-const repo = "https://github.com/Tobshub/plant-disease-agent";
+  "Photos stay on your computer. LeafWise checks cassava, corn, pepper, and tomato, and it says when it is not sure.";
 ---
 
 <Base title={title} description={description}>
@@ -17,28 +16,17 @@ const repo = "https://github.com/Tobshub/plant-disease-agent";
     <section class="hero" id="top" style="padding-top:24px">
       <div class="wrap hero-grid">
         <div class="reveal">
-          <span class="offline-pill"><span class="dot" aria-hidden="true"></span>Works offline</span>
-          <h1 class="display" style="margin-top:22px">Works offline. <em>Photos stay on your device.</em></h1>
+          <h1 class="display">A second opinion on a sick leaf. <em>Offline.</em></h1>
           <p class="lead">
-            Check a cassava, corn (maize), pepper or tomato leaf without internet. When LeafWise is not sure, it says so. It does not invent a diagnosis.
+            Photos stay on your computer. LeafWise checks cassava, corn, pepper, and tomato, and it says when it is not sure.
           </p>
           <Actions />
-          <p style="margin-top:18px">
-            <a class="btn btn-ghost" href={repo} style="min-height:44px;padding:10px 18px">View on GitHub</a>
-          </p>
-          <p class="crops-line">Cassava · Corn (maize) · Pepper · Tomato</p>
         </div>
 
         <div class="field reveal">
           <svg class="scene" viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-            <defs>
-              <filter id="grain">
-                <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"></feTurbulence>
-                <feColorMatrix values="0 0 0 0 1  0 0 0 0 .96  0 0 0 0 .85  0 0 0 .07 0"></feColorMatrix>
-              </filter>
-            </defs>
             <circle cx="390" cy="92" r="64" fill="#F2A93B"></circle>
-            <g class="leaf" fill="#2F7D4A" opacity=".9">
+            <g class="leaf" fill="#2F7D4A">
               <path d="M120 300 C 60 240, 80 130, 170 96 C 210 170, 190 250, 120 300 Z"></path>
               <path d="M130 300 L 165 110" stroke="#CFE6CF" stroke-width="3" fill="none" opacity=".7"></path>
             </g>
@@ -49,10 +37,6 @@ const repo = "https://github.com/Tobshub/plant-disease-agent";
             <g class="leaf" fill="#17523A">
               <path d="M360 350 C 320 290, 350 210, 440 200 C 452 270, 420 330, 360 350 Z"></path>
             </g>
-            <g class="leaf" fill="#B7D9A6" opacity=".85">
-              <path d="M40 170 C 30 120, 60 70, 110 60 C 118 110, 96 150, 40 170 Z"></path>
-            </g>
-            <rect width="500" height="400" filter="url(#grain)" fill="#fff"></rect>
           </svg>
           <div class="float-card">
             <div class="check" aria-hidden="true">
@@ -83,7 +67,7 @@ const repo = "https://github.com/Tobshub/plant-disease-agent";
           </div>
           <div class="good">
             <h3>LeafWise</h3>
-            <p>Keeps the model, the crop list and the guidance on your computer. Nothing is uploaded.</p>
+            <p>The check and the guidance stay on your computer. Nothing is uploaded.</p>
           </div>
         </div>
       </div>
@@ -204,13 +188,13 @@ const repo = "https://github.com/Tobshub/plant-disease-agent";
       <div class="wrap">
         <p class="eyebrow">Three kinds of result</p>
         <h2 class="display">You always know where you stand.</h2>
-        <p class="lead">Every check ends in one of three clear answers. Here are the real screens.</p>
+        <p class="lead">A check ends as a clear answer, a “not sure,” or a request to take the photo again.</p>
 
         <div class="states">
           <figure class="state">
             <img
               src="/screenshots/accepted.webp"
-              alt="LeafWise screen showing a clear result: Tomato, Healthy, 99.4% confidence"
+              alt="LeafWise screen with a clear result: Tomato, Healthy."
               width="960"
               height="675"
               loading="lazy"
@@ -226,7 +210,7 @@ const repo = "https://github.com/Tobshub/plant-disease-agent";
           <figure class="state">
             <img
               src="/screenshots/uncertain.webp"
-              alt="LeafWise screen saying Not a diagnosis, because the best guess was only 33.7 percent confident"
+              alt="LeafWise screen saying the result is not a diagnosis, because it is not sure."
               width="960"
               height="675"
               loading="lazy"
@@ -306,87 +290,21 @@ const repo = "https://github.com/Tobshub/plant-disease-agent";
           </details>
           <details>
             <summary>What if I photograph the wrong plant?</summary>
-            <p>The app may refuse the photo, or it may accept it and be wrong. In our testing, banana, spinach and a mixed pepper bed were wrongly accepted. Check the photo tips first.</p>
+            <p>
+              It may refuse the photo. It may also accept a plant it does not know, and be wrong. Banana, spinach, and a mixed pepper bed have been accepted. Stick to the four crops.
+            </p>
           </details>
           <details>
             <summary>Does it work on my phone?</summary>
-            <p>Not in this version. LeafWise runs on a computer.</p>
+            <p>LeafWise runs on a computer. You can read this page on your phone. The check itself is on the computer.</p>
+          </details>
+          <details>
+            <summary>How accurate is it?</summary>
+            <p>
+              On a test of 3,256 photos, the top answer was right about 83 times out of 100. The right answer was in the top three about 98 times out of 100. That test is not a visit to your farm. Cassava is harder, because some cassava conditions look alike.
+            </p>
           </details>
         </div>
-      </div>
-    </section>
-
-    <section id="numbers">
-      <div class="wrap">
-        <p class="eyebrow">Honest numbers</p>
-        <h2 class="display">What the tests say, and what they don’t.</h2>
-        <p class="lead">These are test results on our own photos. They are not farm accuracy.</p>
-
-        <div class="numbers-grid">
-          <div class="stat">
-            <p class="big">82.86%</p>
-            <p class="lbl">Top answer correct</p>
-            <p>Test split of 3,256 training-set photos.</p>
-          </div>
-          <div class="stat">
-            <p class="big">97.54%</p>
-            <p class="lbl">Right answer in top three</p>
-            <p>Same test split of 3,256 training-set photos.</p>
-          </div>
-          <div class="stat">
-            <p class="big">84.40%</p>
-            <p class="lbl">Macro F1</p>
-            <p>Same test split.</p>
-          </div>
-        </div>
-
-        <p class="sub-h">Internet photo test</p>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th scope="col">Check</th>
-                <th scope="col">Result</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Top answer correct</th>
-                <td>7 of 10</td>
-              </tr>
-              <tr>
-                <th scope="row">Right answer in top three</th>
-                <td>10 of 10</td>
-              </tr>
-              <tr>
-                <th scope="row">Badly degraded copies refused</th>
-                <td>133 of 147</td>
-              </tr>
-              <tr>
-                <th scope="row">Off-topic photos wrongly accepted</th>
-                <td>3 of 9</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <section class="devs" id="developers">
-      <div class="wrap">
-        <p class="eyebrow">For developers and judges</p>
-        <h2 class="display">Run it yourself.</h2>
-        <p class="lead">
-          The repo is called Plant Disease Agent. The model is MobileNetV3-Small in ONNX, about 5.85 MB, CPU only, around 5 ms per image on a dev machine.
-        </p>
-        <pre><code><span class="c"># clone and start</span>
-git clone https://github.com/Tobshub/plant-disease-agent.git
-cd plant-disease-agent
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements-app.txt
-python -m app.main --open-browser</code></pre>
-        <p class="lead note">Not yet: a downloadable build, an offline unplugged run test, or phone support.</p>
-        <p style="margin-top:20px"><a href={repo}>View the code on GitHub</a></p>
       </div>
     </section>
   </main>
