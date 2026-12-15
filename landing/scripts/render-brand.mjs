@@ -36,7 +36,7 @@ const og = `<?xml version="1.0" encoding="UTF-8"?>
   <rect x="500" y="228" width="84" height="8" fill="#F2A93B"/>
   <text x="500" y="310" font-family="Fraunces, Georgia, serif" font-size="36" font-weight="800" fill="${ink}">Spot leaf disease</text>
   <text x="500" y="362" font-family="Fraunces, Georgia, serif" font-size="36" font-weight="800" fill="${leaf}">from a photo, offline.</text>
-  <text x="500" y="470" font-family="Inter, sans-serif" font-size="26" fill="#34433A">Cassava, corn, pepper and tomato.</text>
+  <text x="500" y="470" font-family="Inter, sans-serif" font-size="26" fill="#34433A">Cassava, corn, pepper, potato and tomato.</text>
   <text x="500" y="522" font-family="Inter, sans-serif" font-size="24" fill="#4A5A50">No internet needed.</text>
 </svg>`;
 

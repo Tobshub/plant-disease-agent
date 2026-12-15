@@ -5,7 +5,7 @@ import Header from "../components/Header.astro";
 import Base from "../layouts/Base.astro";
 
 const title = "LeafWise — Spot leaf disease from a photo, offline.";
-const description = "Cassava, corn, pepper and tomato. No internet needed.";
+const description = "Cassava, corn, pepper, potato and tomato. No internet needed.";
 ---
 
 <Base title={title} description={description}>
@@ -16,7 +16,7 @@ const description = "Cassava, corn, pepper and tomato. No internet needed.";
       <div class="wrap hero-grid">
         <div class="reveal">
           <h1 class="display">Spot leaf disease from a photo, offline.</h1>
-          <p class="lead">Cassava, corn, pepper and tomato. No internet needed.</p>
+          <p class="lead">Cassava, corn, pepper, potato and tomato. No internet needed.</p>
           <Actions />
         </div>
 
@@ -97,8 +97,8 @@ const description = "Cassava, corn, pepper and tomato. No internet needed.";
     <section class="crops" id="crops">
       <div class="wrap">
         <p class="eyebrow">Crops and conditions</p>
-        <h2 class="display">4 crops. 13 conditions.</h2>
-        <p class="lead">LeafWise checks a cassava, corn (maize), pepper or tomato leaf. Here is what it looks for.</p>
+        <h2 class="display">5 crops. 24 conditions.</h2>
+        <p class="lead">LeafWise checks a cassava, corn (maize), pepper, potato or tomato leaf. Here is what it looks for.</p>
 
         <div class="crop-grid">
           <article class="crop-card">
@@ -163,7 +163,7 @@ const description = "Cassava, corn, pepper and tomato. No internet needed.";
 
           <article class="crop-card">
             <h3>Tomato</h3>
-            <p class="count">2 conditions</p>
+            <p class="count">10 conditions</p>
             <ul class="cond-list">
               <li>
                 <div><strong>Healthy</strong><small>None of the known problems was seen.</small></div>
@@ -171,6 +171,49 @@ const description = "Cassava, corn, pepper and tomato. No internet needed.";
               </li>
               <li>
                 <div><strong>Late Blight</strong><small>Irregular dark, wet-looking patches.</small></div>
+                <span class="high">High concern</span>
+              </li>
+              <li>
+                <div><strong>Yellow Leaf Curl Virus</strong><small>Small young leaves, curled up, yellow at the edges.</small></div>
+                <span class="high">High concern</span>
+              </li>
+              <li>
+                <div><strong>Bacterial Spot</strong><small>Small dark spots, often with a yellow ring.</small></div>
+              </li>
+              <li>
+                <div><strong>Early Blight</strong><small>Brown spots with rings, on older leaves first.</small></div>
+              </li>
+              <li>
+                <div><strong>Septoria Leaf Spot</strong><small>Many small round spots with grey centres.</small></div>
+              </li>
+              <li>
+                <div><strong>Target Spot</strong><small>Brown spots with rings, in warm, humid weather.</small></div>
+              </li>
+              <li>
+                <div><strong>Leaf Mold</strong><small>Yellow patches on top, olive mold underneath.</small></div>
+              </li>
+              <li>
+                <div><strong>Spider Mites</strong><small>Fine pale speckles and webbing. A pest, not a disease.</small></div>
+              </li>
+              <li>
+                <div><strong>Mosaic Virus</strong><small>Light and dark green mottling, twisted leaves.</small></div>
+              </li>
+            </ul>
+          </article>
+
+          <article class="crop-card">
+            <h3>Potato</h3>
+            <p class="count">3 conditions</p>
+            <ul class="cond-list">
+              <li>
+                <div><strong>Healthy</strong><small>None of the known problems was seen.</small></div>
+                <span class="healthy">Healthy</span>
+              </li>
+              <li>
+                <div><strong>Early Blight</strong><small>Dark brown spots with rings, on older leaves first.</small></div>
+              </li>
+              <li>
+                <div><strong>Late Blight</strong><small>Dark, wet-looking patches that spread fast.</small></div>
                 <span class="high">High concern</span>
               </li>
             </ul>
@@ -259,7 +302,7 @@ const description = "Cassava, corn, pepper and tomato. No internet needed.";
           <li><strong>One leaf fills the frame.</strong>Keep it in focus.</li>
           <li><strong>Hold steady and get close.</strong>Show the detail.</li>
           <li><strong>Top and underside if you can.</strong>Both sides help.</li>
-          <li><strong>Only cassava, corn, pepper or tomato leaves.</strong>Not fruit, hands, soil or a mixed bed.</li>
+          <li><strong>Only cassava, corn, pepper, potato or tomato leaves.</strong>Not fruit, hands, soil or a mixed bed.</li>
         </ul>
       </div>
     </section>
@@ -283,12 +326,12 @@ const description = "Cassava, corn, pepper and tomato. No internet needed.";
           </details>
           <details>
             <summary>Which crops does it check?</summary>
-            <p>Cassava, corn (maize), pepper and tomato. Only those four.</p>
+            <p>Cassava, corn (maize), pepper, potato and tomato. Only those five.</p>
           </details>
           <details>
             <summary>What if I photograph the wrong plant?</summary>
             <p>
-              It may refuse the photo. It may also accept a plant it does not know, and be wrong. Banana, spinach, and a mixed pepper bed have been accepted. Stick to the four crops.
+              It may refuse the photo. It may also accept a plant it does not know, and be wrong. Banana, spinach, a rose and a mixed pepper bed have been accepted. Stick to the five crops.
             </p>
           </details>
           <details>
@@ -298,7 +341,7 @@ const description = "Cassava, corn, pepper and tomato. No internet needed.";
           <details>
             <summary>How accurate is it?</summary>
             <p>
-              On a test of 3,256 photos, the top answer was right about 83 times out of 100. The right answer was in the top three about 98 times out of 100. That test is not a visit to your farm. Cassava is harder, because some cassava conditions look alike.
+              On a test of 5,594 photos, the top answer was right about 88 times out of 100. The right answer was in the top three about 97 times out of 100. Most test photos show a single leaf on a plain background. On photos taken in the field, the top answer was right only about 5 to 7 times out of 10. That test is not a visit to your farm. Cassava is harder, because some cassava conditions look alike.
             </p>
           </details>
         </div>
