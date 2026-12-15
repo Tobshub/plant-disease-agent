@@ -1,0 +1,106 @@
+{
+  "artboards": [
+    {
+      "file": "s01-welcome.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 360,
+      "h": 800,
+      "title": "1 · Welcome"
+    },
+    {
+      "file": "s02-home.dc.html",
+      "x": 440,
+      "y": 0,
+      "w": 360,
+      "h": 800,
+      "title": "2 · Home"
+    },
+    {
+      "file": "s03-capture.dc.html",
+      "x": 880,
+      "y": 0,
+      "w": 360,
+      "h": 800,
+      "title": "3 · Capture guide and preview"
+    },
+    {
+      "file": "s04-checking.dc.html",
+      "x": 1320,
+      "y": 0,
+      "w": 360,
+      "h": 800,
+      "title": "4 · Checking"
+    },
+    {
+      "file": "s05-result-clear.dc.html",
+      "x": 1760,
+      "y": 0,
+      "w": 360,
+      "h": 800,
+      "title": "5 · Result: clear"
+    },
+    {
+      "file": "s06-result-close-call.dc.html",
+      "x": 0,
+      "y": 920,
+      "w": 360,
+      "h": 800,
+      "title": "6 · Result: close call"
+    },
+    {
+      "file": "s07-result-not-sure.dc.html",
+      "x": 440,
+      "y": 920,
+      "w": 360,
+      "h": 800,
+      "title": "7 · Result: not sure"
+    },
+    {
+      "file": "s08-photo-refused.dc.html",
+      "x": 880,
+      "y": 920,
+      "w": 360,
+      "h": 800,
+      "title": "8 · Photo refused"
+    },
+    {
+      "file": "s09-crop-guide.dc.html",
+      "x": 1320,
+      "y": 920,
+      "w": 360,
+      "h": 800,
+      "title": "9 · Crop guide list"
+    },
+    {
+      "file": "s09-condition-detail.dc.html",
+      "x": 1760,
+      "y": 920,
+      "w": 360,
+      "h": 800,
+      "title": "10 · Condition guide"
+    },
+    {
+      "file": "s10-about-help.dc.html",
+      "x": 2200,
+      "y": 920,
+      "w": 360,
+      "h": 800,
+      "title": "11 · About and help"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "title",
+      "x": 0,
+      "y": -300,
+      "w": 240,
+      "maxW": 2560,
+      "text": "LeafWise mobile app: 11 screens, light mode",
+      "kind": "title1"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}

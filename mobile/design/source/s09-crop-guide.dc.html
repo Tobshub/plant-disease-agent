@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LeafWise crop guide</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a.lw-card{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px;box-sizing:border-box;padding:14px 16px;background:#FFFFFF;border:1px solid #E2DCCB;border-radius:14px;color:#1F2A22;text-decoration:none}
+</style>
+</helmet>
+<div style="width:360px;height:800px;box-sizing:border-box;background:#F7F2E7;display:flex;flex-direction:column;overflow:hidden;font-family:Inter,system-ui,sans-serif;color:#1F2A22">
+
+  <div style="flex:1;display:flex;flex-direction:column;gap:14px;padding:40px 20px 0;overflow:hidden">
+    <h1 style="margin:0;font-family:Fraunces,Georgia,serif;font-size:30px;line-height:1.15;font-weight:700">Crop guide</h1>
+    <p style="margin:0;font-size:16px;line-height:1.5;color:#3E4A41">Choose a crop to see its conditions.</p>
+
+    <a class="lw-card" href="s09-condition-detail.dc.html">
+      <span style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-family:Fraunces,Georgia,serif;font-size:20px;font-weight:700">Cassava</span>
+        <span style="font-size:14px;color:#3E4A41">Sample condition A, Sample condition B</span>
+      </span>
+      <span style="color:#1D5C38;font-size:22px" aria-hidden="true">›</span>
+    </a>
+    <a class="lw-card" href="s09-condition-detail.dc.html">
+      <span style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-family:Fraunces,Georgia,serif;font-size:20px;font-weight:700">Corn (maize)</span>
+        <span style="font-size:14px;color:#3E4A41">Sample condition A, Sample condition B</span>
+      </span>
+      <span style="color:#1D5C38;font-size:22px" aria-hidden="true">›</span>
+    </a>
+    <a class="lw-card" href="s09-condition-detail.dc.html">
+      <span style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-family:Fraunces,Georgia,serif;font-size:20px;font-weight:700">Pepper</span>
+        <span style="font-size:14px;color:#3E4A41">Sample condition A, Sample condition B</span>
+      </span>
+      <span style="color:#1D5C38;font-size:22px" aria-hidden="true">›</span>
+    </a>
+    <a class="lw-card" href="s09-condition-detail.dc.html">
+      <span style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-family:Fraunces,Georgia,serif;font-size:20px;font-weight:700">Tomato</span>
+        <span style="font-size:14px;color:#3E4A41">Sample condition A, Sample condition B</span>
+      </span>
+      <span style="color:#1D5C38;font-size:22px" aria-hidden="true">›</span>
+    </a>
+    <a class="lw-card" href="s09-condition-detail.dc.html">
+      <span style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-family:Fraunces,Georgia,serif;font-size:20px;font-weight:700">Potato</span>
+        <span style="font-size:14px;color:#3E4A41">Sample condition A, Sample condition B</span>
+      </span>
+      <span style="color:#1D5C38;font-size:22px" aria-hidden="true">›</span>
+    </a>
+  </div>
+
+  <nav aria-label="Main" style="display:flex;border-top:1px solid #E2DCCB">
+    <a href="s02-home.dc.html" style="flex:1;min-height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#3E4A41;font-size:14px;font-weight:500;text-decoration:none">Home</a>
+    <a href="#" aria-current="page" style="flex:1;min-height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#1D5C38;font-size:14px;font-weight:700;text-decoration:none;border-top:3px solid #F2A93B">Guide</a>
+    <a href="s10-about-help.dc.html" style="flex:1;min-height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#3E4A41;font-size:14px;font-weight:500;text-decoration:none">About</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":360,"height":800}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>
