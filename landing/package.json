@@ -1,0 +1,19 @@
+{
+  "name": "leafwise-landing",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Static landing page for LeafWise, the offline plant-leaf check.",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "preview": "astro preview --host 127.0.0.1 --port 4321",
+    "render-brand": "node scripts/render-brand.mjs"
+  },
+  "dependencies": {
+    "astro": "5.18.2"
+  },
+  "devDependencies": {
+    "sharp": "0.34.5"
+  }
+}

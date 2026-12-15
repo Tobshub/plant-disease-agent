@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.astro/
+scripts/*.png
+scripts/logo-variants.svg

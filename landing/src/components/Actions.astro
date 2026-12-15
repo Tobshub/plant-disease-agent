@@ -1,0 +1,31 @@
+---
+import { DEMO_VIDEO_URL, DOWNLOAD_URL } from "../site.config";
+
+const download = DOWNLOAD_URL.trim();
+const demo = DEMO_VIDEO_URL.trim();
+---
+
+<div class="btnrow">
+  {
+    download ? (
+      <a class="btn btn-primary" href={download}>
+        Download for computer
+      </a>
+    ) : (
+      <button class="btn btn-soon" type="button" disabled>
+        Download for computer <span class="tag">Coming soon</span>
+      </button>
+    )
+  }
+  {
+    demo ? (
+      <a class="btn btn-ghost" href={demo}>
+        Watch demo
+      </a>
+    ) : (
+      <a class="btn btn-ghost" href="/#how">
+        How it works
+      </a>
+    )
+  }
+</div>
