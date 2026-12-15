@@ -88,7 +88,7 @@ def test_log_prediction_writes_record(tmp_path) -> None:
     assert record["predicted_label"] == "tomato___late_blight"
     assert record["image_quality_metrics"]["blur_variance"] == 100.0
     assert record["app_version"] == "0.1.0"
-    assert record["model_version"] == "prototype-fp32-v1"
+    assert record["model_version"] == "leafwise-24-fp32-v2"
     assert "image" not in record
 
 

@@ -68,8 +68,8 @@ class StubSession:
 
 def main() -> None:
     clf = PlantDiseaseClassifier(
-        str(ROOT / "models" / "plant_disease_fp32.onnx"),
-        str(ROOT / "models" / "labels.json"),
+        str(ROOT / "models" / "leafwise-24" / "plant_disease_fp32.onnx"),
+        str(ROOT / "models" / "leafwise-24" / "labels.json"),
         knowledge_base_path=str(ROOT / "data" / "disease_info.json"),
     )
     real_session = clf.session

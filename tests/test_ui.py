@@ -11,6 +11,7 @@ from app.main import (
     launch_settings,
     offline_theme,
 )
+from app.paths import labels_path
 
 
 def sample_result(status: str = "accepted") -> dict:
@@ -89,12 +90,14 @@ def test_ambiguous_card_recommends_another_photo() -> None:
 
 
 def test_supported_crops_are_derived_from_labels() -> None:
-    output = _format_supported_crops("models/labels.json")
+    output = _format_supported_crops(str(labels_path()))
     assert "Cassava" in output
     assert "Northern Leaf Blight" in output
     assert "Bacterial Spot" in output
     assert "Late Blight" in output
-    assert "outside this prototype" in output
+    assert "Potato" in output
+    assert "Leaf Mold" in output
+    assert "not supported" in output
 
 
 def test_clear_outputs_resets_results_and_feedback() -> None:
@@ -130,7 +133,7 @@ def test_footer_includes_app_and_model_version() -> None:
     footer = _format_footer()
     assert "Plant Disease Agent" in footer
     assert "0.1.0" in footer
-    assert "prototype-fp32-v1" in footer
+    assert "leafwise-24-fp32-v2" in footer
 
 
 def test_launch_stays_on_loopback_without_sharing() -> None:

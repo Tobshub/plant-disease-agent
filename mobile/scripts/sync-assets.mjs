@@ -15,7 +15,7 @@ import { fileURLToPath } from 'node:url';
 const MOBILE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ROOT = path.resolve(MOBILE, '..');
 const SOURCES = {
-  labels: path.join(ROOT, 'models/labels.json'),
+  labels: path.join(ROOT, 'models/leafwise-24/labels.json'),
   knowledge: path.join(ROOT, 'data/disease_info.json'),
 };
 const OUT = path.join(MOBILE, 'assets/data');
@@ -33,7 +33,7 @@ const labelsRaw = fs.readFileSync(SOURCES.labels);
 const kbRaw = fs.readFileSync(SOURCES.knowledge);
 const classes = JSON.parse(labelsRaw).classes;
 const kb = JSON.parse(kbRaw);
-if (!Array.isArray(classes) || !classes.length) fail('models/labels.json has no "classes" list');
+if (!Array.isArray(classes) || !classes.length) fail('models/leafwise-24/labels.json has no "classes" list');
 
 const missing = classes.filter((c) => !(c in kb));
 const extra = Object.keys(kb).filter((k) => !classes.includes(k));
@@ -62,7 +62,7 @@ if (fs.existsSync(MODEL_MANIFEST)) {
 
 let commit = 'unknown';
 try {
-  commit = execSync('git log -1 --format=%H -- models/labels.json data/disease_info.json', { cwd: ROOT }).toString().trim() || 'unknown';
+  commit = execSync('git log -1 --format=%H -- models/leafwise-24/labels.json data/disease_info.json', { cwd: ROOT }).toString().trim() || 'unknown';
 } catch {}
 
 const manifest = {

@@ -54,13 +54,13 @@ npm run verify     # assets in sync, typecheck, lint, tests
 
 ## Model and data
 
-Never edit `models/*.onnx`, `models/labels.json` or `data/disease_info.json` from here. The mobile copies are generated:
+Never edit `models/**/*.onnx`, `models/**/labels.json` or `data/disease_info.json` from here. The mobile copies are generated:
 
 ```sh
 # from the repo root, once
 python -m venv .venv && .venv/bin/pip install -r mobile/scripts/requirements.txt
 
-# 1. Build the on-device model from models/plant_disease_fp32.onnx
+# 1. Build the on-device model from models/leafwise-24/plant_disease_fp32.onnx
 .venv/bin/python mobile/scripts/export_mobile_model.py
 # 2. Copy labels + guidance into mobile/assets/data and check every label has guidance
 cd mobile && npm run sync
@@ -68,14 +68,16 @@ cd mobile && npm run sync
 cd .. && .venv/bin/python mobile/scripts/make_golden.py && cd mobile && npm test
 ```
 
-What the export does: wraps the network so it takes the 512 px analysis image as float32 RGB (0-255, NHWC) and resizes it to 224 x 224 inside the graph (bilinear with antialiasing, like PIL), then applies ImageNet normalisation. Weights are stored as float16 (3.1 MB); inputs and outputs stay float32. It then compares the result with the Python pipeline on the repo's test photos and fails below 95% top-1 agreement. Last run: 49 of 49 photos that pass the quality gate gave the same top answer and status, max probability difference 0.075. **Do not use int8**: it broke this model in testing (4 to 6 of 27 answers kept).
+What the export does: wraps the network so it takes the 512 px analysis image as float32 RGB (0-255, NHWC) and resizes it to 224 x 224 inside the graph (bilinear with antialiasing, like PIL), then applies ImageNet normalisation. Weights are stored as float16 (3.1 MB); inputs and outputs stay float32. It then compares the result with the Python pipeline on the repo's test photos and fails below 95% top-1 agreement. Last run (24-class model): 48 of 49 photos that pass the quality gate gave the same top answer and 49 of 49 the same status, max probability difference 0.031. The one different top answer is an over-exposed banana photo where the two top classes are tied at 30.6% and both builds say "not sure". On 1,016 images from the retrain test split, the float16 phone model and the FP32 model agreed on the top answer for 99.9% and on the status for 99.8%. **Do not use int8**: it broke the original model (4 to 6 of 27 answers kept) and the 24-class model (6.4% test top-1).
 
-### When the retrained model lands (24 classes)
+### Which model the app bundles
 
-1. Replace `models/plant_disease_fp32.onnx` and `models/labels.json`, and add guidance for every new label to `data/disease_info.json` (outside this folder, by decision).
+The app bundles the 24-class model from `models/leafwise-24/` (cassava, corn, pepper, potato and tomato). The original 13-class model in `models/` is kept unchanged as a reference and is not bundled. To change models later:
+
+1. Put the new FP32 model and its `labels.json` in a new folder under `models/`, point `app/paths.py`, `mobile/scripts/export_mobile_model.py`, `mobile/scripts/make_golden.py` and `mobile/scripts/sync-assets.mjs` at it, and add guidance for every new label to `data/disease_info.json`.
 2. Run the three steps above. `sync` fails if any label lacks guidance, and the app shows an error screen instead of checking leaves if a bundled label has no guidance.
-3. The class count comes from `labels.json`; the app has no hard-coded classes. The crop list on Home and in the guide is built from the guidance file, so "Potato" appears on its own.
-4. Keep the retrain at 224 x 224 input, ImageNet normalisation and one `logits` output, or update the export script.
+3. The class count comes from `labels.json`; the app has no hard-coded classes. The crop list on Home and in the guide is built from the guidance file.
+4. Keep 224 x 224 input, ImageNet normalisation and one `logits` output, or update the export script.
 
 ## Run in development
 

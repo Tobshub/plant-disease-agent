@@ -17,7 +17,7 @@ LABELS_PATH = labels_path()
 KNOWLEDGE_BASE_PATH = knowledge_base_path()
 TEST_IMAGES_DIR = bundled_test_images_dir()
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp", ".bmp"}
-EXPECTED_CLASS_COUNT = 13
+EXPECTED_CLASS_COUNT = 24
 EXPECTED_INPUT_SHAPE = [1, 3, 224, 224]
 
 

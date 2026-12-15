@@ -1,0 +1,89 @@
+{
+  "samples": 5594,
+  "top1_accuracy": 0.8802288165892027,
+  "top3_accuracy": 0.974436896675009,
+  "macro_f1": 0.889463561204003,
+  "old13_subset": {
+    "samples": 3243,
+    "top1_over_all_classes": 0.8381128584643849,
+    "top1_restricted_to_old13_logits": 0.8430465618254702,
+    "note": "restricted = comparable to the old 13-class model (82.9% top-1 / 97.5% top-3 / 84.4% macro-F1 on its own, different test split)"
+  },
+  "top_confusions_true_pred_count": [
+    [
+      "cassava___brown_streak",
+      "cassava___healthy",
+      56
+    ],
+    [
+      "cassava___mosaic_virus",
+      "cassava___green_mottle",
+      52
+    ],
+    [
+      "cassava___healthy",
+      "cassava___green_mottle",
+      46
+    ],
+    [
+      "cassava___healthy",
+      "cassava___bacterial_blight",
+      44
+    ],
+    [
+      "cassava___green_mottle",
+      "cassava___healthy",
+      36
+    ],
+    [
+      "cassava___brown_streak",
+      "cassava___green_mottle",
+      33
+    ],
+    [
+      "cassava___bacterial_blight",
+      "cassava___healthy",
+      30
+    ],
+    [
+      "cassava___brown_streak",
+      "cassava___bacterial_blight",
+      24
+    ],
+    [
+      "cassava___green_mottle",
+      "cassava___brown_streak",
+      22
+    ],
+    [
+      "cassava___healthy",
+      "cassava___brown_streak",
+      20
+    ],
+    [
+      "cassava___green_mottle",
+      "cassava___mosaic_virus",
+      20
+    ],
+    [
+      "cassava___mosaic_virus",
+      "cassava___healthy",
+      14
+    ],
+    [
+      "cassava___healthy",
+      "cassava___mosaic_virus",
+      12
+    ],
+    [
+      "cassava___bacterial_blight",
+      "cassava___brown_streak",
+      12
+    ],
+    [
+      "potato___early_blight",
+      "potato___late_blight",
+      11
+    ]
+  ]
+}

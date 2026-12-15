@@ -30,23 +30,26 @@ someone upload or capture a leaf photo and get:
 - No dependency on a third-party AI API being up, affordable, or trusted
 - Fully reproducible, auditable behavior (see [`docs/offline-verification.md`](docs/offline-verification.md))
 
-## Supported crops & conditions (13 classes)
+## Supported crops & conditions (24 classes)
 
 | Plant   | Conditions |
 |---------|------------|
 | Cassava | Healthy, Mosaic Virus, Green Mottle, Brown Streak, Bacterial Blight |
 | Corn    | Healthy, Rust, Northern Leaf Blight, Gray Leaf Spot |
 | Pepper  | Healthy, Bacterial Spot |
-| Tomato  | Healthy, Late Blight |
+| Tomato  | Healthy, Late Blight, Yellow Leaf Curl Virus, Bacterial Spot, Early Blight, Septoria Leaf Spot, Target Spot, Leaf Mold, Spider Mites, Mosaic Virus |
+| Potato  | Early Blight, Late Blight, Healthy |
 
-This list is derived from `models/labels.json` at runtime — the app's
+Spider mites are a pest, not a disease; the guidance says so.
+
+This list is derived from `models/leafwise-24/labels.json` at runtime — the app's
 "Supported crops & conditions" panel always reflects the actual model, not a
-hand-maintained copy. Any other crop or condition is outside this
-prototype's scope and may produce unreliable results.
+hand-maintained copy. Any other crop or condition is not supported and may
+produce unreliable results.
 
 ## What a result looks like
 
-These screenshots use the synthetic fixtures in `data/test_images/`, not field photos.
+These screenshots use the synthetic fixtures in `data/test_images/`, not field photos. They were captured with the original 13-class model. The 24-class model now accepts the two-tone frame behind the uncertain example as potato healthy (92%); see [`models/leafwise-24/README.md`](models/leafwise-24/README.md).
 
 ![Accepted result for a synthetic in-focus frame](docs/images/accepted-result.png)
 
@@ -54,7 +57,7 @@ These screenshots use the synthetic fixtures in `data/test_images/`, not field p
 
 ![Dark frame rejected before the model runs](docs/images/quality-rejected.png)
 
-The noise frame above is accepted as tomato healthy. That is a real limitation of this prototype: a sharp picture of something other than a supported leaf can still clear the confidence check. Low-confidence results are labeled "Not a diagnosis," and dark, bright, blurry, tiny, or low-contrast frames are rejected first.
+The noise frame above is accepted as tomato healthy. That is a real limitation of the app: a sharp picture of something other than a supported leaf can still clear the confidence check. Low-confidence results are labeled "Not a diagnosis," and dark, bright, blurry, tiny, or low-contrast frames are rejected first.
 
 ## Architecture
 
@@ -89,20 +92,31 @@ flowchart TD
 - Architecture: MobileNetV3-Small (transfer learning), exported to ONNX
 - Input: `1 × 3 × 224 × 224`, ImageNet normalization
 - Runtime: ONNX Runtime, CPU execution provider only
-- Dataset: a unified Hugging Face plant-disease dataset, filtered down to 13
-  cassava/corn/pepper/tomato classes (see `docs/02-dataset-inspection.md` –
-  `docs/04-dataset-preparation.md` for the full selection process)
+- Dataset: the unified Hugging Face plant-disease dataset `cqin/unified_plant_disease`,
+  filtered down to 24 cassava/corn/pepper/tomato/potato classes
+- Files: `models/leafwise-24/` (model, labels, export report, evaluation). Details,
+  per-source accuracy and threshold measurements are in
+  [`models/leafwise-24/README.md`](models/leafwise-24/README.md).
+- The original 13-class model (`models/plant_disease_fp32.onnx`,
+  `models/labels.json`) is kept unchanged as a reference. The app does not load it.
 
-### Current test metrics
+### Current test metrics (24-class model, 5,594 test images)
 
 | Metric | Value |
 |---|---|
-| Top-1 test accuracy | ~82.9% |
-| Top-3 test accuracy | ~97.5% |
-| Macro F1 | ~84.4% |
-| FP32 ONNX model size | ~5.85 MB |
+| Top-1 test accuracy | 88.0% |
+| Top-3 test accuracy | 97.4% |
+| Macro F1 | 88.9% |
+| FP32 ONNX model size | 6.2 MB |
 | ONNX verification | 50/50 sample predictions matched PyTorch |
-| Local inference latency | ~5 ms/image on the development machine |
+| Local inference latency | ~5.5 ms/image on a Colab CPU |
+
+Accuracy is 98.9% on PlantVillage test images (single leaves on plain backgrounds)
+and 52-69% on field photo sources, so expect lower accuracy on phone photos in the
+field than the overall figure suggests.
+
+The original 13-class model scored 82.9% top-1, 97.5% top-3 and 84.4% macro F1 on its
+own test split. On the original 13 classes the new model scores 83.8% top-1.
 
 ## Installation & quick start
 
@@ -146,7 +160,7 @@ Run the test suite:
 make test
 ```
 
-Run the pre-demo smoke test:
+Run the smoke test:
 
 ```bash
 make smoke-test
@@ -195,13 +209,18 @@ python -m training.evaluate
 python -m training.export_onnx
 ```
 
-This prototype's committed model and label mapping (`models/plant_disease_fp32.onnx`,
-`models/labels.json`) should not be retrained, quantized, or replaced without
-an explicit decision to do so.
+The scripts in `training/` document how the original 13-class model was built. The
+24-class model was trained with the Colab notebook described in
+[`models/leafwise-24/README.md`](models/leafwise-24/README.md).
+
+Committed models and label mappings (`models/plant_disease_fp32.onnx`,
+`models/labels.json`, and everything in `models/leafwise-24/`) should not be
+retrained, quantized, or replaced without an explicit decision to do so. New models
+go in a new folder under `models/`.
 
 ## Limitations & safety disclaimer
 
-- Only recognizes the 13 listed plant-condition classes; any other subject
+- Only recognizes the 24 listed plant-condition classes; any other subject
   (unsupported crop, non-plant object, multiple leaves, etc.) can still
   produce a low-confidence or misleading top class, which is why uncertain
   and ambiguous results are visually and behaviorally distinct from accepted
@@ -217,11 +236,12 @@ an explicit decision to do so.
 ## Future improvements
 
 - A two-stage classifier (plant classifier → plant-specific disease
-  classifier) to reduce impossible cross-plant predictions — deferred,
-  not required for this submission.
+  classifier) to reduce impossible cross-plant predictions — deferred.
 - A dedicated leaf/non-leaf detector ahead of the disease classifier —
   deferred; the current image-quality checks and confidence/ambiguity
-  thresholds are considered sufficient for this prototype.
+  thresholds are the only guard for now. The 24-class model accepts some
+  non-crop photos with high confidence (see
+  [`models/leafwise-24/README.md`](models/leafwise-24/README.md)).
 - Packaging as a standalone desktop build (PyInstaller) — a directory-mode
   spec is in `packaging/`, and path resolution is ready for a frozen build.
   It has not been verified on a clean machine. The supported demo path is
@@ -229,4 +249,4 @@ an explicit decision to do so.
 
 ## License
 
-Not yet decided for this prototype.
+Not yet decided.

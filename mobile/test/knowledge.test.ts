@@ -3,7 +3,7 @@ import { readJson } from './helpers';
 
 const labels = readJson<{ classes: string[] }>('assets/data/labels.json').classes;
 const kb = readJson<KnowledgeBase>('assets/data/disease_info.json');
-const rootLabels = readJson<{ classes: string[] }>('../models/labels.json').classes;
+const rootLabels = readJson<{ classes: string[] }>('../models/leafwise-24/labels.json').classes;
 const rootKb = readJson<KnowledgeBase>('../data/disease_info.json');
 const modelManifest = readJson<{ num_classes: number; weights: string }>('assets/model/model-manifest.json');
 
@@ -39,8 +39,25 @@ describe('knowledge base and labels', () => {
   });
 
   it('falls back for unknown labels', () => {
-    const e = getEntry(kb, 'potato___early_blight');
+    const e = getEntry(kb, 'potato___black_scurf');
     expect(e.plant).toBe('Potato');
     expect(e.summary).toBe(FALLBACK_ENTRY.summary);
+  });
+});
+
+describe('24-class model', () => {
+  it('keeps the original 13 classes first and in the same order', () => {
+    const original = readJson<{ classes: string[] }>('../models/labels.json').classes;
+    expect(original).toHaveLength(13);
+    expect(labels).toHaveLength(24);
+    expect(labels.slice(0, 13)).toEqual(original);
+  });
+
+  it('has guidance for the new tomato and potato classes', () => {
+    for (const label of labels.slice(13)) {
+      const e = getEntry(kb, label);
+      expect(e.summary).not.toBe(FALLBACK_ENTRY.summary);
+      expect(['Tomato', 'Potato']).toContain(e.plant);
+    }
   });
 });

@@ -141,5 +141,126 @@
     "disclaimer": "Late blight can be confused with other tomato leaf diseases. Confirm serious cases before applying treatments.",
     "severity": "high",
     "is_healthy": false
+  },
+  "tomato___yellow_leaf_curl_virus": {
+    "plant": "Tomato",
+    "condition": "Tomato Yellow Leaf Curl Virus",
+    "summary": "A viral disease spread by whiteflies that makes young leaves small, yellow at the edges and curled upward, and can sharply reduce fruit set.",
+    "common_signs": ["Young leaves curl upward and stay small", "Yellowing along leaf edges and between veins", "Stunted, bushy plants with shortened shoots", "Flowers drop and few fruits form"],
+    "recommended_actions": ["Check the undersides of leaves for whiteflies", "Remove and destroy clearly affected plants early, before whiteflies spread the virus further", "Use whitefly-free transplants and tolerant varieties where available", "Control weeds that host whiteflies and clear old tomato crops soon after harvest", "Ask a local extension officer about whitefly control that suits your area"],
+    "photo_advice": ["Photograph the youngest leaves at the top of the plant", "Include the whole plant to show stunting", "Take a close-up of the leaf underside if whiteflies are present"],
+    "disclaimer": "Other whitefly-borne viruses, nutrient problems, herbicide injury and heat stress can cause similar curling and yellowing. Infected plants cannot be cured.",
+    "severity": "high",
+    "is_healthy": false
+  },
+  "tomato___bacterial_spot": {
+    "plant": "Tomato",
+    "condition": "Bacterial Spot",
+    "summary": "A bacterial disease caused by Xanthomonas species that produces small dark leaf spots, can cause leaf drop and may leave raised scabby spots on fruit.",
+    "common_signs": ["Small water-soaked spots that turn dark brown or black", "Yellow halos or yellowing around spots", "Leaves yellow and drop when spots are numerous", "Raised, scabby brown spots on fruit in some cases"],
+    "recommended_actions": ["Avoid overhead watering and working among wet plants", "Remove badly affected plants and crop debris", "Use clean seed and healthy transplants", "Rotate away from tomato, pepper and other related crops", "Seek local guidance before spraying because infected plants cannot be cured"],
+    "photo_advice": ["Photograph spots on both sides of the leaf", "Include fruit with spots if present", "Take both a close-up and a whole-plant image"],
+    "disclaimer": "Bacterial spot can look like fungal leaf spots such as early blight, septoria leaf spot or target spot. Treatment choices vary by location and must follow local labels and expert advice.",
+    "severity": "moderate",
+    "is_healthy": false
+  },
+  "tomato___early_blight": {
+    "plant": "Tomato",
+    "condition": "Early Blight",
+    "summary": "A fungal disease caused by Alternaria species that starts on older, lower leaves as brown spots with ring patterns and can spread up the plant.",
+    "common_signs": ["Brown spots with concentric rings, like a target", "Yellowing around spots", "Older, lower leaves affected first", "Dark lesions on stems or near the fruit stem in some cases"],
+    "recommended_actions": ["Remove affected lower leaves and keep them out of the field", "Water at the base and mulch to stop soil splashing onto leaves", "Stake or space plants so leaves dry quickly", "Rotate away from tomato, potato and pepper for at least two years", "Use resistant varieties where available and ask a local adviser before spraying"],
+    "photo_advice": ["Photograph a lower leaf with clear ring spots", "Keep the ring pattern sharp and in focus", "Include the stem if it has dark lesions"],
+    "disclaimer": "Early blight can be confused with target spot, septoria leaf spot and bacterial spot. Confirm serious cases before applying treatments.",
+    "severity": "moderate",
+    "is_healthy": false
+  },
+  "tomato___septoria_leaf_spot": {
+    "plant": "Tomato",
+    "condition": "Septoria Leaf Spot",
+    "summary": "A fungal disease caused by Septoria lycopersici that covers lower leaves with many small round spots and can cause heavy leaf loss in warm, humid weather.",
+    "common_signs": ["Many small round spots with dark edges and grey or tan centres", "Tiny black dots in the centre of spots", "Lower, older leaves affected first", "Affected leaves yellow, dry and fall"],
+    "recommended_actions": ["Remove affected lower leaves and keep them out of the field", "Water at the base and mulch to reduce soil splash", "Stake or space plants to improve airflow", "Rotate away from tomato and clear crop debris after harvest", "Ask a local adviser whether spraying is needed"],
+    "photo_advice": ["Photograph a lower leaf with several spots", "Get close enough to show the spot centres", "Use natural light and keep the image sharp"],
+    "disclaimer": "Septoria leaf spot can be confused with bacterial spot and early blight. Image-based identification may be incorrect.",
+    "severity": "moderate",
+    "is_healthy": false
+  },
+  "tomato___target_spot": {
+    "plant": "Tomato",
+    "condition": "Target Spot",
+    "summary": "A fungal disease caused by Corynespora cassiicola that forms brown leaf spots with rings and is favoured by warm, humid weather.",
+    "common_signs": ["Small water-soaked spots that grow into brown spots", "Concentric rings inside larger spots", "Yellowing around spots and leaf drop", "Sunken spots on fruit in some cases"],
+    "recommended_actions": ["Prune lower leaves and space plants to improve airflow", "Avoid overhead watering", "Remove crop debris and weeds after harvest", "Rotate away from tomato and other related crops", "Ask a local adviser before spraying because some fungicides no longer work well against this disease"],
+    "photo_advice": ["Photograph a leaf with clear ring spots", "Include fruit with spots if present", "Take both a close-up and a whole-plant image"],
+    "disclaimer": "Target spot looks very similar to early blight and can resemble bacterial spot. Confirm serious cases before applying treatments.",
+    "severity": "moderate",
+    "is_healthy": false
+  },
+  "tomato___leaf_mold": {
+    "plant": "Tomato",
+    "condition": "Leaf Mold",
+    "summary": "A fungal disease caused by Passalora fulva that thrives in very humid conditions, especially in tunnels, greenhouses and dense plantings.",
+    "common_signs": ["Pale green or yellow patches on the upper leaf surface", "Olive-green to brown velvety growth on the underside", "Older leaves affected first", "Leaves curl, dry and drop when severe"],
+    "recommended_actions": ["Increase airflow by spacing, pruning and ventilating tunnels", "Water at the base and avoid wetting leaves", "Remove affected leaves and clear crop debris after harvest", "Use resistant varieties where available", "Ask a local adviser whether spraying is needed"],
+    "photo_advice": ["Photograph the leaf underside to show the velvety growth", "Also photograph the upper surface of the same leaf", "Use natural light and avoid shadows"],
+    "disclaimer": "Leaf mold can be confused with other leaf spots and with nutrient problems. Image-based identification may be incorrect.",
+    "severity": "moderate",
+    "is_healthy": false
+  },
+  "tomato___spider_mites": {
+    "plant": "Tomato",
+    "condition": "Spider Mites",
+    "summary": "Damage from tiny spider mites, a pest rather than a disease, that feed on the leaf underside and cause speckling, bronzing and drying, mostly in hot, dry weather.",
+    "common_signs": ["Fine pale speckles (stippling) on leaves", "Yellowing or bronzing of leaves", "Fine webbing on the underside or between leaves", "Tiny moving specks on the underside, visible with a hand lens"],
+    "recommended_actions": ["Check the undersides of leaves regularly, especially in hot, dry weather", "Keep plants well watered and reduce dust", "Remove heavily infested leaves and nearby weeds", "Avoid broad-spectrum insecticides that kill the mites' natural enemies", "Ask a local extension officer before using a miticide"],
+    "photo_advice": ["Photograph the leaf underside up close", "Include any webbing", "Also photograph the speckled upper surface"],
+    "disclaimer": "Speckling and bronzing can also come from other pests, nutrient problems or chemical injury. Correct identification of the mite species can change the right control.",
+    "severity": "moderate",
+    "is_healthy": false
+  },
+  "tomato___mosaic_virus": {
+    "plant": "Tomato",
+    "condition": "Tomato Mosaic Virus",
+    "summary": "A viral disease that causes light and dark green mottling and leaf distortion. It spreads on hands, tools, seed and plant debris, not by insects.",
+    "common_signs": ["Light and dark green mosaic or mottled pattern", "Distorted, narrow or fern-like leaves", "Stunted plants", "Uneven ripening or brown patches on fruit in some cases"],
+    "recommended_actions": ["Remove and destroy affected plants; do not compost them", "Wash hands with soap before handling plants", "Clean tools and stakes between plants and between seasons", "Use clean seed and resistant varieties where available", "Avoid handling plants after using tobacco"],
+    "photo_advice": ["Photograph young leaves where mottling is clearest", "Include the whole plant to show stunting", "Use natural light so colour differences are visible"],
+    "disclaimer": "Other viruses, nutrient problems and herbicide injury can cause similar mottling and distortion. Infected plants cannot be cured.",
+    "severity": "moderate",
+    "is_healthy": false
+  },
+  "potato___early_blight": {
+    "plant": "Potato",
+    "condition": "Early Blight",
+    "summary": "A fungal disease caused by Alternaria solani that forms dark brown spots with ring patterns on older leaves and can also mark tubers.",
+    "common_signs": ["Dark brown spots with concentric rings", "Spots often limited by leaf veins", "Older, lower leaves affected first, with yellowing around spots", "Dark, sunken, dry spots on tubers in some cases"],
+    "recommended_actions": ["Use healthy seed tubers and rotate away from potato and tomato", "Keep plants well fed and watered; stressed plants are more affected", "Remove crop debris and volunteer potatoes", "Harvest mature tubers carefully to avoid wounds", "Ask a local adviser whether spraying is needed"],
+    "photo_advice": ["Photograph a lower leaf with clear ring spots", "Keep the ring pattern sharp and in focus", "Include tubers if they show spots"],
+    "disclaimer": "Early blight can be confused with late blight and other leaf spots. Confirm serious cases before applying treatments.",
+    "severity": "moderate",
+    "is_healthy": false
+  },
+  "potato___late_blight": {
+    "plant": "Potato",
+    "condition": "Late Blight",
+    "summary": "A fast-spreading disease caused by Phytophthora infestans that kills leaves and stems in cool, wet weather and can rot tubers. It also attacks tomato.",
+    "common_signs": ["Dark, water-soaked patches on leaves that spread quickly", "Pale green or yellow border around patches", "White fuzzy growth on the leaf underside in humid conditions", "Dark stem lesions and reddish-brown rot in tubers"],
+    "recommended_actions": ["Contact local agricultural advisers promptly because late blight can spread rapidly", "Remove and destroy affected plants where practical", "Use certified or healthy seed tubers", "Destroy cull piles and volunteer potatoes", "Keep tubers well covered with soil and avoid harvesting in wet conditions"],
+    "photo_advice": ["Photograph the edge of a fresh lesion and the leaf underside", "Include stems and tubers if affected", "Take images soon after symptoms appear"],
+    "disclaimer": "Late blight can be confused with early blight and other leaf diseases. Confirm serious cases before applying treatments.",
+    "severity": "high",
+    "is_healthy": false
+  },
+  "potato___healthy": {
+    "plant": "Potato",
+    "condition": "Healthy",
+    "summary": "No supported potato disease pattern was strongly detected.",
+    "common_signs": ["Mostly even green leaf colour", "No spreading dark or water-soaked patches", "No spots with concentric rings"],
+    "recommended_actions": ["Continue checking lower leaves, especially in wet weather", "Use healthy seed tubers for future planting", "Retake the image if symptoms are visible elsewhere"],
+    "photo_advice": ["Photograph one leaf in natural light", "Include both the upper and lower leaf surfaces", "Avoid shadows and motion blur"],
+    "disclaimer": "A healthy prediction does not rule out other potato diseases, pests, nutrient problems, tuber or root disease, or very early infection.",
+    "severity": "none",
+    "is_healthy": true
   }
 }

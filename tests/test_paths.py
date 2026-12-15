@@ -11,4 +11,5 @@ def test_artifact_paths_resolve_without_using_the_working_directory(
     assert labels_path().is_file()
     assert knowledge_base_path().is_file()
     assert model_path().name == "plant_disease_fp32.onnx"
+    assert model_path().parent.name == "leafwise-24"
     assert Path("models/labels.json").exists() is False
