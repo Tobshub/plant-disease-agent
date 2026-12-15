@@ -10,7 +10,7 @@ real crops, and they are not samples from the training dataset.
 | `dark.png` | Near-black frame rejected as too dark |
 | `bright.png` | Near-white frame rejected as washed out |
 | `tiny.png` | 24×24 frame rejected as too small |
-| `uncertain_split.png` | Two-tone frame that passes quality checks and is currently `uncertain` on the committed model |
+| `uncertain_split.png` | Two-tone frame that passes quality checks. `uncertain` on the original 13-class model; the 24-class model accepts it as potato healthy (a known failure recorded in `tests/test_integration.py`) |
 
 `python -m app.smoke_test` infers `clear.png`. `make benchmark` can time the
 whole directory.

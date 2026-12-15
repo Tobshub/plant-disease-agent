@@ -4,12 +4,13 @@ from pathlib import Path
 import pytest
 
 import app.main as app_main
+from app.paths import labels_path, model_path
 
 
 def _args(model: Path) -> Namespace:
     return Namespace(
         model=model,
-        labels=Path("models/labels.json"),
+        labels=labels_path(),
         knowledge_base=Path("data/disease_info.json"),
         minimum_confidence=0.65,
         minimum_margin=0.15,
@@ -39,7 +40,7 @@ def test_startup_validation_fails_before_launch(monkeypatch, tmp_path, capsys) -
 
 
 def test_startup_validation_rejects_bad_thresholds(monkeypatch, capsys) -> None:
-    args = _args(Path("models/plant_disease_fp32.onnx"))
+    args = _args(model_path())
     args.minimum_confidence = 2
     monkeypatch.setattr(app_main, "parse_args", lambda: args)
 

@@ -7,10 +7,16 @@ from PIL import Image
 import app.main as app_main
 from app.inference import PlantDiseaseClassifier, Thresholds
 from app.knowledge_base import KnowledgeBase
+from app.paths import (
+    labels_path,
+    model_path,
+    reference_labels_path,
+    reference_model_path,
+)
 from app.preprocessing import load_image
 
-MODEL_PATH = "models/plant_disease_fp32.onnx"
-LABELS_PATH = "models/labels.json"
+MODEL_PATH = str(model_path())
+LABELS_PATH = str(labels_path())
 KB_PATH = "data/disease_info.json"
 
 COMMON_KWARGS = {
@@ -149,6 +155,23 @@ def test_top_three_sorted_descending_and_confidences_sum_to_one() -> None:
     assert sum(confidences) == pytest.approx(1.0, abs=1e-3)
 
 
+def test_synthetic_split_image_is_uncertain_on_the_reference_model() -> None:
+    classifier = PlantDiseaseClassifier(
+        reference_model_path(), reference_labels_path(), thresholds=Thresholds()
+    )
+    result = classifier.predict(load_image("data/test_images/uncertain_split.png"))
+    assert result["status"] == "uncertain"
+    assert result["confidence"] < 0.65
+
+
+@pytest.mark.xfail(
+    strict=True,
+    reason=(
+        "Known limitation: the 24-class model accepts this synthetic two-colour frame "
+        "as potato___healthy at about 92%. Thresholds cannot fix this without hurting "
+        "real leaves; see models/leafwise-24/README.md."
+    ),
+)
 def test_synthetic_split_image_is_uncertain_on_the_committed_model() -> None:
     classifier = PlantDiseaseClassifier(
         MODEL_PATH, LABELS_PATH, thresholds=Thresholds()

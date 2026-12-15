@@ -1,13 +1,13 @@
 {
   "generatedBy": "mobile/scripts/sync-assets.mjs",
-  "sourceCommit": "59e78bce46fa5d9b5696ce7d85f44fd890d88289",
-  "numClasses": 13,
-  "labelsSha256": "e6b54859d5fe7b547f9780fb85a45db4f37c134cc364e2a5444dd0f05a2b914e",
-  "knowledgeSha256": "19f7ed308a306c32b00979de6124ac9f5ab99fd6cbe9e3478bfec99ba1e78b05",
+  "sourceCommit": "b1d0c4d9ba2bd69934895690f70edaa697067d98",
+  "numClasses": 24,
+  "labelsSha256": "2926705744f2bf07ae216f0670df166d24a6290e48a17ce94e91f3c590c362e8",
+  "knowledgeSha256": "4efc1b6a4eb014512807031a2231a34726701c514255a07dee99e1e26ac18e92",
   "model": {
     "file": "leafwise.onnx",
-    "sha256": "1b5e0b0afecc3a52cabc26c10f325ca3d5df074c41cf9bd104f52295ac833d9e",
+    "sha256": "cd6075d2599a7d66baf07fa69f4a0766077ce3a1be29e72be8880c643d80815c",
     "weights": "float16",
-    "sourceSha256": "00a43ff0d3ab5d4f198987d8e2ad4dd9dbed4610df73d1ee8085429937665a5b"
+    "sourceSha256": "4aa10dd9bee8b1b3d93bbe7fbd0844e181dbc4e3480b5665a466c812453cce42"
   }
 }

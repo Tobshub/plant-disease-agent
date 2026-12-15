@@ -152,10 +152,10 @@
   {
     "id": "tomato_early_blight",
     "file": "data/test_images/licensed/originals/tomato_early_blight.jpg",
-    "role": "in_domain_untrained_condition",
-    "expected_label": null,
+    "role": "in_domain",
+    "expected_label": "tomato___early_blight",
     "checklist": "",
-    "note": "Early blight is a tomato leaf disease and is not one of the 13 trained classes.",
+    "note": "Early blight is a tomato leaf disease. It was outside the original 13-class model and is one of the 24 classes in models/leafwise-24.",
     "commons_title": "File:Early blight on tomato leaves (7871930010).jpg",
     "source_url": "https://commons.wikimedia.org/wiki/File:Early_blight_on_tomato_leaves_%287871930010%29.jpg",
     "author": "Dwight Sipler from Stow, MA, USA",

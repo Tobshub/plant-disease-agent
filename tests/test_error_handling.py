@@ -6,9 +6,10 @@ import pytest
 
 from app.inference import PlantDiseaseClassifier
 from app.knowledge_base import KnowledgeBase
+from app.paths import labels_path, model_path
 
-MODEL_PATH = "models/plant_disease_fp32.onnx"
-LABELS_PATH = "models/labels.json"
+MODEL_PATH = str(model_path())
+LABELS_PATH = str(labels_path())
 KB_PATH = "data/disease_info.json"
 
 

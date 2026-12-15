@@ -1,12 +1,12 @@
 {
   "file": "leafwise.onnx",
-  "bytes": 3095300,
-  "sha256": "1b5e0b0afecc3a52cabc26c10f325ca3d5df074c41cf9bd104f52295ac833d9e",
+  "bytes": 3117850,
+  "sha256": "cd6075d2599a7d66baf07fa69f4a0766077ce3a1be29e72be8880c643d80815c",
   "weights": "float16",
-  "source_model": "models/plant_disease_fp32.onnx",
-  "source_sha256": "00a43ff0d3ab5d4f198987d8e2ad4dd9dbed4610df73d1ee8085429937665a5b",
-  "labels_sha256": "e6b54859d5fe7b547f9780fb85a45db4f37c134cc364e2a5444dd0f05a2b914e",
-  "num_classes": 13,
+  "source_model": "models/leafwise-24/plant_disease_fp32.onnx",
+  "source_sha256": "4aa10dd9bee8b1b3d93bbe7fbd0844e181dbc4e3480b5665a466c812453cce42",
+  "labels_sha256": "2926705744f2bf07ae216f0670df166d24a6290e48a17ce94e91f3c590c362e8",
+  "num_classes": 24,
   "input": {
     "name": "pixels",
     "dtype": "float32",
@@ -19,15 +19,15 @@
     "dtype": "float32",
     "shape": [
       1,
-      13
+      24
     ]
   },
   "opset": 18,
   "parity_vs_python": {
     "images": 49,
     "note": "images that pass the quality gate at 512 px",
-    "top1_same": 49,
+    "top1_same": 48,
     "status_same": 49,
-    "max_prob_diff": 0.0745
+    "max_prob_diff": 0.0309
   }
 }

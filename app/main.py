@@ -256,7 +256,7 @@ def _format_supported_crops(labels_path: str) -> str:
     )
     return (
         f"<ul>{items}</ul>"
-        "<p class='small-muted'>Other crops and conditions are outside this prototype's scope and may "
+        "<p class='small-muted'>Other crops and conditions are not supported and may "
         "produce unreliable results.</p>"
     )
 
@@ -500,7 +500,7 @@ def build_app(
         feedback_confirmation = gr.Markdown("")
 
         gr.Markdown(
-            "---\nThis prototype only covers the crops and conditions listed above. "
+            "---\nThis app only covers the crops and conditions listed above. "
             "Other plants may produce unreliable results. A prediction is not a definitive diagnosis. "
             "Confirm serious, spreading, or high-impact cases with a qualified agricultural professional."
         )

@@ -7,7 +7,7 @@ export const en = {
   'welcome.step': 'Step {current} of {total}',
   'welcome.1.title': 'Spot leaf disease from a photo, offline',
   'welcome.1.body':
-    'Take a photo of one cassava, corn, pepper or tomato leaf. LeafWise compares it with {count} conditions it knows and names the closest match, or tells you it is not sure.',
+    'Take a photo of one cassava, corn, pepper, potato or tomato leaf. LeafWise compares it with {count} conditions it knows and names the closest match, or tells you it is not sure.',
   'welcome.2.title': 'Before you start',
   'welcome.2.offline.title': 'Works without internet',
   'welcome.2.offline.body': 'The check runs on this phone. LeafWise does not upload your photos and needs no account.',
@@ -75,7 +75,7 @@ export const en = {
   'result.unsure.tips': 'Try again with',
   'result.unsure.tip.light': 'Daylight and no glare',
   'result.unsure.tip.frame': 'One leaf filling the frame, in focus',
-  'result.unsure.tip.crop': 'A cassava, corn, pepper or tomato leaf',
+  'result.unsure.tip.crop': 'A cassava, corn, pepper, potato or tomato leaf',
 
   'refused.status': 'Photo not usable',
   'refused.title': 'Retake the photo',
@@ -91,7 +91,7 @@ export const en = {
   'refused.too_blurry.title': 'It is blurry',
   'refused.too_blurry.fix': 'Hold the phone still and tap the leaf to focus.',
   'refused.not_a_leaf.title': 'Very little green leaf is visible',
-  'refused.not_a_leaf.fix': 'Get closer so one cassava, corn, pepper or tomato leaf fills the frame.',
+  'refused.not_a_leaf.fix': 'Get closer so one cassava, corn, pepper, potato or tomato leaf fills the frame.',
 
   'severity.none': 'No disease found',
   'severity.low': 'Low concern',
@@ -107,7 +107,7 @@ export const en = {
   'about.title': 'About',
   'about.what.title': 'What LeafWise does',
   'about.what.body':
-    'LeafWise looks at a photo of one leaf and compares it with {count} conditions across cassava, corn, pepper and tomato. It works fully offline.',
+    'LeafWise looks at a photo of one leaf and compares it with {count} conditions across cassava, corn, pepper, potato and tomato. It works fully offline.',
   'about.how.title': 'How it decides',
   'about.how.quality': 'First it checks the photo. Dark, washed out, blurry or non-leaf photos are refused.',
   'about.how.clear': 'A clear result needs a match of at least {percent}%.',

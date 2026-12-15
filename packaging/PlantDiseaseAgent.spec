@@ -7,8 +7,8 @@ Not verified on a clean machine. See packaging/README.md.
 from PyInstaller.utils.hooks import collect_all
 
 datas = [
-    ("models/plant_disease_fp32.onnx", "models"),
-    ("models/labels.json", "models"),
+    ("models/leafwise-24/plant_disease_fp32.onnx", "models/leafwise-24"),
+    ("models/leafwise-24/labels.json", "models/leafwise-24"),
     ("data/disease_info.json", "data"),
 ]
 binaries = []

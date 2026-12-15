@@ -1,7 +1,7 @@
 """Build the on-device model for the LeafWise mobile app.
 
-Reads (never writes) models/plant_disease_fp32.onnx and models/labels.json at the
-repo root and produces mobile/assets/model/leafwise.onnx plus model-manifest.json.
+Reads (never writes) models/leafwise-24/plant_disease_fp32.onnx and
+models/leafwise-24/labels.json at the repo root and produces mobile/assets/model/leafwise.onnx plus model-manifest.json.
 
 What the mobile model adds around the original network:
   pixels  float32 [1, H, W, 3], RGB values 0-255 of the analysis image (long edge <= 512)
@@ -14,8 +14,8 @@ Doing the resize inside the graph means every phone resizes the same way as the
 Python app (PIL bilinear with antialiasing). Plain native resizers changed the
 model's answer on 8-21% of test images in the feasibility study.
 
-int8 quantisation is deliberately NOT offered: it broke this model (4-6 of 27
-top-1 answers kept).
+int8 quantisation is deliberately NOT offered: it broke the original 13-class
+model (4-6 of 27 top-1 answers kept) and the 24-class model (6.4% test top-1).
 
 Usage (from the repo root):
   python -m venv .venv && .venv/bin/pip install -r mobile/scripts/requirements.txt
@@ -45,8 +45,9 @@ from app.image_quality import assess_image_quality  # noqa: E402
 from app.inference import Thresholds, softmax  # noqa: E402
 from app.preprocessing import IMAGENET_MEAN, IMAGENET_STD, load_image, preprocess_image  # noqa: E402
 
-SOURCE_MODEL = ROOT / "models" / "plant_disease_fp32.onnx"
-LABELS = ROOT / "models" / "labels.json"
+MODEL_DIR = ROOT / "models" / "leafwise-24"
+SOURCE_MODEL = MODEL_DIR / "plant_disease_fp32.onnx"
+LABELS = MODEL_DIR / "labels.json"
 OUT_DIR = ROOT / "mobile" / "assets" / "model"
 OUT_MODEL = OUT_DIR / "leafwise.onnx"
 OUT_MANIFEST = OUT_DIR / "model-manifest.json"
@@ -157,7 +158,7 @@ def main() -> None:
         "bytes": OUT_MODEL.stat().st_size,
         "sha256": sha256(OUT_MODEL),
         "weights": "float32" if args.fp32 else "float16",
-        "source_model": "models/plant_disease_fp32.onnx",
+        "source_model": SOURCE_MODEL.relative_to(ROOT).as_posix(),
         "source_sha256": sha256(SOURCE_MODEL),
         "labels_sha256": sha256(LABELS),
         "num_classes": len(labels),

@@ -29,11 +29,31 @@ def writable_root() -> Path:
     return Path(__file__).resolve().parent.parent
 
 
+# The app runs the 24-class model in models/leafwise-24/. The original 13-class
+# model and labels stay in models/ unchanged as the reference they were checked
+# against; nothing in the app overwrites them.
+MODEL_DIR_NAME = "leafwise-24"
+
+
+def model_dir() -> Path:
+    return bundle_root() / "models" / MODEL_DIR_NAME
+
+
 def model_path() -> Path:
-    return bundle_root() / "models" / "plant_disease_fp32.onnx"
+    return model_dir() / "plant_disease_fp32.onnx"
 
 
 def labels_path() -> Path:
+    return model_dir() / "labels.json"
+
+
+def reference_model_path() -> Path:
+    """The original 13-class FP32 model, kept unchanged for comparison."""
+    return bundle_root() / "models" / "plant_disease_fp32.onnx"
+
+
+def reference_labels_path() -> Path:
+    """Labels for the original 13-class model, kept unchanged for comparison."""
     return bundle_root() / "models" / "labels.json"
 
 
